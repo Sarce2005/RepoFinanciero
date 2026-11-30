@@ -1,14 +1,7 @@
 {
   "agent": "B",
-  "cash": 32499.051103957845,
+  "cash": 40758.541566534936,
   "positions": {
-    "NUE": {
-      "shares": 35,
-      "entry_price": 248.69000244140625,
-      "entry_date": "2026-11-06",
-      "cost_eur": 7818.915361142016,
-      "ccy": "USD"
-    },
     "PSX": {
       "shares": 22,
       "entry_price": 243.88999938964844,
@@ -75,19 +68,31 @@
   },
   "pending": [
     {
-      "id": "B-0029",
-      "created": "2026-11-27",
+      "id": "B-0030",
+      "created": "2026-11-30",
       "action": "SELL",
-      "ticker": "NUE",
+      "ticker": "EMR",
       "weight": 0,
       "fraction": 1.0,
-      "reason": "El cierre de 256.75 está por encima de la SMA20 (255.33) con RSI14 en 52.5: el objetivo de reversión se ha cumplido y la ganancia es de +3.2%. Recojo el rebote según el método.",
-      "plain": "El precio ha vuelto a su media de las últimas 20 sesiones, que era el objetivo. Cobro la ganancia y libero un hueco para nuevas oportunidades.",
+      "reason": "Cierre 162.72 por encima de la SMA20 (162.38): objetivo de reversión cumplido, RSI14 52.2 con ADX 13 (sin tendencia que prolongue el movimiento). Recojo +1.2% y libero hueco y capital.",
+      "plain": "El precio ya volvió a su media de las últimas 20 sesiones, que era el objetivo del rebote. Cobro el pequeño beneficio y libero dinero para otra oportunidad.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "B-0031",
+      "created": "2026-11-30",
+      "action": "BUY",
+      "ticker": "EBAY",
+      "weight": 0.06,
+      "fraction": 1.0,
+      "reason": "RSI2 9.51 (<10), %B -0.11 (por debajo de la banda inferior de Bollinger) y caída de 3.5% en el día, con precio 109.39 aún sobre la SMA200 (106.5). Caída de 20 días -10% es moderada, no estructural; objetivo SMA20 en 119.08 (~+9%).",
+      "plain": "EBAY ha caído con fuerza unos días pero sigue por encima de su media de largo plazo, señal de empresa sana con miedo puntual. Apuesto a un rebote hacia su media reciente.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 100369.97427269336,
-  "last_run": "2026-11-27",
-  "next_id": 30
+  "last_equity": 100623.44673502908,
+  "last_run": "2026-11-30",
+  "next_id": 32
 }
