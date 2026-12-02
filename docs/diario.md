@@ -1143,3 +1143,75 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** KDP: RSI14 43.99 y %B 0.10 no marcan sobreventa suficiente (solo RSI2 6.3), con caída de 20 días de solo -4.8%. MDT ya está en cartera y no la amplío para no concentrar.
 
 **S&P 500 (el rival a batir)**: 99,765 € (-0.24%)
+
+---
+
+## 2026-12-01
+
+### El Surfista: 98,491 € (-1.51%)
+
+**Ejecutado hoy a la apertura**
+- Compra de **EL**: 37 acciones a 115.0
+  - *Por qué (decidido el 2026-11-30):* Estelar sube con un nuevo impulso alcista y por encima de sus medias. Es volátil, así que entro con una apuesta pequeña. Es la décima posición.
+
+**Cómo ve el mercado:** Mercado con tendencia alcista generalizada: todas mis posiciones cotizan sobre SMA50 y SMA200. Hay un respiro a corto plazo (varios con histograma MACD negativo), pero ADX alto en la mayoría. Sin rupturas de estructura, solo rotación puntual.
+
+**Lo que ya tiene**
+- **TYL** (-1.1% desde el 2026-11-06, pesa un 6%): **VENDER**. ADX 24.1 y MACD negativo: tendencia apagándose, la más débil de la cartera.
+- **EW** (-2.7% desde el 2026-11-16, pesa un 6%): **MANTENER**. ADX 32.2, precio 104.11 sobre SMA20 y SMA50 94.36; MACD negativo es solo pausa por ahora.
+- **VLTO** (-1.4% desde el 2026-11-17, pesa un 8%): **MANTENER**. ADX 42, cierre sobre SMA50 107.11; el trailing stop protege.
+- **COST** (-1.1% desde el 2026-11-19, pesa un 9%): **MANTENER**. ADX 49, muy sobre SMA50 983.94; MACD negativo leve, sin ruptura de estructura.
+- **DIS** (+8.2% desde el 2026-11-20, pesa un 6%): **MANTENER**. +8.2%, ADX 44 y ruptura de 20 días; RSI 75 está estirado, no amplío.
+- **TGT** (+0.8% desde el 2026-11-23, pesa un 8%): **MANTENER**. ADX 32.9, MACD positivo (0.69), sobre SMA50 157.81.
+- **GILD** (-2.3% desde el 2026-11-25, pesa un 6%): **MANTENER**. ADX 33, sobre SMA50 160.46; la caída de hoy es menor.
+- **SHW** (-2.1% desde el 2026-11-27, pesa un 5%): **MANTENER**. ADX 29.3, MACD positivo 0.53, sobre SMA50 337.06.
+- **REGN** (-2.0% desde el 2026-11-30, pesa un 6%): **MANTENER**. ADX 40.4, 977 muy sobre SMA50 851; MACD negativo pero recién comprada.
+- **EL** (+1.3% desde el 2026-12-01, pesa un 4%): **MANTENER**. Comprada hoy con ruptura de 20 días; ADX 26.2, sin motivo para tocarla.
+
+**Decide para mañana**
+- Venta de **TYL** (100% de la posición)
+  - *En cristiano:* TYL ha perdido fuerza: ya no sube con claridad y el impulso se ha girado. Libero ese hueco para algo con una tendencia más fuerte.
+  - *Técnico:* ADX14 24.1 (<25, ya no hay tendencia definida), histograma MACD negativo y -1.14% desde la entrada. Es la posición más débil en fuerza de tendencia; libera hueco de cartera para un valor mejor.
+- Compra de **UPS** (7% de la cartera)
+  - *En cristiano:* UPS acaba de superar su máximo de las últimas 4 semanas con el impulso girando al alza y una tendencia fuerte. Es una entrada limpia, con volatilidad moderada, así que le doy un peso medio.
+  - *Técnico:* Ruptura del máximo de 20 días con cruce alcista del MACD (hist 0.07), ADX14 40.4, cierre 115.30 sobre SMA20 110.31, SMA50 101.87 y SMA200 101.53. ATR% 2.21 moderado, peso 7%.
+
+**Lo que descarta:** MMM y AMGN: tendencia correcta (ADX ~29-30) pero sin ruptura ni cruce MACD, y no hay más huecos de cartera tras UPS. TGT, GILD y SHW ya los tengo. DIS está sobreextendida (RSI14 75) para ampliar.
+
+### El Contrarian: 100,126 € (+0.13%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **EMR**: 55 acciones a 163.79 → resultado **+225 €**
+  - *Por qué (decidido el 2026-11-30):* El precio ya volvió a su media de las últimas 20 sesiones, que era el objetivo del rebote. Cobro el pequeño beneficio y libero dinero para otra oportunidad.
+- Compra de **EBAY**: 60 acciones a 108.53
+  - *Por qué (decidido el 2026-11-30):* EBAY ha caído con fuerza unos días pero sigue por encima de su media de largo plazo, señal de empresa sana con miedo puntual. Apuesto a un rebote hacia su media reciente.
+
+**Cómo ve el mercado:** Mercado con retrocesos generalizados: muchos valores sanos por encima de su SMA200 tienen RSI2 por debajo de 10. Varias de mis posiciones recientes aún no han rebotado (MDT, WST, EBAY siguen bajo su SMA20), así que mantengo la paciencia y solo añado señales limpias. Tengo 43% de liquidez, así que hay margen.
+
+**Lo que ya tiene**
+- **PSX** (+2.9% desde el 2026-11-09, pesa un 5%): **VENDER**. Ha superado la SMA20 (250.83 vs 249.75); objetivo cumplido, +2.85%.
+- **XOM** (-1.8% desde el 2026-11-11, pesa un 5%): **MANTENER**. -1.83%, RSI14 44.4 y cerca de la SMA20 (163.76 vs 162.11); stop lejos, esperamos el rebote.
+- **ACN** (-0.2% desde el 2026-11-19, pesa un 7%): **MANTENER**. Prácticamente en tablas (-0.24%); queda recorrido hasta SMA20 de 243.43, RSI14 44.4.
+- **MRK** (+1.4% desde el 2026-11-19, pesa un 7%): **MANTENER**. +1.39%, SMA20 en 143.07 aún por encima del cierre 141.1; sin señal de salida.
+- **PFE** (+1.7% desde el 2026-11-20, pesa un 7%): **MANTENER**. +1.7%, cierre 28.27 cerca de SMA20 28.73; aún no alcanza el objetivo.
+- **MDT** (-2.0% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI2 1.03 extremo, -1.99%; objetivo SMA20 100.15 lejos. Ya pesa 5.8%, no amplío para no concentrar.
+- **WST** (-1.6% desde el 2026-11-27, pesa un 7%): **MANTENER**. -1.55%, RSI14 36.2; SMA20 398 es el objetivo. Vigilo el stop del -8%.
+- **EBAY** (+0.4% desde el 2026-12-01, pesa un 6%): **MANTENER**. Entrada de hoy (+0.43%); RSI2 8.45 y %B -0.02 siguen en sobreventa, objetivo SMA20 118.49.
+- **PM**: **STOP automático**, se vende mañana. El Contrarian sale si pierde más de un 8% desde la compra: el rebote no llega y corta la pérdida antes de que crezca. (Stop fijo -8%: -8.2% desde la entrada a 195.83)
+
+**Decide para mañana**
+- Venta de **PSX** (100% de la posición)
+  - *En cristiano:* El precio ya volvió a su media de las últimas 20 sesiones, que era el objetivo. Recojo el pequeño beneficio y libero dinero para otras oportunidades.
+  - *Técnico:* Cierre 250.83 por encima de la SMA20 (249.75): objetivo de reversión cumplido con +2.85%. RSI14 47.6 sin sobrecompra, pero la regla de salida es clara y la SMA50 (263.89) queda lejos.
+- Compra de **MSFT** (6% de la cartera)
+  - *En cristiano:* Microsoft ha caído varios días seguidos pero sigue en tendencia alcista de largo plazo. Apuesto a que rebote hacia su precio medio reciente.
+  - *Técnico:* RSI2 7.21 (<10) y RSI14 34.4 en sobreventa, %B 0.09 cerca de la banda inferior, con el cierre 475.46 un 7% por encima de la SMA200 (444.52). Caída 20d de -6.06%, moderada, no estructural; objetivo SMA20 en 511.
+- Compra de **CAH** (6% de la cartera)
+  - *En cristiano:* Cardinal Health se ha desplomado un día, pero venía subiendo y es una empresa sana. Es el tipo de bajón brusco que suele corregirse pronto.
+  - *Técnico:* Caída de -5.53% en un día lleva el RSI2 a 5.12 (<10) manteniendo el precio 16% sobre la SMA200 (227.57) y con 20d positivo (+4.3%): susto puntual, no hundimiento. Objetivo SMA20 en 274.61 (+3.5%).
+
+**Lo que descarta:** MDT ya está en cartera y no amplío por concentración. MCK y AZO tienen MACD histograma muy negativo (-7.1 y -11.5) y RSI14 cercano a 50, lo que indica poca sobreventa real; KR, PGR, ABBV, CL y ORLY tienen RSI14 ≥45 y %B > 0.07, señal más débil.
+
+- 🚫 El árbitro rechaza Compra de KO: ya hay 10 posiciones
+
+**S&P 500 (el rival a batir)**: 100,624 € (+0.62%)

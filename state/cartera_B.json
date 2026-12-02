@@ -1,6 +1,6 @@
 {
   "agent": "B",
-  "cash": 40758.541566534936,
+  "cash": 43038.37681182191,
   "positions": {
     "PSX": {
       "shares": 22,
@@ -21,13 +21,6 @@
       "entry_price": 165.13999938964844,
       "entry_date": "2026-11-11",
       "cost_eur": 4917.745214649022,
-      "ccy": "USD"
-    },
-    "EMR": {
-      "shares": 55,
-      "entry_price": 160.75999450683594,
-      "entry_date": "2026-11-17",
-      "cost_eur": 8044.348035760044,
       "ccy": "USD"
     },
     "ACN": {
@@ -64,35 +57,66 @@
       "entry_date": "2026-11-27",
       "cost_eur": 6872.691023816737,
       "ccy": "USD"
+    },
+    "EBAY": {
+      "shares": 60,
+      "entry_price": 108.52999877929688,
+      "entry_date": "2026-12-01",
+      "cost_eur": 5989.480632611647,
+      "ccy": "USD"
     }
   },
   "pending": [
     {
-      "id": "B-0030",
-      "created": "2026-11-30",
+      "id": "B-0032",
+      "created": "2026-12-01",
       "action": "SELL",
-      "ticker": "EMR",
+      "ticker": "PM",
+      "weight": 0.0,
+      "fraction": 1.0,
+      "reason": "Stop fijo -8%: -8.2% desde la entrada a 195.83",
+      "plain": "",
+      "kind": "stop",
+      "age": 0
+    },
+    {
+      "id": "B-0033",
+      "created": "2026-12-01",
+      "action": "SELL",
+      "ticker": "PSX",
       "weight": 0,
       "fraction": 1.0,
-      "reason": "Cierre 162.72 por encima de la SMA20 (162.38): objetivo de reversión cumplido, RSI14 52.2 con ADX 13 (sin tendencia que prolongue el movimiento). Recojo +1.2% y libero hueco y capital.",
-      "plain": "El precio ya volvió a su media de las últimas 20 sesiones, que era el objetivo del rebote. Cobro el pequeño beneficio y libero dinero para otra oportunidad.",
+      "reason": "Cierre 250.83 por encima de la SMA20 (249.75): objetivo de reversión cumplido con +2.85%. RSI14 47.6 sin sobrecompra, pero la regla de salida es clara y la SMA50 (263.89) queda lejos.",
+      "plain": "El precio ya volvió a su media de las últimas 20 sesiones, que era el objetivo. Recojo el pequeño beneficio y libero dinero para otras oportunidades.",
       "kind": "agente",
       "age": 0
     },
     {
-      "id": "B-0031",
-      "created": "2026-11-30",
+      "id": "B-0034",
+      "created": "2026-12-01",
       "action": "BUY",
-      "ticker": "EBAY",
+      "ticker": "MSFT",
       "weight": 0.06,
       "fraction": 1.0,
-      "reason": "RSI2 9.51 (<10), %B -0.11 (por debajo de la banda inferior de Bollinger) y caída de 3.5% en el día, con precio 109.39 aún sobre la SMA200 (106.5). Caída de 20 días -10% es moderada, no estructural; objetivo SMA20 en 119.08 (~+9%).",
-      "plain": "EBAY ha caído con fuerza unos días pero sigue por encima de su media de largo plazo, señal de empresa sana con miedo puntual. Apuesto a un rebote hacia su media reciente.",
+      "reason": "RSI2 7.21 (<10) y RSI14 34.4 en sobreventa, %B 0.09 cerca de la banda inferior, con el cierre 475.46 un 7% por encima de la SMA200 (444.52). Caída 20d de -6.06%, moderada, no estructural; objetivo SMA20 en 511.",
+      "plain": "Microsoft ha caído varios días seguidos pero sigue en tendencia alcista de largo plazo. Apuesto a que rebote hacia su precio medio reciente.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "B-0035",
+      "created": "2026-12-01",
+      "action": "BUY",
+      "ticker": "CAH",
+      "weight": 0.06,
+      "fraction": 1.0,
+      "reason": "Caída de -5.53% en un día lleva el RSI2 a 5.12 (<10) manteniendo el precio 16% sobre la SMA200 (227.57) y con 20d positivo (+4.3%): susto puntual, no hundimiento. Objetivo SMA20 en 274.61 (+3.5%).",
+      "plain": "Cardinal Health se ha desplomado un día, pero venía subiendo y es una empresa sana. Es el tipo de bajón brusco que suele corregirse pronto.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 100623.44673502908,
-  "last_run": "2026-11-30",
-  "next_id": 32
+  "last_equity": 100125.79099999432,
+  "last_run": "2026-12-01",
+  "next_id": 36
 }
