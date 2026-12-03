@@ -1291,3 +1291,72 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** MSFT y CAH tienen señal fuerte (RSI2 ≈5) pero ya los compré hoy; ampliar sería concentrar riesgo y MSFT lleva -9% en 20 días. No hay más candidatos.
 
 **S&P 500 (el rival a batir)**: 101,074 € (+1.07%)
+
+---
+
+## 2026-12-03
+
+### El Surfista: 99,707 € (-0.29%)
+
+**Ejecutado hoy a la apertura**
+- Compra de **REGN**: 4 acciones a 992.7
+  - *Por qué (decidido el 2026-12-02):* REGN acaba de romper máximos con fuerza y el impulso se ha vuelto a girar al alza. Aprovecho para aumentar algo una posición que aún es pequeña.
+
+**Cómo ve el mercado:** La cartera está en tendencia alcista sólida: todos los valores cotizan sobre su SMA50 y casi todos tienen ADX por encima de 27. Cinco posiciones muestran el histograma MACD en negativo, es decir, el impulso se enfría, pero ninguna ha perdido la SMA50. Aparecen rupturas nuevas (FFIV, FTNT) tras saltos por resultados, aunque la cartera ya está llena con 10 posiciones.
+
+**Lo que ya tiene**
+- **EW** (-1.9% desde el 2026-11-16, pesa un 6%): **MANTENER**. MACD negativo pero cierre 104.96 sobre SMA50 (95.04) y ADX 29.5. La tendencia sigue intacta; el trailing stop protege.
+- **VLTO** (+0.8% desde el 2026-11-17, pesa un 8%): **MANTENER**. ADX 39.8, cierre sobre SMA50 (108.08). El MACD negativo es solo una pausa por ahora.
+- **COST** (+0.6% desde el 2026-11-19, pesa un 9%): **MANTENER**. ADX 48.1 y 10% por encima de la SMA50. Una sola señal de salida (MACD) no basta para vender.
+- **DIS** (+7.3% desde el 2026-11-20, pesa un 6%): **MANTENER**. Ganancia de +7.35%, ADX 46.7, MACD positivo y sin señales de salida. RSI 70.9 es alto pero en tendencia fuerte no es motivo de venta.
+- **TGT** (+3.5% desde el 2026-11-23, pesa un 8%): **MANTENER**. ADX 34.7, MACD hist +0.78 y por encima de SMA20 y SMA50. Tendencia sana.
+- **GILD** (-3.7% desde el 2026-11-25, pesa un 6%): **VENDER**. Pierde -3.73%, MACD negativo y RSI 55.5. Es la más débil y cedo su hueco a FFIV.
+- **SHW** (-0.8% desde el 2026-11-27, pesa un 5%): **MANTENER**. Sin señales de salida, ADX 29.6, cierre sobre SMA20 (352) y SMA50 (338).
+- **REGN** (+0.6% desde el 2026-11-30, pesa un 9%): **MANTENER**. ADX 41.3 y cierre 1001 muy por encima de la SMA50 (860). MACD negativo es la única alerta, y la vigilo.
+- **EL** (+1.0% desde el 2026-12-01, pesa un 4%): **MANTENER**. Entrada reciente, ADX 27.5, MACD positivo y sin señales de salida.
+- **UPS** (+2.2% desde el 2026-12-02, pesa un 7%): **MANTENER**. Ruptura de 20 días, ADX 42.2 y sin señales de salida. Ya pesa 7.1%, así que no amplío.
+
+**Decide para mañana**
+- Venta de **GILD** (100% de la posición)
+  - *En cristiano:* Vendo la acción que peor se está comportando y cuyo impulso se apaga, para dar su sitio a otra que está arrancando con más fuerza.
+  - *Técnico:* Es la posición más débil: -3.73% desde la entrada, histograma MACD negativo y RSI14 en 55.5, el más bajo de la cartera. Libera un hueco para una ruptura con más fuerza relativa.
+- Compra de **FFIV** (4% de la cartera)
+  - *En cristiano:* La acción ha roto máximos con un salto fuerte y la tendencia es clara. Como es muy movida, pongo poco dinero para no arriesgar demasiado.
+  - *Técnico:* Ruptura del máximo de 20 días con cierre de 391.9 (+18% en el día), sobre SMA50 (388.29) y SMA200 (368.89). ADX 35.4 y MACD hist +10.6. El ATR% de 4.5 es alto, así que el peso es solo del 4%.
+
+**Lo que descarta:** FTNT sube +11% en un día con ADX 28, pero el ATR% es 5 y su SMA50 acaba de cruzarse; con FFIV ya cubro este tipo de apuesta. PG tiene ruptura, pero su MACD es negativo (-0.16). ECL y RCL tienen cruce MACD pero ADX ~30 y poca fuerza de precio a 20 días; no merece vender otra posición por ellos.
+
+### El Contrarian: 101,238 € (+1.24%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **XOM**: 33 acciones a 161.07 → resultado **-10 €**
+  - *Por qué (decidido el 2026-12-02):* El precio ha vuelto a su media de 20 días, que era mi objetivo. Cierro sin enamorarme, aunque sea con una pequeña pérdida.
+- Venta de **MRK**: 55 acciones a 143.36 → resultado **+297 €**
+  - *Por qué (decidido el 2026-12-02):* La acción ya rebotó hasta su media reciente. Recojo el +3.8% y libero dinero para otras oportunidades.
+- Venta de **PFE**: 270 acciones a 28.56 → resultado **+275 €**
+  - *Por qué (decidido el 2026-12-02):* Pfizer recuperó su precio medio de las últimas semanas. Tomo el beneficio del +3.4%.
+- Compra de **HCA**: 14 acciones a 453.87
+  - *Por qué (decidido el 2026-12-02):* HCA ha caído con fuerza en pocos días pero sigue en tendencia alcista de largo plazo. Apuesto a que rebote hacia su media (~491).
+
+**Cómo ve el mercado:** Mercado con caídas puntuales en varios valores sanos, pero sin sobreventa extrema nueva que no tengamos ya (EBAY y MSFT ya en cartera). Tenemos 56.8% en liquidez y varias posiciones recientes aún sin rebote hacia su SMA20.
+
+**Lo que ya tiene**
+- **ACN** (+9.4% desde el 2026-11-19, pesa un 8%): **VENDER**. Precio 249.59 > SMA20 241.74, +9.37%: objetivo cumplido.
+- **MDT** (-2.2% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 37.6, -2.2%, SMA20 en 99.33 lejos aún; stop -8% lo cubre.
+- **WST** (-2.6% desde el 2026-11-27, pesa un 7%): **MANTENER**. RSI14 35, -2.6%; recorrido hasta SMA20 393.93; sin señal de salida.
+- **EBAY** (-1.1% desde el 2026-12-01, pesa un 6%): **MANTENER**. RSI2 3.87 y %B 0.04: sigue sobrevendida, aún no rebota; no amplío para no concentrar riesgo, SMA200 (106.91) muy cerca.
+- **MSFT** (-1.9% desde el 2026-12-02, pesa un 6%): **MANTENER**. RSI14 31.9, sobre SMA200 445; objetivo SMA20 504.79 lejano, esperamos rebote.
+- **CAH** (+1.2% desde el 2026-12-02, pesa un 6%): **MANTENER**. +1.2%, RSI14 49.4; todavía por debajo de SMA20 275.72.
+- **HCA** (+1.8% desde el 2026-12-03, pesa un 6%): **MANTENER**. Entrada de ayer, +1.8%; SMA20 488.61 es el objetivo.
+
+**Decide para mañana**
+- Venta de **ACN** (100% de la posición)
+  - *En cristiano:* La acción ya ha rebotado hasta su precio medio de las últimas 4 semanas y llevamos casi un 9% de ganancia. Toca recoger beneficios y no enamorarse.
+  - *Técnico:* El cierre 249.59 está por encima de la SMA20 (241.74) y la rentabilidad es +9.37%: el objetivo de reversión a la media está cumplido. RSI14 57.4, sin necesidad de esperar más.
+- Compra de **FISV** (5% de la cartera)
+  - *En cristiano:* La acción ha caído con fuerza unos días pero sigue por encima de su media de largo plazo. Apostamos a un rebote, con poco dinero porque está pegada a ese suelo.
+  - *Técnico:* RSI2 5.83 (sobreventa extrema), %B 0.07 junto a la banda inferior y precio 55.14 sobre SMA200 (54.34). Caída 20d de -11% moderada; objetivo SMA20 en 60.28 (+9%). Peso reducido porque el margen sobre SMA200 es solo del 1.5%.
+
+**Lo que descarta:** AAPL, WMT, AON, GILD, ORLY y DHI tienen RSI14 entre 45 y 55 y %B > 0.27: son caídas leves, no sobreventa real (RSI2 solo bajo por el movimiento de un día). EBAY y MSFT ya los tenemos y no amplío.
+
+**S&P 500 (el rival a batir)**: 101,243 € (+1.24%)

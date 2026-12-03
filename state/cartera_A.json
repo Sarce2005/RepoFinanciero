@@ -1,6 +1,6 @@
 {
   "agent": "A",
-  "cash": 35073.30605464912,
+  "cash": 31399.42517592077,
   "positions": {
     "EW": {
       "shares": 62,
@@ -52,10 +52,10 @@
       "ccy": "USD"
     },
     "REGN": {
-      "shares": 6,
-      "entry_price": 998.0999755859375,
+      "shares": 10,
+      "entry_price": 995.939990234375,
       "entry_date": "2026-11-30",
-      "cost_eur": 5505.43020568677,
+      "cost_eur": 9179.31108441512,
       "ccy": "USD"
     },
     "EL": {
@@ -75,19 +75,31 @@
   },
   "pending": [
     {
-      "id": "A-0034",
-      "created": "2026-12-02",
+      "id": "A-0035",
+      "created": "2026-12-03",
+      "action": "SELL",
+      "ticker": "GILD",
+      "weight": 0,
+      "fraction": 1.0,
+      "reason": "Es la posición más débil: -3.73% desde la entrada, histograma MACD negativo y RSI14 en 55.5, el más bajo de la cartera. Libera un hueco para una ruptura con más fuerza relativa.",
+      "plain": "Vendo la acción que peor se está comportando y cuyo impulso se apaga, para dar su sitio a otra que está arrancando con más fuerza.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0036",
+      "created": "2026-12-03",
       "action": "BUY",
-      "ticker": "REGN",
+      "ticker": "FFIV",
       "weight": 0.04,
       "fraction": 1.0,
-      "reason": "Cruce alcista del MACD (hist +0.07) con ruptura del máximo de 20 días, ADX 40.9 y cierre 1007.68 sobre SMA20 949 y SMA50 856. Es la señal más limpia y la posición solo pesa 5.6%, con ATR% 2.94, así que amplío de forma moderada.",
-      "plain": "REGN acaba de romper máximos con fuerza y el impulso se ha vuelto a girar al alza. Aprovecho para aumentar algo una posición que aún es pequeña.",
+      "reason": "Ruptura del máximo de 20 días con cierre de 391.9 (+18% en el día), sobre SMA50 (388.29) y SMA200 (368.89). ADX 35.4 y MACD hist +10.6. El ATR% de 4.5 es alto, así que el peso es solo del 4%.",
+      "plain": "La acción ha roto máximos con un salto fuerte y la tendencia es clara. Como es muy movida, pongo poco dinero para no arriesgar demasiado.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 99447.07396300744,
-  "last_run": "2026-12-02",
-  "next_id": 35
+  "last_equity": 99707.29185144632,
+  "last_run": "2026-12-03",
+  "next_id": 37
 }
