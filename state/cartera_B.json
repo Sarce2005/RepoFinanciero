@@ -1,14 +1,7 @@
 {
   "agent": "B",
-  "cash": 57525.38563934701,
+  "cash": 60240.7703454558,
   "positions": {
-    "ACN": {
-      "shares": 33,
-      "entry_price": 228.2100067138672,
-      "entry_date": "2026-11-19",
-      "cost_eur": 6870.553800050195,
-      "ccy": "USD"
-    },
     "MDT": {
       "shares": 68,
       "entry_price": 95.0,
@@ -50,35 +43,30 @@
       "entry_date": "2026-12-03",
       "cost_eur": 5879.041972345951,
       "ccy": "USD"
+    },
+    "FISV": {
+      "shares": 97,
+      "entry_price": 56.0,
+      "entry_date": "2026-12-04",
+      "cost_eur": 5028.536916021835,
+      "ccy": "USD"
     }
   },
   "pending": [
     {
-      "id": "B-0040",
-      "created": "2026-12-03",
+      "id": "B-0042",
+      "created": "2026-12-04",
       "action": "SELL",
-      "ticker": "ACN",
+      "ticker": "FISV",
       "weight": 0,
       "fraction": 1.0,
-      "reason": "El cierre 249.59 está por encima de la SMA20 (241.74) y la rentabilidad es +9.37%: el objetivo de reversión a la media está cumplido. RSI14 57.4, sin necesidad de esperar más.",
-      "plain": "La acción ya ha rebotado hasta su precio medio de las últimas 4 semanas y llevamos casi un 9% de ganancia. Toca recoger beneficios y no enamorarse.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "B-0041",
-      "created": "2026-12-03",
-      "action": "BUY",
-      "ticker": "FISV",
-      "weight": 0.05,
-      "fraction": 1.0,
-      "reason": "RSI2 5.83 (sobreventa extrema), %B 0.07 junto a la banda inferior y precio 55.14 sobre SMA200 (54.34). Caída 20d de -11% moderada; objetivo SMA20 en 60.28 (+9%). Peso reducido porque el margen sobre SMA200 es solo del 1.5%.",
-      "plain": "La acción ha caído con fuerza unos días pero sigue por encima de su media de largo plazo. Apostamos a un rebote, con poco dinero porque está pegada a ese suelo.",
+      "reason": "FISV ha perdido la SMA200, así que la condición de salud de la tesis ya no se cumple. Cierra a 54.01 (-3.55%) con RSI14 en 42, lejos de la sobreventa extrema. Se corta antes de que llegue al stop del -8%.",
+      "plain": "Compramos FISV porque parecía una empresa sana que había caído de más. Ha roto su media de largo plazo (SMA200), la idea ya no vale y salimos con una pérdida pequeña.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 101238.05732098068,
-  "last_run": "2026-12-03",
-  "next_id": 42
+  "last_equity": 101277.57504523345,
+  "last_run": "2026-12-04",
+  "next_id": 43
 }

@@ -1,6 +1,6 @@
 {
   "agent": "A",
-  "cash": 31399.42517592077,
+  "cash": 33204.54974427256,
   "positions": {
     "EW": {
       "shares": 62,
@@ -37,13 +37,6 @@
       "cost_eur": 7620.171245180509,
       "ccy": "USD"
     },
-    "GILD": {
-      "shares": 36,
-      "entry_price": 178.4499969482422,
-      "entry_date": "2026-11-25",
-      "cost_eur": 5857.655233129945,
-      "ccy": "USD"
-    },
     "SHW": {
       "shares": 14,
       "entry_price": 363.5,
@@ -71,35 +64,30 @@
       "entry_date": "2026-12-02",
       "cost_eur": 6888.023392217815,
       "ccy": "USD"
+    },
+    "FFIV": {
+      "shares": 11,
+      "entry_price": 389.9700012207031,
+      "entry_date": "2026-12-04",
+      "cost_eur": 3971.0537592181972,
+      "ccy": "USD"
     }
   },
   "pending": [
     {
-      "id": "A-0035",
-      "created": "2026-12-03",
-      "action": "SELL",
-      "ticker": "GILD",
-      "weight": 0,
-      "fraction": 1.0,
-      "reason": "Es la posición más débil: -3.73% desde la entrada, histograma MACD negativo y RSI14 en 55.5, el más bajo de la cartera. Libera un hueco para una ruptura con más fuerza relativa.",
-      "plain": "Vendo la acción que peor se está comportando y cuyo impulso se apaga, para dar su sitio a otra que está arrancando con más fuerza.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "A-0036",
-      "created": "2026-12-03",
+      "id": "A-0037",
+      "created": "2026-12-04",
       "action": "BUY",
-      "ticker": "FFIV",
+      "ticker": "REGN",
       "weight": 0.04,
       "fraction": 1.0,
-      "reason": "Ruptura del máximo de 20 días con cierre de 391.9 (+18% en el día), sobre SMA50 (388.29) y SMA200 (368.89). ADX 35.4 y MACD hist +10.6. El ATR% de 4.5 es alto, así que el peso es solo del 4%.",
-      "plain": "La acción ha roto máximos con un salto fuerte y la tendencia es clara. Como es muy movida, pongo poco dinero para no arriesgar demasiado.",
+      "reason": "REGN tiene cruce alcista del MACD (histograma +0.88) y ruptura del máximo de 20 días. Cierra a 1018.84, por encima de SMA50 (864) y SMA200 (759), con ADX 42.1. ATR% 2.77, así que añado un 4% y no más.",
+      "plain": "REGN acaba de superar su máximo de las últimas 4 semanas y tiene una tendencia muy fuerte. Compro un poco más, pero sin pasarme porque se mueve bastante.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 99707.29185144632,
-  "last_run": "2026-12-03",
-  "next_id": 37
+  "last_equity": 100291.27790619386,
+  "last_run": "2026-12-04",
+  "next_id": 38
 }
