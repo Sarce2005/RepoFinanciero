@@ -1421,3 +1421,62 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** AAPL, AON y BLK tienen RSI2 entre 4.6 y 7.8, pero su RSI14 está entre 47 y 52 y su %B entre 0.2 y 0.3. Es un retroceso leve, no pánico. MSFT ya está en cartera y su caída de 20 días del -15.9% me frena para ampliar.
 
 **S&P 500 (el rival a batir)**: 99,808 € (-0.19%)
+
+---
+
+## 2026-12-07
+
+### El Surfista: 100,315 € (+0.31%)
+
+**Ejecutado hoy a la apertura**
+- Compra de **REGN**: 4 acciones a 1018.86
+  - *Por qué (decidido el 2026-12-04):* REGN acaba de superar su máximo de las últimas 4 semanas y tiene una tendencia muy fuerte. Compro un poco más, pero sin pasarme porque se mueve bastante.
+
+**Cómo ve el mercado:** Las tendencias de la cartera siguen sanas: todos los valores cotizan por encima de su SMA50 y casi todos tienen ADX por encima de 27. Tres posiciones (EW, VLTO, COST) muestran el histograma MACD en negativo, pero es solo una pausa del impulso y no hay ruptura de la SMA50. Ya tengo 10 posiciones, así que solo puedo ampliar las que tengo.
+
+**Lo que ya tiene**
+- **EW** (+0.8% desde el 2026-11-16, pesa un 6%): **MANTENER**. Cierre 107.88 sobre SMA20 105.45 y SMA50 95.92, ADX 29.5. El MACD negativo es una señal aislada; vigilo si cierra bajo la SMA20/SMA50.
+- **VLTO** (+0.3% desde el 2026-11-17, pesa un 8%): **MANTENER**. ADX 38.5 y precio sobre SMA50 (109.01). El histograma MACD negativo es una pausa, sin ruptura de estructura.
+- **COST** (+0.7% desde el 2026-11-19, pesa un 9%): **MANTENER**. ADX 47.8, precio 1096.73 sobre SMA50 1001. Solo avisa el MACD; la tendencia sigue intacta.
+- **DIS** (+9.8% desde el 2026-11-20, pesa un 6%): **AMPLIAR**. Ruptura de 20 días, ADX 49.4, +9.8% desde la entrada. RSI 74.7 está algo estirado, por eso solo amplío 3%.
+- **TGT** (+5.1% desde el 2026-11-23, pesa un 8%): **MANTENER**. ADX 37, +5.1%, sobre SMA50 159.48 y MACD positivo.
+- **SHW** (-0.9% desde el 2026-11-27, pesa un 5%): **MANTENER**. -0.9% pero sobre SMA20 y SMA50, ADX 30.4, MACD positivo. No hay señal de salida.
+- **REGN** (+3.3% desde el 2026-11-30, pesa un 13%): **MANTENER**. ADX 43, ruptura de 20 días, pero ya pesa 13.4%; no amplío por concentración y RSI 72.
+- **EL** (-1.4% desde el 2026-12-01, pesa un 4%): **MANTENER**. -1.4%, pero sobre SMA50 105.19, ADX 27.3 y MACD positivo. El ATR alto (3.4%) lo cubre el stop automático.
+- **UPS** (-0.4% desde el 2026-12-02, pesa un 7%): **MANTENER**. Caída de -2.5% hoy pero sigue sobre SMA20 112.1 y SMA50 103.87, ADX 42.8, MACD aún positivo.
+- **FFIV** (+1.5% desde el 2026-12-04, pesa un 4%): **MANTENER**. Entrada reciente, MACD hist +13.8, ADX 35.9, sobre SMA50 386. Volatilidad alta (ATR 5%), no amplío.
+
+**Decide para mañana**
+- Compra de **DIS** (3% de la cartera)
+  - *En cristiano:* DIS rompe sus máximos de las últimas 4 semanas con una tendencia muy fuerte. Sumo algo más a una posición que ya va ganando casi un 10%.
+  - *Técnico:* Ampliación: ruptura del máximo de 20 días con cierre 132.94 (+2.24%), muy por encima de SMA20 123.54, SMA50 115.11 y SMA200 104.8. ADX 49.4 indica tendencia muy fuerte y MACD hist +0.68. ATR 2.18%, volatilidad moderada, así que sube el peso de 6.5% a ~9.5%.
+
+**Lo que descarta:** No puedo abrir valores nuevos porque ya tengo 10 posiciones. FTNT cae -5.5% hoy con ATR 5.4%, por debajo de su SMA20 en tendencia de ruptura, y SPGI tiene cruce MACD pero ADX/impulso modestos; se quedan fuera.
+
+### El Contrarian: 101,636 € (+1.64%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **FISV**: 97 acciones a 54.74 → resultado **-127 €**
+  - *Por qué (decidido el 2026-12-04):* Compramos FISV porque parecía una empresa sana que había caído de más. Ha roto su media de largo plazo (SMA200), la idea ya no vale y salimos con una pérdida pequeña.
+
+**Cómo ve el mercado:** Mercado con retrocesos puntuales: varias de mis posiciones están por debajo de su SMA 20 pero sin llegar a objetivo ni a stop. Solo BLK ofrece una sobreventa de corto plazo limpia (RSI2 3.8) con tendencia sana de fondo. Mantengo mucha liquidez (64%).
+
+**Lo que ya tiene**
+- **MDT** (-0.9% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 41.6, -0.9%; aún lejos de SMA20 (98.41), sin señal de salida ni stop.
+- **WST** (-0.5% desde el 2026-11-27, pesa un 7%): **MANTENER**. -0.5%, RSI14 41.9; objetivo SMA20 391 sigue pendiente de alcanzarse.
+- **EBAY** (+0.9% desde el 2026-12-01, pesa un 6%): **MANTENER**. +0.9%, RSI14 39.7; objetivo SMA20 115.4 (+5%) por recorrer.
+- **MSFT** (-3.6% desde el 2026-12-02, pesa un 5%): **MANTENER**. -3.65% con RSI14 32.6 (cerca de sobreventa); el rebote hacia SMA20 (497) es el plan, el stop del -8% protege. No amplío para no concentrar.
+- **CAH** (+1.1% desde el 2026-12-02, pesa un 6%): **MANTENER**. +1.1%, RSI14 49.2; SMA20 275.65 aún por encima del precio 268.
+- **HCA** (+4.7% desde el 2026-12-03, pesa un 6%): **MANTENER**. +4.7%, RSI14 49.2; falta ~2% hasta SMA20 (485.8), sin señal de salida.
+
+**Decide para mañana**
+- Compra de **BLK** (7% de la cartera)
+  - *En cristiano:* BlackRock ha caído mucho en un solo día dentro de una tendencia alcista de largo plazo. Apuesto a que recupere hacia su precio medio de las últimas 4 semanas.
+  - *Técnico:* RSI2 3.81 (sobreventa extrema), precio 1134 un 6.3% sobre la SMA200 (1066.7) y sobre la SMA50 (1137.9 casi igual). Caída de 20 días de solo -3.8%, no estructural; objetivo SMA20 en 1171 (+3.3%).
+- Compra de **FDX** (4% de la cartera)
+  - *En cristiano:* FedEx ha tenido un susto de un día y aún se sostiene sobre su media de 200 días, aunque por poco. Entro con poco dinero por si pierde ese soporte.
+  - *Técnico:* RSI2 6.18 tras caída de -4.67% en un día; cierre 309.15 justo sobre la SMA200 (308.51) y cerca de la SMA50. Objetivo SMA20 en 317.5 (+2.7%); tamaño pequeño porque el filtro de salud está al límite y el RSI14 es 45.
+
+**Lo que descarta:** APH: cierra solo 0.5% sobre su SMA200 con ATR 5.5% (muy volátil) y RSI14 46.8, caída poco convincente y riesgo de stop. FDX entra pero con peso reducido por la misma razón.
+
+**S&P 500 (el rival a batir)**: 98,712 € (-1.29%)

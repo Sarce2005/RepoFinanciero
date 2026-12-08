@@ -1,6 +1,6 @@
 {
   "agent": "A",
-  "cash": 33204.54974427256,
+  "cash": 29434.751116533705,
   "positions": {
     "EW": {
       "shares": 62,
@@ -45,10 +45,10 @@
       "ccy": "USD"
     },
     "REGN": {
-      "shares": 10,
-      "entry_price": 995.939990234375,
+      "shares": 14,
+      "entry_price": 1002.4885602678571,
       "entry_date": "2026-11-30",
-      "cost_eur": 9179.31108441512,
+      "cost_eur": 12949.109712153973,
       "ccy": "USD"
     },
     "EL": {
@@ -75,19 +75,19 @@
   },
   "pending": [
     {
-      "id": "A-0037",
-      "created": "2026-12-04",
+      "id": "A-0038",
+      "created": "2026-12-07",
       "action": "BUY",
-      "ticker": "REGN",
-      "weight": 0.04,
+      "ticker": "DIS",
+      "weight": 0.03,
       "fraction": 1.0,
-      "reason": "REGN tiene cruce alcista del MACD (histograma +0.88) y ruptura del máximo de 20 días. Cierra a 1018.84, por encima de SMA50 (864) y SMA200 (759), con ADX 42.1. ATR% 2.77, así que añado un 4% y no más.",
-      "plain": "REGN acaba de superar su máximo de las últimas 4 semanas y tiene una tendencia muy fuerte. Compro un poco más, pero sin pasarme porque se mueve bastante.",
+      "reason": "Ampliación: ruptura del máximo de 20 días con cierre 132.94 (+2.24%), muy por encima de SMA20 123.54, SMA50 115.11 y SMA200 104.8. ADX 49.4 indica tendencia muy fuerte y MACD hist +0.68. ATR 2.18%, volatilidad moderada, así que sube el peso de 6.5% a ~9.5%.",
+      "plain": "DIS rompe sus máximos de las últimas 4 semanas con una tendencia muy fuerte. Sumo algo más a una posición que ya va ganando casi un 10%.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 100291.27790619386,
-  "last_run": "2026-12-04",
-  "next_id": 38
+  "last_equity": 100314.50622884404,
+  "last_run": "2026-12-07",
+  "next_id": 39
 }

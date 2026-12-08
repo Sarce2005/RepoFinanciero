@@ -1,6 +1,6 @@
 {
   "agent": "B",
-  "cash": 60240.7703454558,
+  "cash": 65142.52540705424,
   "positions": {
     "MDT": {
       "shares": 68,
@@ -43,30 +43,35 @@
       "entry_date": "2026-12-03",
       "cost_eur": 5879.041972345951,
       "ccy": "USD"
-    },
-    "FISV": {
-      "shares": 97,
-      "entry_price": 56.0,
-      "entry_date": "2026-12-04",
-      "cost_eur": 5028.536916021835,
-      "ccy": "USD"
     }
   },
   "pending": [
     {
-      "id": "B-0042",
-      "created": "2026-12-04",
-      "action": "SELL",
-      "ticker": "FISV",
-      "weight": 0,
+      "id": "B-0043",
+      "created": "2026-12-07",
+      "action": "BUY",
+      "ticker": "BLK",
+      "weight": 0.07,
       "fraction": 1.0,
-      "reason": "FISV ha perdido la SMA200, así que la condición de salud de la tesis ya no se cumple. Cierra a 54.01 (-3.55%) con RSI14 en 42, lejos de la sobreventa extrema. Se corta antes de que llegue al stop del -8%.",
-      "plain": "Compramos FISV porque parecía una empresa sana que había caído de más. Ha roto su media de largo plazo (SMA200), la idea ya no vale y salimos con una pérdida pequeña.",
+      "reason": "RSI2 3.81 (sobreventa extrema), precio 1134 un 6.3% sobre la SMA200 (1066.7) y sobre la SMA50 (1137.9 casi igual). Caída de 20 días de solo -3.8%, no estructural; objetivo SMA20 en 1171 (+3.3%).",
+      "plain": "BlackRock ha caído mucho en un solo día dentro de una tendencia alcista de largo plazo. Apuesto a que recupere hacia su precio medio de las últimas 4 semanas.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "B-0044",
+      "created": "2026-12-07",
+      "action": "BUY",
+      "ticker": "FDX",
+      "weight": 0.04,
+      "fraction": 1.0,
+      "reason": "RSI2 6.18 tras caída de -4.67% en un día; cierre 309.15 justo sobre la SMA200 (308.51) y cerca de la SMA50. Objetivo SMA20 en 317.5 (+2.7%); tamaño pequeño porque el filtro de salud está al límite y el RSI14 es 45.",
+      "plain": "FedEx ha tenido un susto de un día y aún se sostiene sobre su media de 200 días, aunque por poco. Entro con poco dinero por si pierde ese soporte.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 101277.57504523345,
-  "last_run": "2026-12-04",
-  "next_id": 43
+  "last_equity": 101636.37648320777,
+  "last_run": "2026-12-07",
+  "next_id": 45
 }
