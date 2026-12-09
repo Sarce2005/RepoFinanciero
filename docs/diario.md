@@ -1480,3 +1480,72 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** APH: cierra solo 0.5% sobre su SMA200 con ATR 5.5% (muy volátil) y RSI14 46.8, caída poco convincente y riesgo de stop. FDX entra pero con peso reducido por la misma razón.
 
 **S&P 500 (el rival a batir)**: 98,712 € (-1.29%)
+
+---
+
+## 2026-12-08
+
+### El Surfista: 99,955 € (-0.04%)
+
+**Ejecutado hoy a la apertura**
+- Compra de **DIS**: 24 acciones a 133.5
+  - *Por qué (decidido el 2026-12-07):* DIS rompe sus máximos de las últimas 4 semanas con una tendencia muy fuerte. Sumo algo más a una posición que ya va ganando casi un 10%.
+
+**Cómo ve el mercado:** La tendencia sigue sana en la mayoría de la cartera: todos los valores cotizan sobre la SMA50 y con ADX por encima de 27. Aparecen señales de fatiga (MACD negativo) en EW, VLTO, COST y SHW, pero sin ruptura de la SMA50. Hay varios gaps alcistas por resultados (FTNT, PANW, FFIV) con volatilidad muy alta.
+
+**Lo que ya tiene**
+- **EW** (+0.1% desde el 2026-11-16, pesa un 6%): **MANTENER**. ADX 29.2 y precio sobre SMA50 (96.3); el MACD negativo es aviso, pero no hay ruptura. Vigilar.
+- **VLTO** (-0.4% desde el 2026-11-17, pesa un 8%): **MANTENER**. ADX 36.6, precio 118.4 sobre SMA20 y SMA50 (109.5). MACD negativo, pero la tendencia sigue intacta.
+- **COST** (-0.3% desde el 2026-11-19, pesa un 9%): **MANTENER**. ADX 46.6 muy fuerte, cierre 1086 sobre SMA20 (1079) y SMA50 (1005). El MACD negativo es solo una pausa de momento.
+- **DIS** (+6.5% desde el 2026-11-20, pesa un 9%): **MANTENER**. +6.5%, ADX 50.9 y MACD sin señal de salida. RSI 74.9 está alto, pero en tendencia fuerte puede seguir.
+- **TGT** (+2.2% desde el 2026-11-23, pesa un 8%): **MANTENER**. ADX 37, sobre SMA50 (159.8) y sin señales de salida. +2.2%.
+- **SHW** (-2.4% desde el 2026-11-27, pesa un 5%): **VENDER**. Pierde impulso (MACD negativo, ADX 29.3, -2.4%); mejor reasignar el capital.
+- **REGN** (+5.8% desde el 2026-11-30, pesa un 14%): **MANTENER**. Ruptura de 20 días, ADX 44.3, +5.8%. Ya pesa 13.7% y RSI 75, así que no amplío.
+- **EL** (+0.2% desde el 2026-12-01, pesa un 4%): **MANTENER**. ADX 27, sobre SMA20 (110.2) y SMA50 (105.6), sin señales de salida.
+- **UPS** (-1.7% desde el 2026-12-02, pesa un 7%): **MANTENER**. ADX 41.2 y precio sobre SMA50 (104.3). La caída de -1.7% es ruido dentro de la tendencia.
+- **FFIV** (+5.8% desde el 2026-12-04, pesa un 4%): **MANTENER**. +5.8% tras el gap alcista, ADX 36.5, MACD hist +14.9. Posición pequeña por su volatilidad (ATR 5%).
+
+**Decide para mañana**
+- Venta de **SHW** (100% de la posición)
+  - *En cristiano:* Vendo la acción que peor se comporta y cuyo impulso se está agotando. Libero hueco para una idea con más fuerza.
+  - *Técnico:* Es la posición más débil: -2.4% desde la entrada, ADX 29.3 (el más bajo junto a EW), RSI 53 y histograma MACD negativo. El cierre (354.7) está a solo un 4% de la SMA50 (340.3) y el impulso se apaga.
+- Compra de **FTNT** (4% de la cartera)
+  - *En cristiano:* La acción acaba de romper máximos con fuerza tras un salto de precio. Es muy volátil, así que pongo poco dinero.
+  - *Técnico:* Ruptura del máximo de 20 días con +9.6% en el día, cierre 184.56 sobre SMA20 (140.8), SMA50 (156.6) y SMA200 (135.7), MACD hist +6.97 y ADX 31.3. El ATR% de 5.3 es alto, por eso entro solo con un 4%.
+
+**Lo que descarta:** PANW: ADX 25.6 justo en el límite, sin ruptura de 20 días y ATR 5.4%. PG, YUM y CME: cruce MACD con histograma casi cero (impulso débil). MAR tiene MACD negativo. No añado más para evitar sobrecargar la cartera con 10 posiciones.
+
+### El Contrarian: 101,222 € (+1.22%)
+
+**Ejecutado hoy a la apertura**
+- Compra de **BLK**: 6 acciones a 1129.6801
+  - *Por qué (decidido el 2026-12-07):* BlackRock ha caído mucho en un solo día dentro de una tendencia alcista de largo plazo. Apuesto a que recupere hacia su precio medio de las últimas 4 semanas.
+- Compra de **FDX**: 14 acciones a 311.99
+  - *Por qué (decidido el 2026-12-07):* FedEx ha tenido un susto de un día y aún se sostiene sobre su media de 200 días, aunque por poco. Entro con poco dinero por si pierde ese soporte.
+
+**Cómo ve el mercado:** Hay muchas caídas pequeñas, pero pocas sobreventas profundas. Casi todos los candidatos tienen RSI2 bajo con RSI14 entre 38 y 56, así que son retrocesos suaves y no pánico. Mi cartera ya tiene un 46% invertido en rebotes que aún no han llegado a la SMA20, así que añado poco y con selectividad.
+
+**Lo que ya tiene**
+- **MDT** (-1.4% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 40.5, el precio (93.7) sigue lejos de la SMA20 (97.95) y no hay señal de salida. Espero el rebote.
+- **WST** (-4.2% desde el 2026-11-27, pesa un 6%): **MANTENER**. Pierde un 4.2% pero queda lejos del stop del -8%. RSI14 34.9 está cerca de sobreventa y la SMA20 está en 388.7. No amplío para no concentrar riesgo.
+- **EBAY** (-0.3% desde el 2026-12-01, pesa un 6%): **MANTENER**. Casi plana (-0.35%), RSI14 37.5 y SMA20 en 114.8, un 6% por encima. El rebote aún no ha llegado.
+- **MSFT** (+0.2% desde el 2026-12-02, pesa un 6%): **MANTENER**. +0.2%, RSI14 42.4 y SMA20 en 493.6, así que queda recorrido hasta el objetivo.
+- **CAH** (+1.6% desde el 2026-12-02, pesa un 6%): **MANTENER**. +1.6%, RSI14 50.7 y SMA20 en 275.4. El objetivo está a un 2% y no hay señal de venta.
+- **HCA** (+2.9% desde el 2026-12-03, pesa un 6%): **MANTENER**. +2.85%, RSI14 46.1 y SMA20 en 483.9, todavía un 3.6% por encima del precio.
+- **BLK** (+0.5% desde el 2026-12-08, pesa un 6%): **MANTENER**. Entrada de hoy (+0.48%), RSI14 46.2 y SMA20 en 1161.5. Hay que dejar madurar la operación.
+- **FDX** (-1.2% desde el 2026-12-08, pesa un 4%): **VENDER**. Ha perdido la SMA200, así que la tesis ya no es válida.
+
+**Decide para mañana**
+- Venta de **FDX** (100% de la posición)
+  - *En cristiano:* La acción ha caído por debajo de su media de largo plazo (200 días). Mi método solo compra empresas sanas, así que la vendo ahora, cuando la pérdida es pequeña.
+  - *Técnico:* FDX ha perdido la SMA200, que es mi filtro de salud. La tesis de 'sana pero castigada' ya no se cumple (cierre 308.09, RSI14 44.7, rent. -1.25%). Salgo con pérdida pequeña antes de que se agrave.
+- Compra de **MPC** (6% de la cartera)
+  - *En cristiano:* Ha caído varios días seguidos y el indicador de sobreventa a muy corto plazo está en mínimos, pero sigue muy por encima de su media de 200 días. Apuesto a un rebote hacia su media de 20 días.
+  - *Técnico:* RSI2 5.3 (sobreventa extrema) con el precio un 15% por encima de la SMA200 (362 frente a 314), así que la tendencia de fondo sigue sana. Cae 6.9% en 20 días, sin señal de hundimiento estructural. El objetivo es la SMA20 en 377.67, un +4%.
+- Compra de **DAL** (4% de la cartera)
+  - *En cristiano:* Ha caído con fuerza y está sobrevendida, pero apenas se mantiene sobre su media de largo plazo. Compro una cantidad pequeña por si el rebote falla.
+  - *Técnico:* RSI2 6.1 y RSI14 40.8, con el precio aún sobre la SMA200 (79.44 frente a 78.39) y %B de 0.10 cerca de la banda inferior. La caída de 20 días es grande (-13.5%) y el margen sobre la SMA200 es estrecho, por eso el peso es pequeño. El objetivo es la SMA20 en 84.45, un +6%.
+
+**Lo que descarta:** XEL, CSX, UNP, SBUX y LOW tienen RSI2 bajo, pero su RSI14 está entre 47 y 56 y sus caídas de 20 días son mínimas. Son retrocesos leves y no sobreventa real, y comprarlos solo añadiría comisiones y exposición. SBUX y LOW además tienen %B de 0.5 o más y están lejos de la banda inferior.
+
+**S&P 500 (el rival a batir)**: 98,729 € (-1.27%)

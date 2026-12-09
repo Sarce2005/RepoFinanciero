@@ -1,6 +1,6 @@
 {
   "agent": "A",
-  "cash": 29434.751116533705,
+  "cash": 26484.636525139616,
   "positions": {
     "EW": {
       "shares": 62,
@@ -24,10 +24,10 @@
       "ccy": "USD"
     },
     "DIS": {
-      "shares": 53,
-      "entry_price": 121.02999877929688,
+      "shares": 77,
+      "entry_price": 124.91675240652901,
       "entry_date": "2026-11-20",
-      "cost_eur": 5850.819084024514,
+      "cost_eur": 8800.933675418602,
       "ccy": "USD"
     },
     "TGT": {
@@ -75,19 +75,31 @@
   },
   "pending": [
     {
-      "id": "A-0038",
-      "created": "2026-12-07",
-      "action": "BUY",
-      "ticker": "DIS",
-      "weight": 0.03,
+      "id": "A-0039",
+      "created": "2026-12-08",
+      "action": "SELL",
+      "ticker": "SHW",
+      "weight": 0,
       "fraction": 1.0,
-      "reason": "Ampliación: ruptura del máximo de 20 días con cierre 132.94 (+2.24%), muy por encima de SMA20 123.54, SMA50 115.11 y SMA200 104.8. ADX 49.4 indica tendencia muy fuerte y MACD hist +0.68. ATR 2.18%, volatilidad moderada, así que sube el peso de 6.5% a ~9.5%.",
-      "plain": "DIS rompe sus máximos de las últimas 4 semanas con una tendencia muy fuerte. Sumo algo más a una posición que ya va ganando casi un 10%.",
+      "reason": "Es la posición más débil: -2.4% desde la entrada, ADX 29.3 (el más bajo junto a EW), RSI 53 y histograma MACD negativo. El cierre (354.7) está a solo un 4% de la SMA50 (340.3) y el impulso se apaga.",
+      "plain": "Vendo la acción que peor se comporta y cuyo impulso se está agotando. Libero hueco para una idea con más fuerza.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0040",
+      "created": "2026-12-08",
+      "action": "BUY",
+      "ticker": "FTNT",
+      "weight": 0.04,
+      "fraction": 1.0,
+      "reason": "Ruptura del máximo de 20 días con +9.6% en el día, cierre 184.56 sobre SMA20 (140.8), SMA50 (156.6) y SMA200 (135.7), MACD hist +6.97 y ADX 31.3. El ATR% de 5.3 es alto, por eso entro solo con un 4%.",
+      "plain": "La acción acaba de romper máximos con fuerza tras un salto de precio. Es muy volátil, así que pongo poco dinero.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 100314.50622884404,
-  "last_run": "2026-12-07",
-  "next_id": 39
+  "last_equity": 99955.2577826939,
+  "last_run": "2026-12-08",
+  "next_id": 41
 }
