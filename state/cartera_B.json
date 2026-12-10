@@ -1,6 +1,6 @@
 {
   "agent": "B",
-  "cash": 54879.79108240144,
+  "cash": 48866.690774828494,
   "positions": {
     "MDT": {
       "shares": 68,
@@ -51,53 +51,60 @@
       "cost_eur": 6240.984288500926,
       "ccy": "USD"
     },
-    "FDX": {
-      "shares": 14,
-      "entry_price": 311.989990234375,
-      "entry_date": "2026-12-08",
-      "cost_eur": 4021.7500361518737,
+    "MPC": {
+      "shares": 18,
+      "entry_price": 358.9800109863281,
+      "entry_date": "2026-12-09",
+      "cost_eur": 5952.594033475954,
+      "ccy": "USD"
+    },
+    "DAL": {
+      "shares": 55,
+      "entry_price": 79.12000274658203,
+      "entry_date": "2026-12-09",
+      "cost_eur": 4008.782337383764,
       "ccy": "USD"
     }
   },
   "pending": [
     {
-      "id": "B-0045",
-      "created": "2026-12-08",
+      "id": "B-0048",
+      "created": "2026-12-09",
       "action": "SELL",
-      "ticker": "FDX",
+      "ticker": "EBAY",
       "weight": 0,
       "fraction": 1.0,
-      "reason": "FDX ha perdido la SMA200, que es mi filtro de salud. La tesis de 'sana pero castigada' ya no se cumple (cierre 308.09, RSI14 44.7, rent. -1.25%). Salgo con pérdida pequeña antes de que se agrave.",
-      "plain": "La acción ha caído por debajo de su media de largo plazo (200 días). Mi método solo compra empresas sanas, así que la vendo ahora, cuando la pérdida es pequeña.",
+      "reason": "EBAY ha perdido la SMA200, así que ya no cumple el filtro de salud. RSI14 35.1, precio 106.58 frente a SMA20 113.98 y SMA50 115.69. La tesis de reversión de una empresa sana castigada se rompe.",
+      "plain": "La acción ha caído por debajo de su media de largo plazo (200 días). Ya no es una empresa sana con un susto puntual, así que salgo antes de que la caída se agrave.",
       "kind": "agente",
       "age": 0
     },
     {
-      "id": "B-0046",
-      "created": "2026-12-08",
+      "id": "B-0049",
+      "created": "2026-12-09",
       "action": "BUY",
-      "ticker": "MPC",
-      "weight": 0.06,
+      "ticker": "CSX",
+      "weight": 0.05,
       "fraction": 1.0,
-      "reason": "RSI2 5.3 (sobreventa extrema) con el precio un 15% por encima de la SMA200 (362 frente a 314), así que la tendencia de fondo sigue sana. Cae 6.9% en 20 días, sin señal de hundimiento estructural. El objetivo es la SMA20 en 377.67, un +4%.",
-      "plain": "Ha caído varios días seguidos y el indicador de sobreventa a muy corto plazo está en mínimos, pero sigue muy por encima de su media de 200 días. Apuesto a un rebote hacia su media de 20 días.",
+      "reason": "CSX tiene RSI2 de 2.19 (sobreventa extrema) y cotiza a 49.70, un 5.8% por encima de la SMA200 (46.97). La caída de 20 días es de solo -2.4%, así que no parece estructural. El objetivo es la SMA20 en 51.19, un +3%.",
+      "plain": "La acción ha bajado varios días seguidos de forma muy rápida, pero sigue en tendencia alcista de largo plazo. Apuesto a un rebote hacia su media de 20 días. Pongo poco dinero porque la señal es corta.",
       "kind": "agente",
       "age": 0
     },
     {
-      "id": "B-0047",
-      "created": "2026-12-08",
+      "id": "B-0050",
+      "created": "2026-12-09",
       "action": "BUY",
-      "ticker": "DAL",
-      "weight": 0.04,
+      "ticker": "XEL",
+      "weight": 0.05,
       "fraction": 1.0,
-      "reason": "RSI2 6.1 y RSI14 40.8, con el precio aún sobre la SMA200 (79.44 frente a 78.39) y %B de 0.10 cerca de la banda inferior. La caída de 20 días es grande (-13.5%) y el margen sobre la SMA200 es estrecho, por eso el peso es pequeño. El objetivo es la SMA20 en 84.45, un +6%.",
-      "plain": "Ha caído con fuerza y está sobrevendida, pero apenas se mantiene sobre su media de largo plazo. Compro una cantidad pequeña por si el rebote falla.",
+      "reason": "XEL tiene RSI2 de 4.29 y %B de 0.04, es decir, está pegada a la banda inferior de Bollinger. Está por encima de la SMA200 (77.95) y la SMA50 (78.12), y la caída de 20 días es de solo -1%. El objetivo es la SMA20 en 80.88, un +2%.",
+      "plain": "Es una acción estable que ha tocado el suelo de su rango habitual en pocos días. Suele volver a la media, pero el recorrido es pequeño. Por eso la posición es pequeña.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 101222.26973955867,
-  "last_run": "2026-12-08",
-  "next_id": 48
+  "last_equity": 101235.32168360824,
+  "last_run": "2026-12-09",
+  "next_id": 51
 }
