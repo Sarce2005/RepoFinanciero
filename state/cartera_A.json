@@ -1,6 +1,6 @@
 {
   "agent": "A",
-  "cash": 27218.48966252865,
+  "cash": 33740.01968615105,
   "positions": {
     "EW": {
       "shares": 62,
@@ -51,13 +51,6 @@
       "cost_eur": 3913.7013388633873,
       "ccy": "USD"
     },
-    "UPS": {
-      "shares": 64,
-      "entry_price": 116.5,
-      "entry_date": "2026-12-02",
-      "cost_eur": 6888.023392217815,
-      "ccy": "USD"
-    },
     "FFIV": {
       "shares": 11,
       "entry_price": 389.9700012207031,
@@ -75,19 +68,43 @@
   },
   "pending": [
     {
-      "id": "A-0041",
-      "created": "2026-12-09",
+      "id": "A-0042",
+      "created": "2026-12-10",
       "action": "SELL",
-      "ticker": "UPS",
+      "ticker": "COST",
       "weight": 0.0,
       "fraction": 1.0,
-      "reason": "Trailing stop 2xATR: cierre 113.80 < 113.85 (máximo desde la entrada 119.13)",
+      "reason": "Trailing stop 2xATR: cierre 1066.32 < 1068.70 (máximo desde la entrada 1105.04)",
+      "plain": "",
+      "kind": "stop",
+      "age": 0
+    },
+    {
+      "id": "A-0043",
+      "created": "2026-12-10",
+      "action": "SELL",
+      "ticker": "TGT",
+      "weight": 0.0,
+      "fraction": 1.0,
+      "reason": "Trailing stop 2xATR: cierre 164.99 < 168.09 (máximo desde la entrada 178.70)",
+      "plain": "",
+      "kind": "stop",
+      "age": 0
+    },
+    {
+      "id": "A-0044",
+      "created": "2026-12-10",
+      "action": "SELL",
+      "ticker": "EL",
+      "weight": 0.0,
+      "fraction": 1.0,
+      "reason": "Trailing stop 2xATR: cierre 107.24 < 109.77 (máximo desde la entrada 117.72)",
       "plain": "",
       "kind": "stop",
       "age": 0
     }
   ],
-  "last_equity": 99348.97966546881,
-  "last_run": "2026-12-09",
-  "next_id": 42
+  "last_equity": 97646.55377717207,
+  "last_run": "2026-12-10",
+  "next_id": 45
 }

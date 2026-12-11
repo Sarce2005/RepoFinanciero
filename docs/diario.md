@@ -1619,3 +1619,74 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** Descarto KDP, UNP, EXC, SO, EMR, UPS, SBUX y GPN. Su RSI14 está en 44-56 y el %B es mayor que 0.2, así que la sobreventa es débil y solo la marca el RSI2. GPN cayó un 9% en 20 días y KDP también, con más riesgo estructural. UPS y SBUX ya están sobre su SMA20. Ya tengo muchas posiciones abiertas y no quiero sobreoperar.
 
 **S&P 500 (el rival a batir)**: 98,791 € (-1.21%)
+
+---
+
+## 2026-12-10
+
+### El Surfista: 97,647 € (-2.35%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **UPS**: 64 acciones a 111.1 → resultado **-366 €**
+  - *Por qué (decidido el 2026-12-09):* stop automático. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado.
+
+**Cómo ve el mercado:** Hoy el mercado cae con fuerza en casi todos los candidatos (-2% a -4%), y saltan tres trailing stops (COST, TGT, EL). Sin rupturas de 20 días ni cruces nuevos del MACD, no hay señal limpia para añadir. Tengo un 34% en liquidez y prefiero esperar.
+
+**Lo que ya tiene**
+- **EW** (-1.8% desde el 2026-11-16, pesa un 6%): **MANTENER**. Cierre 105.06 sobre SMA50 (97.06), ADX 27.3. El histograma MACD es negativo pero la tendencia sigue intacta. Vigilar el stop.
+- **VLTO** (-2.8% desde el 2026-11-17, pesa un 8%): **MANTENER**. Cierre 115.52 sobre SMA50 (110.32) con ADX 32.7, pero RSI 47.9 y MACD negativo muestran impulso débil. Si pierde la SMA50 se vende.
+- **DIS** (+6.0% desde el 2026-11-20, pesa un 10%): **MANTENER**. Es la mejor posición: ADX 52.4, +6%, SMA20 y SMA50 alcistas. RSI 72 está algo sobrecomprado, así que no amplío.
+- **REGN** (+3.3% desde el 2026-11-30, pesa un 14%): **MANTENER**. ADX 46.4, cierre 1035.6 muy sobre SMA50 (886.88), MACD positivo. Ya pesa 13.6%, no amplío.
+- **FFIV** (-0.7% desde el 2026-12-04, pesa un 4%): **MANTENER**. Cierre 387.27 apenas sobre SMA50 (383.98), MACD positivo (hist 12.0) y ADX 36.6. Tendencia viva, pero con poco margen sobre la SMA50.
+- **FTNT** (-5.3% desde el 2026-12-09, pesa un 4%): **MANTENER**. Entró ayer y está en -5.3% tras un -2.5% diario. Sigue sobre SMA50 (156.49), ADX 32.8 y MACD positivo. Es muy volátil (ATR 5.7%) y el stop limita el riesgo.
+- **COST**: **STOP automático**, se vende mañana. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado. (Trailing stop 2xATR: cierre 1066.32 < 1068.70 (máximo desde la entrada 1105.04))
+- **TGT**: **STOP automático**, se vende mañana. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado. (Trailing stop 2xATR: cierre 164.99 < 168.09 (máximo desde la entrada 178.70))
+- **EL**: **STOP automático**, se vende mañana. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado. (Trailing stop 2xATR: cierre 107.24 < 109.77 (máximo desde la entrada 117.72))
+
+**Decide para mañana:** no operar. No ve una señal clara.
+
+**Lo que descarta:** PANW, CSCO e IBM tienen buena tendencia, pero hoy caen un 3-4% y no tienen ruptura reciente. PANW y CSCO además tienen ATR alto, cerca del 4-6%. Los demás tienen ADX bajo o MACD plano. Hoy no compro nada.
+
+### El Contrarian: 100,192 € (+0.19%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **EBAY**: 60 acciones a 106.44 → resultado **-132 €**
+  - *Por qué (decidido el 2026-12-09):* La acción ha caído por debajo de su media de largo plazo (200 días). Ya no es una empresa sana con un susto puntual, así que salgo antes de que la caída se agrave.
+- Compra de **CSX**: 113 acciones a 48.72
+  - *Por qué (decidido el 2026-12-09):* La acción ha bajado varios días seguidos de forma muy rápida, pero sigue en tendencia alcista de largo plazo. Apuesto a un rebote hacia su media de 20 días. Pongo poco dinero porque la señal es corta.
+- Compra de **XEL**: 69 acciones a 78.92
+  - *Por qué (decidido el 2026-12-09):* Es una acción estable que ha tocado el suelo de su rango habitual en pocos días. Suele volver a la media, pero el recorrido es pequeño. Por eso la posición es pequeña.
+
+**Cómo ve el mercado:** Mercado con caídas generalizadas: casi todos los candidatos bajan un 3-5% en el día con RSI2 por debajo de 6. Mi cartera ya tiene 10 posiciones, la mayoría en pérdidas pequeñas esperando el rebote. Dos de ellas (MSFT y XEL) han roto la SMA200, así que dejan de cumplir mi tesis y libero sus huecos.
+
+**Lo que ya tiene**
+- **MDT** (-5.4% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 31.7 (cerca de sobreventa) y precio 89.86 sobre SMA200 87.03. Pérdida -5.4%, aún dentro del stop; rebote hacia SMA20 96.94 pendiente.
+- **WST** (-2.8% desde el 2026-11-27, pesa un 7%): **MANTENER**. -2.8%, RSI14 39.2, lejos del objetivo SMA20 383.72. Sin señal de salida.
+- **MSFT** (-7.2% desde el 2026-12-02, pesa un 5%): **VENDER**. Ha perdido la SMA200; -7.2% cerca del stop. Se cierra la tesis.
+- **CAH** (+1.1% desde el 2026-12-02, pesa un 6%): **MANTENER**. +1.05%, RSI14 48.9, aún por debajo de SMA20 274.46 que es mi objetivo.
+- **HCA** (+5.1% desde el 2026-12-03, pesa un 6%): **MANTENER**. +5.1%, precio 477.13 casi en la SMA20 (481.01). Vigilar; vendo al tocarla.
+- **BLK** (-3.4% desde el 2026-12-08, pesa un 6%): **MANTENER**. -3.4%, RSI14 37.2, objetivo SMA20 1151 todavía lejos. Sin señal de salida.
+- **MPC** (-0.2% desde el 2026-12-09, pesa un 6%): **MANTENER**. -0.2%, RSI14 37.8, entrada reciente; objetivo SMA20 374.37.
+- **DAL** (+1.3% desde el 2026-12-09, pesa un 4%): **MANTENER**. +1.3%, RSI14 43.6, SMA20 83.39 por alcanzar.
+- **CSX** (-1.1% desde el 2026-12-10, pesa un 5%): **MANTENER**. Entrada de hoy, RSI2 0.82 y sobre SMA200 47.0; el rebote hacia SMA20 51.01 está por llegar.
+- **XEL** (-1.3% desde el 2026-12-10, pesa un 5%): **VENDER**. Ha perdido la SMA200; sin filtro de salud la tesis no se cumple.
+
+**Decide para mañana**
+- Venta de **MSFT** (100% de la posición)
+  - *En cristiano:* La acción ha caído por debajo de su media de largo plazo (200 días), así que ya no parece un susto pasajero sino un problema más serio. Salgo antes de que el stop me saque con más pérdida.
+  - *Técnico:* Ha perdido la SMA200 (cierre 441.6 frente a SMA50 511.78, RSI14 32.3, -7.2% desde la entrada). La tesis de 'sana pero castigada' ya no vale y está cerca del stop del -8%.
+- Venta de **XEL** (100% de la posición)
+  - *En cristiano:* Se ha hundido por debajo de su media de 200 días, que es mi línea de seguridad. Cierro con una pérdida pequeña (-1.3%) y libero el hueco para una mejor oportunidad.
+  - *Técnico:* Ha perdido la SMA200 según el sistema, con RSI14 38.6 y precio 77.9 bajo la SMA20 (80.72). Sin el filtro de salud no hay motivo para esperar el rebote.
+- Compra de **GPN** (4% de la cartera)
+  - *En cristiano:* Ha caído mucho en un solo día pero sigue por encima de su media de 200 días. Apuesto a un rebote hacia su media de 20 días, con poco dinero porque la caída del mes es grande.
+  - *Técnico:* Cae -6.18% en el día con RSI2 0.65 (sobreventa extrema), %B 0.18 y precio 86.48 sobre la SMA200 (79.22). Objetivo: SMA20 en 91.51 (+5.8%). Peso reducido por su caída de 20 días de -13.5%.
+- Compra de **KDP** (4% de la cartera)
+  - *En cristiano:* El precio ha caído por debajo de su rango normal de las últimas semanas, pero la tendencia de fondo sigue sana. Espero que vuelva a su media; entro con poco por si la caída fuera más profunda.
+  - *Técnico:* RSI2 1.72, %B -0.15 (por debajo de la banda inferior de Bollinger) y cierre 33.09 sobre SMA200 30.71. Objetivo SMA20 en 34.96 (+5.6%). Peso reducido por el -13.5% a 20 días.
+
+**Lo que descarta:** No amplío CSX ni MDT, que ya tengo. Dejo fuera JNJ y UNP para no sobrecargar sanidad y transporte, y porque ya hay muchas posiciones sanitarias. SBUX, VLTO, KMB, CB, TRV, ECL y BRK-B tienen RSI14 de 42-48 y caída de 20 días leve: la sobreventa es débil, solo RSI2 bajo.
+
+- 🚫 El árbitro rechaza Compra de EMR: ya hay 10 posiciones
+
+**S&P 500 (el rival a batir)**: 95,683 € (-4.32%)
