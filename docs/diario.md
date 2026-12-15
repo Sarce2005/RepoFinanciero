@@ -1768,3 +1768,66 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** No compro CVX ni COP. Aunque tienen RSI2 inferior a 2, CVX está solo un 1.5% por encima de su SMA200 y ambas caen un 5% en un día. Además ya tengo MPC en energía y no quiero concentrarme. Tampoco compro SBUX, MDLZ, BRK-B ni PGR porque su sobreventa es más débil. Con las dos ventas queda margen para solo dos entradas dentro del máximo de 10 posiciones.
 
 **S&P 500 (el rival a batir)**: 97,110 € (-2.89%)
+
+---
+
+## 2026-12-15
+
+### El Surfista: 98,114 € (-1.89%)
+
+**Ejecutado hoy a la apertura**
+- Compra de **CSCO**: 61 acciones a 120.8325
+  - *Por qué (decidido el 2026-12-11):* Cisco está subiendo con fuerza y por encima de todas sus medias de precio, señal de que la tendencia es sana. Entro con un tamaño medio porque se mueve bastante de un día a otro.
+- Compra de **CMG**: 166 acciones a 38.16
+  - *Por qué (decidido el 2026-12-11):* Chipotle lleva una subida firme y ordenada, con fuerza de tendencia alta. Entro con un tamaño prudente porque el impulso reciente es aún flojo.
+
+**Cómo ve el mercado:** Hay muchas tendencias alcistas con ADX alto (DIS 54.8, REGN 46.7), pero varias posiciones muestran el histograma MACD negativo, es decir, el impulso se enfría a corto plazo. Ningún valor ha perdido todavía la SMA50, así que la estructura sigue intacta. Con un 42% en liquidez, puedo añadir una posición con convicción moderada.
+
+**Lo que ya tiene**
+- **EW** (-1.6% desde el 2026-11-16, pesa un 6%): **MANTENER**. Cierre 105.3 sobre SMA50 98.24, ADX 26.2. El MACD negativo es una señal aislada y la pérdida es solo del -1.6%.
+- **DIS** (+5.6% desde el 2026-11-20, pesa un 10%): **MANTENER**. ADX 54.8 muestra tendencia muy fuerte, el precio está un 11% sobre la SMA50 y la ganancia es del +5.6%. El MACD negativo avisa de una pausa, pero la tendencia no se ha roto. El trailing stop nos protege.
+- **REGN** (+2.2% desde el 2026-11-30, pesa un 14%): **MANTENER**. ADX 46.7, cierre 1024 sobre SMA50 905 y sobre SMA20 995. El MACD negativo no basta para vender.
+- **FFIV** (+2.2% desde el 2026-12-04, pesa un 4%): **MANTENER**. MACD positivo (+8.06), ADX 36.2 y cierre 398.7 sobre SMA50 380.7. La tendencia sigue sana.
+- **FTNT** (-5.5% desde el 2026-12-09, pesa un 4%): **MANTENER**. Pierde un 5.5% desde la entrada, pero sigue sobre SMA50 155.86, con ADX 32.4 y MACD +2.9. No hay ruptura de tendencia; el stop de 2xATR marca el límite.
+- **CSCO** (-2.3% desde el 2026-12-15, pesa un 7%): **MANTENER**. Entrada de hoy mismo. ADX 30.9, MACD +2.08, precio sobre todas las medias. Operar de nuevo solo generaría comisiones.
+- **CMG** (-2.2% desde el 2026-12-15, pesa un 6%): **MANTENER**. Entrada de hoy. ADX 35.9 y cierre 37.33 sobre SMA50 34.21. El MACD negativo no justifica deshacer la posición tan pronto.
+- **VLTO**: **STOP automático**, se vende mañana. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado. (Trailing stop 2xATR: cierre 115.00 < 115.65 (máximo desde la entrada 120.33))
+
+**Decide para mañana**
+- Compra de **PANW** (5% de la cartera)
+  - *En cristiano:* PANW sube de forma ordenada, por encima de sus medias de 20, 50 y 200 días. La tendencia aún no es muy fuerte y el valor es bastante volátil, por eso entro con una cantidad pequeña.
+  - *Técnico:* Cierre 438.64 sobre SMA20 402.4, SMA50 378.26 y SMA200 302.45: estructura alcista completa. MACD hist +2.44 y ADX 25.3 (justo sobre el umbral de tendencia). ATR% 5.67 es alto, así que peso reducido al 5%.
+
+**Lo que descarta:** IBM: ADX 25.7 y MACD +1.11 son débiles, sin ruptura. Cae un 2.7% en el día (RSI2 5.6), así que no es una entrada limpia de tendencia. FTNT, FFIV y CSCO ya los tengo; no amplío porque ninguno tiene ruptura ni cruce MACD nuevo y FTNT está en pérdidas.
+
+### El Contrarian: 100,538 € (+0.54%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **HCA**: 14 acciones a 478.17 → resultado **+342 €**
+  - *Por qué (decidido el 2026-12-11):* El precio ya ha vuelto a su media de las últimas 20 sesiones. El rebote que buscaba ha llegado, así que cobro la ganancia del 6%.
+- Venta de **DAL**: 55 acciones a 83.38 → resultado **+253 €**
+  - *Por qué (decidido el 2026-12-11):* La acción ha rebotado hasta su media de 20 días. Vendo y me quedo con una ganancia de más del 8%.
+- Compra de **TRV**: 14 acciones a 375.52
+  - *Por qué (decidido el 2026-12-11):* Es una aseguradora sana, en tendencia alcista de largo plazo, que ha caído con fuerza unos pocos días. Apuesto a que recupera parte de la caída.
+- Compra de **CB**: 15 acciones a 353.37
+  - *Por qué (decidido el 2026-12-11):* Otra aseguradora de calidad que ha caído más de lo normal en poco tiempo sin romper su tendencia de fondo. Espero un rebote hacia su precio medio.
+
+**Cómo ve el mercado:** El mercado sigue con una corrección generalizada: casi todos los candidatos están sobrevendidos (RSI2 por debajo de 5) pero por encima de su SMA 200. Mi cartera ya tiene 10 posiciones, el máximo, y todas están por debajo de su SMA 20, así que aún no hay señales de salida. Tengo un 47% en liquidez.
+
+**Lo que ya tiene**
+- **MDT** (-2.0% desde el 2026-11-25, pesa un 6%): **MANTENER**. -1.98%, RSI14 43.7. Precio 93.12 frente a SMA20 95.49: aún queda recorrido hasta el objetivo.
+- **WST** (-2.0% desde el 2026-11-27, pesa un 7%): **MANTENER**. -2.03%, RSI14 42.1. SMA20 en 376.44, unos 2.3% por encima. Sin señal de salida ni stop cerca.
+- **CAH** (+0.1% desde el 2026-12-02, pesa un 6%): **MANTENER**. Plano (+0.06%), RSI14 45.6. SMA20 en 272.18 es el objetivo, aún no se alcanza.
+- **BLK** (-5.4% desde el 2026-12-08, pesa un 6%): **MANTENER**. -5.38%, RSI14 33.4. Está lejos del stop de -8%, y el objetivo en SMA20 (1131.71) queda lejos. No amplío porque la pérdida ya es notable.
+- **MPC** (-5.4% desde el 2026-12-09, pesa un 6%): **MANTENER**. -5.39%, RSI14 31.5, SMA50 (407.9) muy por encima del precio: caída bastante fuerte. Vigilo el stop de -8%; no amplío.
+- **CSX** (-2.4% desde el 2026-12-10, pesa un 5%): **MANTENER**. -2.36%, RSI14 34.0. Sigue sobrevendida, SMA20 en 50.40 como objetivo.
+- **GPN** (-1.6% desde el 2026-12-11, pesa un 4%): **MANTENER**. -1.55%, RSI14 39.2. Objetivo SMA20 en 90.97, aún lejos.
+- **KDP** (-2.1% desde el 2026-12-11, pesa un 4%): **MANTENER**. -2.1%, RSI2 2.49 y RSI14 34.9: sobreventa clara, pero ya hay posición y el mercado sigue débil. Espero el rebote.
+- **TRV** (-0.4% desde el 2026-12-15, pesa un 5%): **MANTENER**. Entrada de hoy (-0.44%), RSI14 32.9. Dejo tiempo a que funcione el rebote.
+- **CB** (-0.7% desde el 2026-12-15, pesa un 5%): **MANTENER**. Entrada de hoy (-0.66%), RSI14 33.9. Dejo tiempo a que funcione el rebote.
+
+**Decide para mañana:** no operar. No ve una señal clara.
+
+**Lo que descarta:** Ya tengo 10 posiciones, así que no puedo abrir nuevas como GILD, COP, PFE o AAPL, aunque tengan RSI2 muy bajo. Ampliar las que tengo no me convence: casi todas están en pérdidas y la caída es generalizada, así que prefiero conservar liquidez antes que sumar a posiciones aún sin rebote.
+
+**S&P 500 (el rival a batir)**: 95,756 € (-4.24%)

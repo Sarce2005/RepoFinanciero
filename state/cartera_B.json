@@ -1,6 +1,6 @@
 {
   "agent": "B",
-  "cash": 46993.4838094022,
+  "cash": 47645.19325200505,
   "positions": {
     "MDT": {
       "shares": 68,
@@ -23,13 +23,6 @@
       "cost_eur": 5876.621832698545,
       "ccy": "USD"
     },
-    "HCA": {
-      "shares": 14,
-      "entry_price": 453.8699951171875,
-      "entry_date": "2026-12-03",
-      "cost_eur": 5879.041972345951,
-      "ccy": "USD"
-    },
     "BLK": {
       "shares": 6,
       "entry_price": 1129.6800537109375,
@@ -42,13 +35,6 @@
       "entry_price": 358.9800109863281,
       "entry_date": "2026-12-09",
       "cost_eur": 5952.594033475954,
-      "ccy": "USD"
-    },
-    "DAL": {
-      "shares": 55,
-      "entry_price": 79.12000274658203,
-      "entry_date": "2026-12-09",
-      "cost_eur": 4008.782337383764,
       "ccy": "USD"
     },
     "CSX": {
@@ -71,59 +57,24 @@
       "entry_date": "2026-12-11",
       "cost_eur": 4010.810092782562,
       "ccy": "USD"
+    },
+    "TRV": {
+      "shares": 14,
+      "entry_price": 375.5199890136719,
+      "entry_date": "2026-12-15",
+      "cost_eur": 4895.212160804714,
+      "ccy": "USD"
+    },
+    "CB": {
+      "shares": 15,
+      "entry_price": 353.3699951171875,
+      "entry_date": "2026-12-15",
+      "cost_eur": 4935.5022406149255,
+      "ccy": "USD"
     }
   },
-  "pending": [
-    {
-      "id": "B-0055",
-      "created": "2026-12-11",
-      "action": "SELL",
-      "ticker": "HCA",
-      "weight": 0,
-      "fraction": 1.0,
-      "reason": "El cierre de 481.30 está por encima de la SMA20 (480.04), así que el objetivo de reversión se ha cumplido. El RSI14 es 52 y la ganancia es +6.0%. Cierro la posición.",
-      "plain": "El precio ya ha vuelto a su media de las últimas 20 sesiones. El rebote que buscaba ha llegado, así que cobro la ganancia del 6%.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "B-0056",
-      "created": "2026-12-11",
-      "action": "SELL",
-      "ticker": "DAL",
-      "weight": 0,
-      "fraction": 1.0,
-      "reason": "El cierre de 85.58 está por encima de la SMA20 (83.34), el RSI14 es 54.6 y la ganancia es +8.2%. Se cumple la señal de salida de reversión.",
-      "plain": "La acción ha rebotado hasta su media de 20 días. Vendo y me quedo con una ganancia de más del 8%.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "B-0057",
-      "created": "2026-12-11",
-      "action": "BUY",
-      "ticker": "TRV",
-      "weight": 0.05,
-      "fraction": 1.0,
-      "reason": "Cierra a 379.68, un 10% por encima de su SMA200 (343.45), con RSI2 de 1.58, RSI14 de 36 y %B de -0.14, por debajo de la banda de Bollinger inferior. La caída a 20 días es de solo -5.5%, así que no parece estructural. El objetivo es la SMA20, en 399.",
-      "plain": "Es una aseguradora sana, en tendencia alcista de largo plazo, que ha caído con fuerza unos pocos días. Apuesto a que recupera parte de la caída.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "B-0058",
-      "created": "2026-12-11",
-      "action": "BUY",
-      "ticker": "CB",
-      "weight": 0.05,
-      "fraction": 1.0,
-      "reason": "Cierra a 356.23, por encima de su SMA200 (339.74), con RSI2 de 1.91, %B de -0.24 y caída de 20 días de solo -3.9%. Es un castigo puntual de -2.5% en el día. El objetivo es la SMA20, en 373.",
-      "plain": "Otra aseguradora de calidad que ha caído más de lo normal en poco tiempo sin romper su tendencia de fondo. Espero un rebote hacia su precio medio.",
-      "kind": "agente",
-      "age": 0
-    }
-  ],
-  "last_equity": 101054.8902203292,
-  "last_run": "2026-12-11",
+  "pending": [],
+  "last_equity": 100537.67553219163,
+  "last_run": "2026-12-15",
   "next_id": 59
 }
