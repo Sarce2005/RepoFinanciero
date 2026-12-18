@@ -73,8 +73,33 @@
       "ccy": "USD"
     }
   },
-  "pending": [],
-  "last_equity": 100537.67553219163,
-  "last_run": "2026-12-15",
-  "next_id": 59
+  "pending": [
+    {
+      "id": "B-0059",
+      "created": "2026-12-17",
+      "action": "SELL",
+      "ticker": "WST",
+      "weight": 0,
+      "fraction": 1.0,
+      "reason": "Cierre 374.91 por encima de la SMA20 (373.34): objetivo de reversión cumplido con RSI14 en 48. Rentabilidad prácticamente plana (-0.16%), libera hueco de posición y capital.",
+      "plain": "WST ya ha vuelto a su precio medio de las últimas 4 semanas, que era el objetivo del rebote. Cerramos sin enamorarnos y dejamos sitio a una oportunidad mejor.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "B-0060",
+      "created": "2026-12-17",
+      "action": "BUY",
+      "ticker": "CL",
+      "weight": 0.05,
+      "fraction": 1.0,
+      "reason": "RSI2 1.46 (sobreventa extrema), %B 0.0 (en la banda inferior de Bollinger), RSI14 38.6, y precio 94.25 un 4.8% por encima de su SMA200 (89.91). Caída de 20d moderada (-4.65%), no estructural; objetivo SMA20 en 97.76 (+3.7%).",
+      "plain": "Colgate ha caído varios días seguidos hasta un nivel extremo de 'miedo' sin romper su tendencia de fondo. Apostamos a un rebote hacia su media, con un tamaño pequeño.",
+      "kind": "agente",
+      "age": 0
+    }
+  ],
+  "last_equity": 101503.76699634294,
+  "last_run": "2026-12-17",
+  "next_id": 61
 }

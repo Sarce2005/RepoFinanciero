@@ -1831,3 +1831,62 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** Ya tengo 10 posiciones, así que no puedo abrir nuevas como GILD, COP, PFE o AAPL, aunque tengan RSI2 muy bajo. Ampliar las que tengo no me convence: casi todas están en pérdidas y la caída es generalizada, así que prefiero conservar liquidez antes que sumar a posiciones aún sin rebote.
 
 **S&P 500 (el rival a batir)**: 95,756 € (-4.24%)
+
+---
+
+## 2026-12-17
+
+### El Surfista: 98,742 € (-1.26%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **VLTO**: 74 acciones a 113.8 → resultado **-121 €**
+  - *Por qué (decidido el 2026-12-15):* stop automático. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado.
+- Compra de **PANW**: 11 acciones a 461.37
+  - *Por qué (decidido el 2026-12-15):* PANW sube de forma ordenada, por encima de sus medias de 20, 50 y 200 días. La tendencia aún no es muy fuerte y el valor es bastante volátil, por eso entro con una cantidad pequeña.
+
+**Cómo ve el mercado:** Los únicos candidatos del cribado son valores que ya tengo (FFIV, CSCO, FTNT, PANW), todos con subidas de 28-38% en 20 días y RSI 64-72, es decir, bastante extendidos. Con 45% en liquidez hay margen, pero perseguir precios tan estirados tras entrar hace pocos días no compensa. CMG se ha roto y toca salir.
+
+**Lo que ya tiene**
+- **EW** (-0.7% desde el 2026-11-16, pesa un 6%): **MANTENER**. Cierre 106.3 sobre SMA50 (99.04); aunque el MACD es negativo y el ADX 23.7 es débil, aún no pierde la SMA50. Vigilar.
+- **REGN** (+2.1% desde el 2026-11-30, pesa un 14%): **MANTENER**. ADX 43.3 muy fuerte, cierre 1023 sobre SMA50 (916). El MACD negativo es un aviso leve; el stop ATR protege.
+- **FFIV** (+13.3% desde el 2026-12-04, pesa un 5%): **MANTENER**. +13.3%, ADX 37.4, MACD hist +10. Tendencia fuerte, pero RSI 71 y ATR 4.95% aconsejan no ampliar ahora.
+- **FTNT** (-0.8% desde el 2026-12-09, pesa un 4%): **MANTENER**. ADX 32.3, sobre SMA50 (155) y SMA200 (139). Sin señales de salida; ampliar sería perseguir precio (ATR 5.3%).
+- **CSCO** (+3.6% desde el 2026-12-15, pesa un 7%): **MANTENER**. Ruptura de 20 días con ADX 33 y MACD positivo. RSI 72 sobrecomprado y posición recién abierta; no se amplía.
+- **CMG** (-9.4% desde el 2026-12-15, pesa un 5%): **VENDER**. -9.4%, RSI 40.7, MACD negativo: tendencia rota.
+- **PANW** (+1.0% desde el 2026-12-17, pesa un 5%): **MANTENER**. Entrada de hoy; ADX 25.1 justo en el umbral, MACD +2.4, sobre SMA50 y SMA200. Dejar trabajar.
+- **DIS**: **STOP automático**, se vende mañana. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado. (Trailing stop 2xATR: cierre 126.37 < 126.61 (máximo desde la entrada 132.14))
+
+**Decide para mañana**
+- Venta de **CMG** (100% de la posición)
+  - *En cristiano:* La acción cae y ha perdido el impulso que la hacía atractiva. Cortamos la pérdida antes de que crezca.
+  - *Técnico:* Pierde -9.4% desde la entrada (38.16 → 34.59), RSI14 40.7 y histograma MACD negativo. La tendencia se ha roto y el cierre queda por debajo de la SMA20 (37.62), apenas sobre la SMA50 (34.37).
+
+**Lo que descarta:** No amplío FFIV, CSCO, FTNT ni PANW: ya los tengo, están muy extendidos (+29% a +38% en 20 días, RSI14 de 64 a 72) y con ATR de 4-5%, así que añadir peso aumenta el riesgo sin mejorar la señal. No hay candidatos nuevos; mantener liquidez es válido.
+
+### El Contrarian: 101,504 € (+1.50%)
+
+**Cómo ve el mercado:** Mercado con muchos valores sanos (por encima de la SMA 200) en sobreventa de corto plazo: RSI2 por debajo de 7 en casi todos los candidatos. Mi cartera está llena (10/10 posiciones) y la mayoría de mis compras recientes aún no han rebotado, así que solo roto la posición que ya cumplió el objetivo.
+
+**Lo que ya tiene**
+- **MDT** (-1.7% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 44.6, precio 93.39 por debajo de SMA20 (94.79): el rebote aún no se ha completado; pérdida -1.7%, lejos del stop.
+- **WST** (-0.2% desde el 2026-11-27, pesa un 7%): **VENDER**. Ha superado la SMA20 (374.91 vs 373.34): objetivo cumplido.
+- **CAH** (-0.3% desde el 2026-12-02, pesa un 6%): **MANTENER**. Precio 264.35 vs SMA20 270.66, margen de rebote de +2.4%; RSI14 44.7, rentabilidad -0.26%.
+- **BLK** (-3.2% desde el 2026-12-08, pesa un 6%): **MANTENER**. -3.2%, RSI14 42, SMA20 en 1123 (+2.8% de recorrido). Aún lejos del stop -8%.
+- **MPC** (-1.7% desde el 2026-12-09, pesa un 6%): **MANTENER**. -1.7%, RSI14 41.4, objetivo SMA20 360.67 muy cerca (+2.2%).
+- **CSX** (-3.1% desde el 2026-12-10, pesa un 5%): **MANTENER**. RSI14 34.3, la más sobrevendida de mi cartera; objetivo SMA20 en 49.96 (+5.8%). No amplío para no concentrar riesgo.
+- **GPN** (-1.2% desde el 2026-12-11, pesa un 4%): **MANTENER**. RSI14 40.4 y SMA20 90.97 (+6% de recorrido); posición pequeña, -1.2%.
+- **KDP** (-1.2% desde el 2026-12-11, pesa un 4%): **MANTENER**. RSI14 38.8, SMA20 34.27 (+4.5%); pérdida pequeña de -1.2%.
+- **TRV** (+0.5% desde el 2026-12-15, pesa un 5%): **MANTENER**. En positivo (+0.5%), RSI14 38; SMA20 394 muy por encima (+4.5%), el rebote queda por hacer.
+- **CB** (-0.2% desde el 2026-12-15, pesa un 5%): **MANTENER**. -0.16%, RSI14 37.9, SMA20 368.4 (+4.4%) como objetivo.
+
+**Decide para mañana**
+- Venta de **WST** (100% de la posición)
+  - *En cristiano:* WST ya ha vuelto a su precio medio de las últimas 4 semanas, que era el objetivo del rebote. Cerramos sin enamorarnos y dejamos sitio a una oportunidad mejor.
+  - *Técnico:* Cierre 374.91 por encima de la SMA20 (373.34): objetivo de reversión cumplido con RSI14 en 48. Rentabilidad prácticamente plana (-0.16%), libera hueco de posición y capital.
+- Compra de **CL** (5% de la cartera)
+  - *En cristiano:* Colgate ha caído varios días seguidos hasta un nivel extremo de 'miedo' sin romper su tendencia de fondo. Apostamos a un rebote hacia su media, con un tamaño pequeño.
+  - *Técnico:* RSI2 1.46 (sobreventa extrema), %B 0.0 (en la banda inferior de Bollinger), RSI14 38.6, y precio 94.25 un 4.8% por encima de su SMA200 (89.91). Caída de 20d moderada (-4.65%), no estructural; objetivo SMA20 en 97.76 (+3.7%).
+
+**Lo que descarta:** Con 10/10 posiciones solo puedo abrir un hueco, y elijo CL por su RSI2 más extremo con %B 0.0 y caída moderada. ACN tiene RSI2 0.49 pero ATR 5.1% (muy volátil) y es un solo día de -3%, más arriesgada; LLY, KO, MCK, ROP y JNJ también valen, pero ya hay mucha exposición a rebotes aún sin materializarse, así que no fuerzo más rotación.
+
+**S&P 500 (el rival a batir)**: 99,739 € (-0.26%)
