@@ -15,6 +15,7 @@ import pandas as pd
 from torneo.indicators import adx, atr, macd, rsi, sma
 
 RIESGO, POS, OPS, TOPE = 0.0065, 12, 5, 0.20
+FINAL = "final" in sys.argv
 
 
 def preparar(precios, dias):
@@ -176,13 +177,34 @@ def main(precios=None):
         ("B", "ENTRADAS juntas", baseB & r2 & c12 & c6 & d2, xB, {"max_nuevas": 2, "max_sector": 2, "espera": 20}),
         ("B", "TODO + mitad a +5 %", baseB & r2 & c12 & c6 & d2, xB, {"max_nuevas": 2, "max_sector": 2, "espera": 20, "parcial": 0.05}),
     ]
+    if FINAL:      # finalistas, con sorteos distintos a los de la primera ronda
+        sal_m, sal_x = (m["h"] < 0) & (C < m["s20"]), m["adx"] < 20
+        ent = baseA & ev3 & salto & imp
+        lim = {"max_nuevas": 2, "max_sector": 3}
+        sec2 = {"max_sector": 2}
+        V = [
+            ("A", "Base", baseA, x50, {}),
+            ("A", "Base + salir MACD y bajo SMA20", baseA, x50 | sal_m, {}),
+            ("A", "Base + salir ADX < 20", baseA, x50 | sal_x, {}),
+            ("A", "Base + las dos salidas", baseA, x50 | sal_m | sal_x, {}),
+            ("A", "Entradas obligatorias", ent, x50, lim),
+            ("A", "Entradas obligatorias + salir MACD y bajo SMA20", ent, x50 | sal_m, lim),
+            ("A", "Entradas obligatorias + salir ADX < 20", ent, x50 | sal_x, lim),
+            ("A", "Entradas obligatorias + las dos salidas", ent, x50 | sal_m | sal_x, lim),
+            ("A", "Solo sin salto y límites + las dos salidas", baseA & salto, x50 | sal_m | sal_x, lim),
+            ("B", "Base", baseB, xB, {}),
+            ("B", "2 % sobre SMA200 + 2 por sector", baseB & d2, xB, sec2),
+            ("B", "RSI2 + 2 % sobre SMA200 + 2 por sector", baseB & r2 & d2, xB, sec2),
+            ("B", "Lo anterior + 2 al día", baseB & r2 & d2, xB, {**sec2, "max_nuevas": 2}),
+            ("B", "Lo anterior + caída 12 % y desplome 6 %", baseB & r2 & d2 & c12 & c6, xB, {**sec2, "max_nuevas": 2}),
+        ]
     print(f"R {dias[0].date()} {dias[-1].date()} valores {len(precios)} SPY {an(sc, sc[0]):.1f} caida {b.caida(sc):.1f} "
           f"mitad1 {an(sc[:mitad], sc[0]):.1f} mitad2 {an(sc[mitad:], sc[mitad - 1]):.1f}")
     print("R met | variante | anual | mitad1 | mitad2 | caida | invertido | ventas | ganadoras | media | peor op (pts cartera) | gana a base | candidatos/dia | dias sin cand")
     base = {}
     for met, nom, ent, sal, kw in V:
         ent = np.where(np.isnan(C), False, ent)
-        rs = [jugar(m, ent, scA if met == "A" else scB, met, sal, sectores, s, **kw) for s in range(b.SEMILLAS)]
+        rs = [jugar(m, ent, scA if met == "A" else scB, met, sal, sectores, s, **kw) for s in range(100 * FINAL, 100 * FINAL + b.SEMILLAS)]
         g = [an(r[0]) for r in rs]
         base.setdefault(met, g)
         o = np.concatenate([r[2] for r in rs])
