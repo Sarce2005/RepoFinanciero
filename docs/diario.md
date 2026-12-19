@@ -1890,3 +1890,57 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** Con 10/10 posiciones solo puedo abrir un hueco, y elijo CL por su RSI2 más extremo con %B 0.0 y caída moderada. ACN tiene RSI2 0.49 pero ATR 5.1% (muy volátil) y es un solo día de -3%, más arriesgada; LLY, KO, MCK, ROP y JNJ también valen, pero ya hay mucha exposición a rebotes aún sin materializarse, así que no fuerzo más rotación.
 
 **S&P 500 (el rival a batir)**: 99,739 € (-0.26%)
+
+---
+
+## 2026-12-18
+
+### El Surfista: 99,427 € (-0.57%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **DIS**: 77 acciones a 126.84 → resultado **+292 €**
+  - *Por qué (decidido el 2026-12-17):* stop automático. El Surfista sale si el precio cae más de 2 veces su movimiento diario habitual (ATR) desde el máximo alcanzado: la ola se ha roto y no quiere devolver lo ganado.
+- Venta de **CMG**: 166 acciones a 34.69 → resultado **-537 €**
+  - *Por qué (decidido el 2026-12-17):* La acción cae y ha perdido el impulso que la hacía atractiva. Cortamos la pérdida antes de que crezca.
+
+**Cómo ve el mercado:** Los cuatro candidatos (FFIV, FTNT, CSCO, PANW) ya los tengo y todos rompen máximos de 20 días con ADX por encima de 25. Están muy extendidos tras subidas de 35-44% en 20 días, con RSI de 68-76 y RSI2 cerca de 97-98. Perseguirlos hoy da una entrada cara con el stop lejos. Prefiero dejar correr lo que tengo, con 59% de liquidez.
+
+**Lo que ya tiene**
+- **EW** (-1.0% desde el 2026-11-16, pesa un 6%): **MANTENER**. Cierra a 105.9, por encima de la SMA50 (99.47). El histograma MACD es negativo y el ADX de 23.1 es flojo, así que está en vigilancia. La tendencia no está rota; saldría con un cierre bajo la SMA50.
+- **REGN** (+2.7% desde el 2026-11-30, pesa un 14%): **MANTENER**. ADX de 41.8 (tendencia fuerte), precio 1029.9 sobre SMA20 (1006.8) y SMA50 (921.9), +2.7%. El MACD negativo es solo una pausa del impulso. Con 13.5% de peso ya está cerca del tamaño que quiero.
+- **FFIV** (+16.4% desde el 2026-12-04, pesa un 5%): **MANTENER**. +16% desde la entrada, ruptura de 20 días, ADX de 38.6 y MACD hist de +10.4. RSI de 73 y ATR de 5%: no amplío tras un salto de 42%. El trailing de 2xATR protege la ganancia.
+- **FTNT** (+4.9% desde el 2026-12-09, pesa un 4%): **MANTENER**. ADX de 33.5, ruptura de 20 días y precio muy por encima de SMA50 (155.35). Con ATR de 5.3% el peso de 4.1% es adecuado. No amplío tras un día de +5.8%.
+- **CSCO** (+8.4% desde el 2026-12-15, pesa un 8%): **MANTENER**. +8.4% en tres días, ADX de 34.7, ATR de 3.8% (el más bajo del grupo). RSI de 76 indica sobrecompra, así que espero un respiro antes de ampliar.
+- **PANW** (+5.7% desde el 2026-12-17, pesa un 5%): **MANTENER**. Entré ayer y ya gana +5.7%. Ruptura de 20 días con ADX de 26.2, el más débil del grupo pero sobre el umbral de 25. Sin motivo para tocarla todavía.
+
+**Decide para mañana:** no operar. No ve una señal clara.
+
+**Lo que descarta:** FFIV, FTNT, CSCO y PANW ya están en cartera. Ampliarlos hoy supondría comprar tras subidas de 35-44% en 20 días, con RSI de 68-76 y RSI2 de 97-98, y además cuesta comisión. Prefiero esperar un respiro dentro de la tendencia. No hay otros candidatos que pasen el cribado.
+
+### El Contrarian: 101,785 € (+1.78%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **WST**: 20 acciones a 372.58 → resultado **+65 €**
+  - *Por qué (decidido el 2026-12-17):* WST ya ha vuelto a su precio medio de las últimas 4 semanas, que era el objetivo del rebote. Cerramos sin enamorarnos y dejamos sitio a una oportunidad mejor.
+- Compra de **CL**: 57 acciones a 94.31
+  - *Por qué (decidido el 2026-12-17):* Colgate ha caído varios días seguidos hasta un nivel extremo de 'miedo' sin romper su tendencia de fondo. Apostamos a un rebote hacia su media, con un tamaño pequeño.
+
+**Cómo ve el mercado:** Mercado sin sobreventa generalizada. Solo dos valores pasan mi cribado y ninguno es una señal limpia. Mi cartera ya tiene 10 posiciones, el máximo permitido, y ninguna ha llegado a su objetivo de salida.
+
+**Lo que ya tiene**
+- **MDT** (-1.9% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 de 44,1 y precio de 93,21 por debajo de la SMA20 (94,42). Queda recorrido hasta mi objetivo y el stop de -8% está lejos (-1,9%).
+- **CAH** (+1.2% desde el 2026-12-02, pesa un 6%): **MANTENER**. Precio de 268,2 cerca de la SMA20 (270,45), con +1,2%. Falta poco para el objetivo y el RSI14 de 51 no indica exceso.
+- **BLK** (-2.1% desde el 2026-12-08, pesa un 6%): **MANTENER**. Cotiza a 1106 frente a una SMA20 de 1122, con -2,1%. El RSI14 de 45,7 no da señal de salida y el stop sigue lejos.
+- **MPC** (+0.2% desde el 2026-12-09, pesa un 6%): **MANTENER**. Precio de 359,8 prácticamente en la SMA20 (360,27). Está a un paso del objetivo, pero aún no lo ha superado. Vigilo mañana, porque la SMA50 (402) muy por encima indica debilidad.
+- **CSX** (-1.2% desde el 2026-12-10, pesa un 5%): **MANTENER**. RSI14 de 41,2 y precio de 48,13 frente a una SMA20 de 49,88. Hay margen de rebote y la pérdida es de solo -1,2%.
+- **GPN** (+1.3% desde el 2026-12-11, pesa un 4%): **MANTENER**. Precio de 87,83 frente a una SMA20 de 91,2. El rebote hacia la media aún no se ha completado.
+- **KDP** (+0.5% desde el 2026-12-11, pesa un 4%): **MANTENER**. Precio de 33,32 frente a una SMA20 de 34,21 y RSI14 de 43,7. El objetivo sigue por delante.
+- **TRV** (+1.3% desde el 2026-12-15, pesa un 5%): **MANTENER**. Precio de 380,27 frente a una SMA20 de 393,99 y RSI14 de 40,9. Falta bastante para el objetivo, con +1,3% hasta ahora.
+- **CB** (+0.3% desde el 2026-12-15, pesa un 5%): **MANTENER**. Precio de 354,56 frente a una SMA20 de 367,67 y RSI14 de 40,1. Sigue la tesis de rebote.
+- **CL** (+0.9% desde el 2026-12-18, pesa un 5%): **MANTENER**. Entró hoy, con precio de 95,2 y SMA20 de 97,68. Vender ahora solo costaría comisión.
+
+**Decide para mañana:** no operar. No ve una señal clara.
+
+**Lo que descarta:** LLY tiene RSI2 de 0,97 y está sobre su SMA200, pero su RSI14 es 38 y su %B es 0,02, es decir, no está fuera de la banda. Tampoco tengo hueco, porque ya hay 10 posiciones. Vender una posición sana para comprarla solo generaría comisiones. FOXA tiene RSI14 de 52 y %B de 0,55, así que no está sobrevendida de verdad.
+
+**S&P 500 (el rival a batir)**: 100,634 € (+0.63%)

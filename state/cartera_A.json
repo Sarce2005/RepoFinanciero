@@ -1,19 +1,12 @@
 {
   "agent": "A",
-  "cash": 44253.78132798572,
+  "cash": 58707.41988328604,
   "positions": {
     "EW": {
       "shares": 62,
       "entry_price": 107.0,
       "entry_date": "2026-11-16",
       "cost_eur": 6037.000059439644,
-      "ccy": "USD"
-    },
-    "DIS": {
-      "shares": 77,
-      "entry_price": 124.91675240652901,
-      "entry_date": "2026-11-20",
-      "cost_eur": 8800.933675418602,
       "ccy": "USD"
     },
     "REGN": {
@@ -44,13 +37,6 @@
       "cost_eur": 6863.15816959573,
       "ccy": "USD"
     },
-    "CMG": {
-      "shares": 166,
-      "entry_price": 38.15999984741211,
-      "entry_date": "2026-12-15",
-      "cost_eur": 5898.300248144032,
-      "ccy": "USD"
-    },
     "PANW": {
       "shares": 11,
       "entry_price": 461.3699951171875,
@@ -59,33 +45,8 @@
       "ccy": "USD"
     }
   },
-  "pending": [
-    {
-      "id": "A-0049",
-      "created": "2026-12-17",
-      "action": "SELL",
-      "ticker": "DIS",
-      "weight": 0.0,
-      "fraction": 1.0,
-      "reason": "Trailing stop 2xATR: cierre 126.37 < 126.61 (máximo desde la entrada 132.14)",
-      "plain": "",
-      "kind": "stop",
-      "age": 0
-    },
-    {
-      "id": "A-0050",
-      "created": "2026-12-17",
-      "action": "SELL",
-      "ticker": "CMG",
-      "weight": 0,
-      "fraction": 1.0,
-      "reason": "Pierde -9.4% desde la entrada (38.16 → 34.59), RSI14 40.7 y histograma MACD negativo. La tendencia se ha roto y el cierre queda por debajo de la SMA20 (37.62), apenas sobre la SMA50 (34.37).",
-      "plain": "La acción cae y ha perdido el impulso que la hacía atractiva. Cortamos la pérdida antes de que crezca.",
-      "kind": "agente",
-      "age": 0
-    }
-  ],
-  "last_equity": 98741.76829678056,
-  "last_run": "2026-12-17",
+  "pending": [],
+  "last_equity": 99426.55527216806,
+  "last_run": "2026-12-18",
   "next_id": 51
 }
