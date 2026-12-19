@@ -75,7 +75,7 @@ def jugar(m: dict, dias, stop, tam, semilla: int) -> dict:
     O, C, A = m["open"], m["close"], m["atr"]
     caja, valor, pos = 1.0, 1.0, {}
     vender, comprar = [], []
-    curva, expo, ops = [], [], []
+    curva, expo, ops, gan = [], [], [], {}
     for i in range(len(dias)):
         # 1) apertura: se ejecuta lo decidido ayer
         pend = []
@@ -86,6 +86,7 @@ def jugar(m: dict, dias, stop, tam, semilla: int) -> dict:
             p = pos.pop(j)
             caja += p["n"] * O[i, j] * (1 - COM)
             ops.append(100 * (O[i, j] / p["px"] - 1))
+            gan.setdefault(j, []).append(p["n"] * (O[i, j] * (1 - COM) - p["px"] * (1 + COM)))
         for j, w in comprar:
             imp = min(w * valor, caja / (1 + COM))
             if j in pos or np.isnan(O[i, j]) or imp < 0.02 * valor or len(pos) >= max_pos:
@@ -117,7 +118,8 @@ def jugar(m: dict, dias, stop, tam, semilla: int) -> dict:
             for j in rng.permutation(cand)[:huecos]:
                 w = fijo or riesgo / (k_ini * A[i, j] / C[i, j])
                 comprar.append((int(j), min(w, config.MAX_POSITION_WEIGHT)))
-    return {"curva": np.array(curva), "expo": np.mean(expo), "ops": np.array(ops)}
+    return {"curva": np.array(curva), "expo": np.mean(expo), "ops": np.array(ops),
+            "gan": gan, "abiertas": {j: p["n"] * (p["ult"] - p["px"] * (1 + COM)) for j, p in pos.items()}}
 
 
 def tras_salida(m: dict, spy: np.ndarray, spy_o: np.ndarray, n: int = 10) -> pd.DataFrame:
