@@ -1,0 +1,27 @@
+name: Análisis de ventas
+
+# Solo lectura: no usa la API de Claude, no hace commits y no toca el torneo.
+on:
+  push:
+    branches: [analisis-ventas]
+
+permissions:
+  contents: read
+
+jobs:
+  analisis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Analizar las ventas
+        run: |
+          python tools/analisis_ventas.py informe_ventas
+          cat informe_ventas/informe.md >> "$GITHUB_STEP_SUMMARY"
