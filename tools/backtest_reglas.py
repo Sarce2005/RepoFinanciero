@@ -1,0 +1,197 @@
+"""Prueba con 5 años de precios de las reglas obligatorias del nuevo torneo, una a una y juntas.
+
+Uso: python tools/backtest_reglas.py
+Como en backtest_stops.py: elección al azar entre candidatos, 30 semillas, 12 posiciones,
+riesgo del 0,65 %, sin API. Los sectores (tools/sectores.json) los escribió Claude de memoria.
+"""
+from __future__ import annotations
+
+import json
+import sys
+
+import backtest_stops as b
+import numpy as np
+import pandas as pd
+from torneo.indicators import adx, atr, macd, rsi, sma
+
+RIESGO, POS, OPS, TOPE = 0.0065, 12, 5, 0.20
+
+
+def preparar(precios, dias):
+    col = {}
+    for t, df in precios.items():
+        c, h = df.Close, macd(df.Close)[2]
+        a, ad = atr(df), adx(df)
+        s20, s50, s200, sd = sma(c, 20), sma(c, 50), sma(c, 200), c.rolling(20).std()
+        rup = c > df.High.rolling(20).max().shift()
+        cruce = (h > 0) & (h.shift() <= 0)
+        v = {"open": df.Open, "close": c, "atr": a, "s20": s20, "s50": s50, "s200": s200, "adx": ad,
+             "adx5": ad.shift(5), "h": h, "neg3": (h < 0).rolling(3).sum() == 3, "rsi2": rsi(c, 2),
+             "rsi14": rsi(c), "pb": (c - (s20 - 2 * sd)) / (4 * sd), "d1": c / c.shift() - 1,
+             "d20": c / c.shift(20) - 1, "rup": rup, "cruce": cruce,
+             "ev3": (rup | cruce).astype(float).rolling(3).max() > 0,
+             "liq": (c * df.Volume).rolling(20).mean() >= b.MIN_TURNOVER_USD}
+        for k, s in v.items():
+            col.setdefault(k, {})[t] = s.astype(float).reindex(dias)
+    return {k: pd.DataFrame(v).to_numpy(float) for k, v in col.items()}
+
+
+def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sector=99, espera=0, parcial=None, ampliar=None):
+    rng = np.random.default_rng(semilla)
+    O, C, A = m["open"], m["close"], m["atr"]
+    caja = valor = 1.0
+    pos, vender, comprar, vetado = {}, {}, [], {}
+    curva, expo, ops, peor = [], [], [], 0.0
+    for i in range(len(C)):
+        pend = {}
+        for j, fr in vender.items():
+            if np.isnan(O[i, j]):
+                pend[j] = fr
+                continue
+            p = pos[j]
+            n = p["n"] * fr
+            caja += n * O[i, j] * (1 - b.COM)
+            p["gan"] += n * (O[i, j] * (1 - b.COM) - p["px"] * (1 + b.COM))
+            p["n"] -= n
+            if fr == 1:
+                ops.append(100 * p["gan"] / p["coste"])
+                peor = min(peor, 100 * p["gan"] / valor)
+                del pos[j]
+        for j, w in comprar:
+            imp = min(w * valor, caja / (1 + b.COM))
+            if np.isnan(O[i, j]) or imp < 0.02 * valor:
+                continue
+            if j in pos:              # ampliación: una sola vez, recalcula el precio medio
+                p, n = pos[j], imp / O[i, j]
+                caja -= imp * (1 + b.COM)
+                p["px"] = (p["n"] * p["px"] + imp) / (p["n"] + n)
+                p["n"] += n
+                p["coste"] += imp
+                p["amp"] = True
+                continue
+            if len(pos) >= POS:
+                continue
+            caja -= imp * (1 + b.COM)
+            pos[j] = {"n": imp / O[i, j], "px": O[i, j], "pico": 0.0, "ult": O[i, j], "gan": 0.0,
+                      "coste": imp, "parcial": False, "amp": False}
+        vender, comprar, inv = pend, [], 0.0
+        for j, p in pos.items():
+            c = C[i, j]
+            if np.isnan(c):
+                inv += p["n"] * p["ult"]
+                continue
+            p["ult"], p["pico"] = c, max(p["pico"], c)
+            inv += p["n"] * c
+            r = c / p["px"] - 1
+            stop = c < p["pico"] - 2 * A[i, j] if met == "A" else r <= (0.0 if p["parcial"] else -0.08)
+            if stop or sal[i, j]:
+                vender[j] = 1
+                if stop:
+                    vetado[j] = i + espera
+            elif parcial and not p["parcial"] and r >= parcial and j not in vender:
+                vender[j], p["parcial"] = 0.5, True
+        valor = caja + inv
+        curva.append(valor)
+        expo.append(inv / valor)
+        salen = [j for j, f in vender.items() if f == 1]
+        huecos = min(POS - len(pos) + len(salen), OPS - len(vender), max_nuevas)
+        cand = np.flatnonzero(entra[i])
+        cand = cand[np.argsort(-np.nan_to_num(score[i, cand]), kind="stable")][:15]
+        cand = [j for j in cand if j not in pos and vetado.get(j, -1) < i]
+        if huecos > 0 and cand:
+            cuenta = pd.Series([sectores[j] for j in pos if j not in salen]).value_counts().to_dict()
+            for j in rng.permutation(cand):
+                if huecos == 0:
+                    break
+                if cuenta.get(sectores[j], 0) >= max_sector:
+                    continue
+                cuenta[sectores[j]] = cuenta.get(sectores[j], 0) + 1
+                dist = 2 * A[i, j] / C[i, j] if met == "A" else 0.08
+                comprar.append((int(j), min(RIESGO / dist, TOPE)))
+                huecos -= 1
+        if ampliar is not None:
+            libres = OPS - len(vender) - len(comprar)
+            for j, p in pos.items():
+                if libres > 0 and j not in vender and not p["amp"] and entra[i, j] and C[i, j] / p["px"] - 1 >= ampliar:
+                    dist = 2 * A[i, j] / C[i, j] if met == "A" else 0.08
+                    w = min(RIESGO / dist / 2, TOPE - p["n"] * C[i, j] / valor)
+                    if w > 0:
+                        comprar.append((int(j), w))
+                        libres -= 1
+    return np.array(curva), np.mean(expo), np.array(ops), peor
+
+
+def main(precios=None):
+    if precios is None:
+        precios = b.descargar(pd.read_csv(b.ROOT / "torneo" / "lista_fija.csv")["ticker"].tolist() + ["SPY"])
+    spy = precios.pop("SPY")
+    dias = spy.index[spy.index >= spy.index[-1] - pd.DateOffset(years=b.ANOS)]
+    m = preparar(precios, dias)
+    sec = json.loads((b.ROOT / "tools" / "sectores.json").read_text())
+    sectores = [sec.get(t, t) for t in precios]
+    sc = spy.Close.reindex(dias).to_numpy()
+    mitad = len(dias) // 2
+    an = lambda c, ini=1.0, n=None: 100 * ((c[-1] / ini) ** (252 / ((n or len(c)) - 1)) - 1)  # noqa: E731
+    C, A, si = m["close"], m["atr"], np.ones_like(m["close"], bool)
+    scA = m["adx"] + 100 * m["d20"] + 10 * m["rup"]
+    scB = -m["rsi2"] - 20 * m["pb"]
+    baseA = (C > m["s50"]) & (m["s50"] > m["s200"]) & (m["adx"] > 25) & ((m["rup"] == 1) | (m["h"] > 0)) & (m["liq"] == 1)
+    baseB = (C > m["s200"]) & ((m["rsi2"] < 10) | (m["rsi14"] < 30) | (m["pb"] < 0)) & (m["liq"] == 1)
+    x50 = C < m["s50"]
+    hoy = (m["rup"] == 1) | (m["cruce"] == 1)
+    ev3, salto, imp, adxs = m["ev3"] == 1, m["d1"] <= A / C, m["h"] >= 0.1 * A, m["adx"] > m["adx5"]
+    xB = (C > m["s20"]) | (C < m["s200"]) | (m["rsi14"] > 70)
+    r2 = m["rsi2"] < 10
+    c12, c6, d2 = m["d20"] > -0.12, m["d1"] > -0.06, C > 1.02 * m["s200"]
+    V = [
+        ("A", "Base: reglas actuales", baseA, x50, {}),
+        ("A", "Señal hoy (ruptura o cruce)", baseA & hoy, x50, {}),
+        ("A", "Señal en 3 sesiones", baseA & ev3, x50, {}),
+        ("A", "Sin comprar el día del salto (>1 ATR)", baseA & salto, x50, {}),
+        ("A", "MACD mínimo 0,1 ATR", baseA & imp, x50, {}),
+        ("A", "ADX subiendo", baseA & adxs, x50, {}),
+        ("A", "Máx. 2 compras al día", baseA, x50, {"max_nuevas": 2}),
+        ("A", "Máx. 3 por sector", baseA, x50, {"max_sector": 3}),
+        ("A", "Salir: MACD negativo 1 día", baseA, x50 | (m["h"] < 0), {}),
+        ("A", "Salir: MACD negativo 3 días", baseA, x50 | (m["neg3"] == 1), {}),
+        ("A", "Salir: MACD negativo y bajo SMA20", baseA, x50 | ((m["h"] < 0) & (C < m["s20"])), {}),
+        ("A", "Salir: ADX < 20", baseA, x50 | (m["adx"] < 20), {}),
+        ("A", "Ampliar una vez si gana 5 %", baseA, x50, {"ampliar": 0.05}),
+        ("A", "Ampliar una vez aunque pierda", baseA, x50, {"ampliar": -9}),
+        ("A", "ENTRADAS juntas (3 ses., sin salto, MACD, 2/día, 3/sector)", baseA & ev3 & salto & imp, x50, {"max_nuevas": 2, "max_sector": 3}),
+        ("A", "TODO + salir MACD y bajo SMA20", baseA & ev3 & salto & imp, x50 | ((m["h"] < 0) & (C < m["s20"])), {"max_nuevas": 2, "max_sector": 3}),
+        ("A", "TODO + salir MACD 3 días", baseA & ev3 & salto & imp, x50 | (m["neg3"] == 1), {"max_nuevas": 2, "max_sector": 3}),
+        ("A", "TODO + salir MACD y bajo SMA20 + ampliar ganadoras", baseA & ev3 & salto & imp, x50 | ((m["h"] < 0) & (C < m["s20"])), {"max_nuevas": 2, "max_sector": 3, "ampliar": 0.05}),
+        ("B", "Base: reglas actuales", baseB, xB, {}),
+        ("B", "RSI2 < 10 obligatorio", baseB & r2, xB, {}),
+        ("B", "Caída 20 días menor del 12 %", baseB & c12, xB, {}),
+        ("B", "Sin desplome del día (> -6 %)", baseB & c6, xB, {}),
+        ("B", "2 % sobre la SMA200", baseB & d2, xB, {}),
+        ("B", "Máx. 2 compras al día", baseB, xB, {"max_nuevas": 2}),
+        ("B", "Máx. 2 por sector", baseB, xB, {"max_sector": 2}),
+        ("B", "No recomprar 20 ses. tras stop", baseB, xB, {"espera": 20}),
+        ("B", "Vender la mitad a +5 %", baseB, xB, {"parcial": 0.05}),
+        ("B", "Ampliar una vez si no pierde", baseB, xB, {"ampliar": 0.0}),
+        ("B", "Ampliar una vez aunque pierda", baseB, xB, {"ampliar": -9}),
+        ("B", "ENTRADAS juntas", baseB & r2 & c12 & c6 & d2, xB, {"max_nuevas": 2, "max_sector": 2, "espera": 20}),
+        ("B", "TODO + mitad a +5 %", baseB & r2 & c12 & c6 & d2, xB, {"max_nuevas": 2, "max_sector": 2, "espera": 20, "parcial": 0.05}),
+    ]
+    print(f"R {dias[0].date()} {dias[-1].date()} valores {len(precios)} SPY {an(sc, sc[0]):.1f} caida {b.caida(sc):.1f} "
+          f"mitad1 {an(sc[:mitad], sc[0]):.1f} mitad2 {an(sc[mitad:], sc[mitad - 1]):.1f}")
+    print("R met | variante | anual | mitad1 | mitad2 | caida | invertido | ventas | ganadoras | media | peor op (pts cartera) | gana a base | candidatos/dia | dias sin cand")
+    base = {}
+    for met, nom, ent, sal, kw in V:
+        ent = np.where(np.isnan(C), False, ent)
+        rs = [jugar(m, ent, scA if met == "A" else scB, met, sal, sectores, s, **kw) for s in range(b.SEMILLAS)]
+        g = [an(r[0]) for r in rs]
+        base.setdefault(met, g)
+        o = np.concatenate([r[2] for r in rs])
+        nc = ent.sum(1)
+        print("R " + " | ".join([met, nom, f"{np.median(g):.1f}", f"{np.median([an(r[0][:mitad]) for r in rs]):.1f}",
+              f"{np.median([an(r[0][mitad:], r[0][mitad - 1]) for r in rs]):.1f}", f"{np.median([b.caida(r[0]) for r in rs]):.1f}",
+              f"{100 * np.mean([r[1] for r in rs]):.0f}", f"{len(o) // b.SEMILLAS}", f"{100 * (o > 0).mean():.0f}", f"{o.mean():.2f}",
+              f"{np.median([r[3] for r in rs]):.2f}", f"{sum(x > y for x, y in zip(g, base[met]))}", f"{np.median(nc):.0f}", f"{100 * (nc == 0).mean():.0f}%"]))
+
+
+if __name__ == "__main__":
+    main()

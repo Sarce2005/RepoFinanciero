@@ -21,5 +21,5 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Candidatas a la lista del próximo torneo
-        run: python tools/candidatas.py TSM ASML SHOP SPOT MELI SE PDD NU SOFI SNOW NET MSTR RKLB ASTS CRWV NBIS IREN RBLX MDB ZS AFRM ALAB NVO AZN GSK NVS SAP SONY TM RIO BHP VALE PBR SHEL TTE BP CCJ UL DEO HDB IBN HSBC SAN RACE BTI GFS ONON CELH TEVA CP CNQ ENB GOLD B AEM WPM JD BIDU CPNG TEAM GRAB FLUT DKNG RIVN TOST ZTO STM INSM ALNY ARGX CAVA CHWY W SFM BROS USFD
+      - name: Probar las reglas obligatorias con 5 años de precios
+        run: python tools/backtest_reglas.py
