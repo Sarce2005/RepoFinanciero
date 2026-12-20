@@ -378,7 +378,9 @@ def _decidir_todo(s: Sesion, cs, clas, segs, sectores):
                  "motivo": a["motivo"]} for a in q["aguantar"]]
         if exc:
             s.meta["excepciones"][m] = q["semana"]
-        no = [t for t in q["nuevos"] if t not in {o["ticker"] for o in hechas}]
+        # quiso comprarlo y lo frenó un límite en todas las carteras: no es un descarte de Claude
+        frenadas = [o for o in q["compras"] if o not in hechas and o["ticker"] in q["nuevos"]]
+        no = [t for t in q["nuevos"] if t not in {o["ticker"] for o in hechas + frenadas}]
         desc = [x for x in q["dec"]["descartes"] if x["ticker"] in no][:2]
         if not q["uso"].get("error"):
             desc += [{"ticker": t, "motivo": "(Claude no explicó este descarte)"} for t in no
@@ -386,6 +388,10 @@ def _decidir_todo(s: Sesion, cs, clas, segs, sectores):
         for o in hechas:
             segs.append({"fecha": _f(d), "metodo": m, "ticker": o["ticker"], "clase": "comprado" if o["tipo"] == "normal" else o["tipo"],
                          "motivo": o["motivo"], "por_que_este": o["por_que_este"]})
+        for o in frenadas:
+            por = ", ".join(sorted({r for r in o["resultado"].values() if r}))
+            segs.append({"fecha": _f(d), "metodo": m, "ticker": o["ticker"], "clase": "bloqueado",
+                         "motivo": f"Lo frenó: {por}. Claude lo quería porque: {o['motivo']}"})
         for x in desc:
             segs.append({"fecha": _f(d), "metodo": m, "ticker": x["ticker"], "clase": "descartado", "motivo": x["motivo"]})
         registro.append({"fecha": _f(d), "metodo": m, "semaforo": luz, "semaforo_motivo": por_que, "lectura": q["dec"]["lectura_mercado"],

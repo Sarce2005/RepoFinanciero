@@ -81,7 +81,7 @@ def tablas(estado: Path) -> dict[str, list[dict]]:
 
     segs = json.loads((estado / "seguimiento.json").read_text())
     seg = [{"fecha": g["fecha"], "metodo": METODO[g["metodo"]], "ticker": g["ticker"],
-            "clase": {"comprado": "Comprado", "descartado": "Descartado", "ampliacion": "Ampliado", "excepcion": "Excepción"}[g["clase"]],
+            "clase": {"comprado": "Comprado", "descartado": "Descartado", "bloqueado": "Bloqueado", "ampliacion": "Ampliado", "excepcion": "Excepción"}[g["clase"]],
             "r5": g.get("r5"), "r10": g.get("r10"), "spy5": g.get("spy5"), "spy10": g.get("spy10"),
             "motivo": g["motivo"], "por_que_este": g.get("por_que_este", "")} for g in reversed(segs)]
     t, acierto = pd.DataFrame(seg), []
@@ -101,7 +101,14 @@ def tablas(estado: Path) -> dict[str, list[dict]]:
                     "fallo_api": r["usage"].get("error", "")})
         exc += [{"fecha": r["fecha"], "metodo": METODO[r["metodo"]], **x} for x in r["excepciones"]]
     dec.reverse()
-    return {"resumen": resumen, "evolucion": evol, "monos": monos, "posiciones": pos, "pendientes": pend, "operaciones": ops,
+    meta = json.loads((estado / "meta.json").read_text())
+    tab = {"estado": [{"modo": meta["modo"], "ultima": fechas[-1], "sesiones": len(fechas),
+                       "fallo_api": next((d["fallo_api"] for d in dec if d["fecha"] == dec[0]["fecha"] and d["fallo_api"]), "")}]}
+    for filas, clave in ((pos, ("jugador", "ticker")), (pend, ("jugador", "ticker", "accion")), (ops, ("fecha", "jugador", "ticker", "accion")),
+                         (seg, ("fecha", "metodo", "ticker", "clase")), (acierto, ("metodo", "clase")), (dec, ("fecha", "metodo"))):
+        for r in filas:
+            r["id"] = " ".join(r[k] for k in clave)
+    return tab | {"resumen": resumen, "evolucion": evol, "monos": monos, "posiciones": pos, "pendientes": pend, "operaciones": ops,
             "seguimiento": seg, "acierto": acierto, "decisiones": dec, "excepciones": exc[::-1]}
 
 
