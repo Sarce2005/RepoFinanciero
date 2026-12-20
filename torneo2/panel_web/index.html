@@ -95,7 +95,7 @@
       <h2>Uno a uno</h2>
       <div class="t2-f"><label for="clase">Mostrar</label>
         <select class="dash-select" id="clase" data-filtro="clase"><option value="">Todo</option><option>Descartado</option><option>Comprado</option><option>Bloqueado</option><option>Ampliado</option><option>Excepción</option></select>
-        <select class="dash-select" id="metodo" data-filtro="metodo" aria-label="Método"><option value="">Los dos métodos</option><option>Surfista</option><option>Contrarian</option></select></div>
+        <select class="dash-select" id="metodo" data-filtro="metodo" aria-label="Método"><option value="">Todos los métodos</option><option>Surfista</option><option>Contrarian</option><option>Semáforo Nasdaq</option></select></div>
       <div class="t2-x"><table data-source="seguimiento" data-row-key="id">
         <thead><tr><th data-field="fecha">Decidido</th><th data-field="metodo">Método</th><th data-field="ticker">Valor</th><th data-field="clase">Qué hizo</th><th class="n" data-field="r5">A 5 sesiones</th><th class="n" data-field="spy5">S&amp;P a 5</th><th class="n" data-field="r10">A 10 sesiones</th><th class="n" data-field="spy10">S&amp;P a 10</th><th data-field="motivo">Motivo</th></tr></thead>
         <tbody data-draw="seg"></tbody></table></div>
@@ -104,7 +104,7 @@
 
   <section class="t2-sec" id="carteras" data-sec hidden>
     <div class="t2-f"><label for="jugador">Jugador</label>
-      <select class="dash-select" id="jugador" data-filtro="jugador"><option value="">Todos</option><option>Surfista clásico</option><option>Contrarian clásico</option><option>Surfista 0,50</option><option>Contrarian 0,50</option><option>Surfista 0,65</option><option>Contrarian 0,65</option><option>El Semáforo</option></select></div>
+      <select class="dash-select" id="jugador" data-filtro="jugador"><option value="">Todos</option><option>Surfista clásico</option><option>Contrarian clásico</option><option>Surfista 0,50</option><option>Contrarian 0,50</option><option>Surfista 0,65</option><option>Contrarian 0,65</option><option>El Semáforo</option><option>Semáforo Nasdaq</option></select></div>
     <div class="t2-card" id="pendientes"><h2>Órdenes para la próxima apertura</h2>
       <div class="t2-x"><table data-source="pendientes" data-row-key="id"><thead><tr><th data-field="jugador">Jugador</th><th data-field="accion">Orden</th><th data-field="ticker">Valor</th><th data-field="tipo">Tipo</th><th data-field="motivo">Motivo</th></tr></thead><tbody data-draw="pend"></tbody></table></div></div>
     <div class="t2-card" id="posiciones"><h2>Posiciones abiertas</h2>
@@ -121,8 +121,9 @@ const fe = (s) => s ? s.slice(8, 10) + '/' + s.slice(5, 7) : '-';
 const sg = (x) => x > 0 ? 'n up' : x < 0 ? 'n dn' : 'n';
 const filas = (id) => { const g = dash.data(id); return g.status === 'ok' ? g.data : null; };
 const falta = (id) => ({loading: 'Cargando…', error: 'No se han podido cargar estos datos.'})[dash.data(id).status] || '—';
-const ORDEN = ['El Semáforo', 'Surfista 0,65', 'Contrarian 0,65', 'Surfista 0,50', 'Contrarian 0,50', 'Surfista clásico', 'Contrarian clásico', 'S&P 500'];
-const color = (j) => j === 'S&P 500' ? 'var(--color-fg)' : dash.colors[ORDEN.indexOf(j) % dash.colors.length];
+const ORDEN = ['El Semáforo', 'Semáforo Nasdaq', 'Surfista 0,65', 'Contrarian 0,65', 'Surfista 0,50', 'Contrarian 0,50', 'Surfista clásico', 'Contrarian clásico', 'S&P 500', 'Nasdaq 100 (QQQ)'];
+const INDICE = (j) => j === 'S&P 500' || j === 'Nasdaq 100 (QQQ)';
+const color = (j) => j === 'S&P 500' ? 'var(--color-fg)' : INDICE(j) ? 'var(--color-fg-muted)' : dash.colors[ORDEN.indexOf(j) % dash.colors.length];
 const filtro = {clase: '', metodo: '', jugador: ''};
 
 // pestañas
@@ -148,7 +149,7 @@ dash.draw('ultima', (el) => { const e = (filas('estado') || [])[0]; el.textConte
 dash.draw('frase', (el) => {
   const r = filas('resumen');
   if (!r) { el.textContent = '—'; return; }
-  const s = [...r].sort((a, b) => b.rentabilidad - a.rentabilidad), a = r.filter((x) => x.id !== 'SP500');
+  const s = [...r].sort((a, b) => b.rentabilidad - a.rentabilidad), a = r.filter((x) => !INDICE(x.jugador));
   const sp = r.find((x) => x.id === 'SP500'), gana = a.filter((x) => x.rentabilidad > sp.rentabilidad).length;
   const top = a.filter((x) => x.puesto_monos <= 2).length;
   el.textContent = `Va primero ${s[0].jugador} (${pc(s[0].rentabilidad)}). ${gana} de ${a.length} analistas superan al S&P 500 (${pc(sp.rentabilidad)}) y ${top} están entre los dos primeros frente a sus monos.`;
@@ -193,7 +194,7 @@ dash.draw('carrera', (el) => {
   const paso = Math.max(1, Math.ceil(fs.length / Math.max(2, Math.floor((W - M.l) / 70))));
   fs.forEach((f, i) => { if (i % paso === 0) svg.append('text').attr('x', x(f)).attr('y', H - 6).attr('text-anchor', i ? 'middle' : 'start').text(fe(f)); });
   const linea = d3.line().x((d) => x(d.fecha)).y((d) => y(d.rentabilidad));
-  const ls = svg.selectAll('path').data(js).join('path').attr('d', (j) => linea(g.get(j))).attr('fill', 'none').style('stroke', color).attr('stroke-dasharray', (j) => j === 'S&P 500' ? '5 4' : null);
+  const ls = svg.selectAll('path').data(js).join('path').attr('d', (j) => linea(g.get(j))).attr('fill', 'none').style('stroke', color).attr('stroke-dasharray', (j) => INDICE(j) ? '5 4' : null);
   const pinta = (j) => ls.attr('stroke-width', (k) => k === j ? 3.5 : 2).attr('opacity', (k) => !j || k === j ? 1 : .18);
   pinta(fijo);
   b.on('click', (e, j) => { fijo = fijo === j ? null : j; b.attr('aria-pressed', (k) => String(k === fijo)); pinta(fijo); })
@@ -237,14 +238,14 @@ dash.draw('detalle', (el) => {
   el.replaceChildren();
   if (!d || !d.length) { el.textContent = falta('decisiones'); return; }
   const f = dia || d[0].fecha;
-  ['Surfista', 'Contrarian'].forEach((m) => {
+  ['Surfista', 'Contrarian', 'Semáforo Nasdaq'].forEach((m) => {
     const r = d.find((x) => x.fecha === f && x.metodo === m);
     if (!r) return;
     const c = d3.select(el).append('div').attr('class', 't2-card'), suyo = s.filter((x) => x.fecha === f && x.metodo === m);
     const p = (txt, cl) => c.append('p').attr('class', cl || null).text(txt), h4 = (txt) => c.append('h4').text(txt);
-    c.append('h3').text('El ' + m);
+    c.append('h3').text(m === 'Semáforo Nasdaq' ? m : 'El ' + m);
     p(r.lectura);
-    p(`${r.candidatos} valores cumplían todas las señales.` + (r.semaforo === m ? ' Hoy El Semáforo usa este método.' : ''), 't2-m');
+    p(`${r.candidatos} valores cumplían todas las señales.` + (m === 'Semáforo Nasdaq' ? ` Hoy compra como ${r.semaforo}. ${r.semaforo_motivo}.` : r.semaforo === m ? ' Hoy El Semáforo usa este método.' : ''), 't2-m');
     const item = (x, extra) => { const e = c.append('p'); e.append('b').text(x.ticker); e.append('span').text(extra + ' ' + x.motivo + (x.por_que_este ? ' Por qué este: ' + x.por_que_este : '')); };
     const com = suyo.filter((x) => !['Descartado', 'Bloqueado'].includes(x.clase)), blo = suyo.filter((x) => x.clase === 'Bloqueado'), des = suyo.filter((x) => x.clase === 'Descartado');
     h4('Compró'); com.length ? com.forEach((x) => item(x, x.clase === 'Comprado' ? '.' : ` (${x.clase.toLowerCase()}).`)) : p('Nada.', 't2-m');
@@ -267,12 +268,12 @@ dash.draw('excepciones', (el) => {
 dash.draw('veredicto', (el) => {
   const a = filas('acierto');
   if (!a) { el.textContent = falta('acierto'); return; }
-  el.textContent = ['Surfista', 'Contrarian'].map((m) => {
+  el.textContent = ['Surfista', 'Contrarian', 'Semáforo Nasdaq'].map((m) => {
     const c = a.find((x) => x.metodo === m && x.clase === 'Comprado'), d = a.find((x) => x.metodo === m && x.clase === 'Descartado');
     const k = c?.con_10 && d?.con_10 ? 10 : c?.con_5 && d?.con_5 ? 5 : 0;
-    if (!k) return `El ${m}: aún no hay datos suficientes.`;
+    if (!k) return `${m}: aún no hay datos suficientes.`;
     const v = c['r' + k] - d['r' + k], n = Math.min(c['con_' + k], d['con_' + k]);
-    return `El ${m}: a ${k} sesiones, lo comprado hizo un ${pc(c['r' + k])} y lo descartado un ${pc(d['r' + k])}; ${v > 0 ? 'de momento eligió bien' : 'de momento habría sido mejor lo descartado'}${n < 20 ? ' (pocos casos: es solo una pista)' : ''}.`;
+    return `${m}: a ${k} sesiones, lo comprado hizo un ${pc(c['r' + k])} y lo descartado un ${pc(d['r' + k])}; ${v > 0 ? 'de momento eligió bien' : 'de momento habría sido mejor lo descartado'}${n < 20 ? ' (pocos casos: es solo una pista)' : ''}.`;
   }).join(' ');
 });
 dash.draw('acierto', (el) => {
@@ -280,12 +281,12 @@ dash.draw('acierto', (el) => {
   el.replaceChildren();
   if (!a) { el.textContent = falta('acierto'); return; }
   const r = [];
-  ['Surfista', 'Contrarian'].forEach((m) => [5, 10].forEach((k) => ['Comprado', 'Descartado'].forEach((c) => {
+  ['Surfista', 'Contrarian', 'Semáforo Nasdaq'].forEach((m) => [5, 10].forEach((k) => ['Comprado', 'Descartado'].forEach((c) => {
     const x = a.find((z) => z.metodo === m && z.clase === c);
     r.push({m, k, c, v: x ? x['r' + k] : null, n: x ? x['con_' + k] : 0});
   })));
   if (!r.some((d) => d.v != null)) { el.textContent = 'Los primeros resultados llegarán 5 sesiones después de la primera decisión.'; return; }
-  const W = el.clientWidth, L = 178, R = 62, F = 26, y = (i) => i * F + Math.floor(i / 2) * 12 + 4, H = y(r.length) + 4;
+  const W = el.clientWidth, L = 206, R = 62, F = 26, y = (i) => i * F + Math.floor(i / 2) * 12 + 4, H = y(r.length) + 4;
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Rentabilidad media de lo comprado y lo descartado a 5 y 10 sesiones');
   const x = d3.scaleLinear(d3.extent([0, ...r.map((d) => d.v ?? 0)]), [L + 62, W - R]), t = tip(el);
   svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-reference)');

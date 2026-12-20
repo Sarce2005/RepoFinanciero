@@ -91,10 +91,10 @@ def salida(met: str, pos: dict, f: dict, clasico: bool = False) -> tuple[str, st
     return None
 
 
-def semaforo(spy: pd.DataFrame) -> tuple[str, str]:
+def semaforo(spy: pd.DataFrame, nombre: str = "SPY") -> tuple[str, str]:
     c = spy.Close
     p, s50, s200 = c.iloc[-1], sma(c, 50).iloc[-1], sma(c, 200).iloc[-1]
     sube = p > s50 > s200
     return ("A" if sube else "B",
-            f"SPY {p:.2f}, media de 50 {s50:.2f}, media de 200 {s200:.2f}: "
+            f"{nombre} {p:.2f}, media de 50 {s50:.2f}, media de 200 {s200:.2f}: "
             + ("al alza, compra como Surfista" if sube else "no está al alza, compra como Contrarian"))

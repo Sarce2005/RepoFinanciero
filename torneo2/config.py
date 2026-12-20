@@ -21,6 +21,9 @@ TOPE = 0.20
 MAX_OPS = 5
 MAX_NUEVAS_DIA = 2
 MAX_SECTOR = {"A": 3, "B": 2}
+# Máximo de lo invertido en un sector. Con poca inversión se mide como si hubiera un 50 % invertido
+# (si no, la primera compra ya sería el 100 % de lo invertido y nunca se podría empezar).
+TOPE_SECTOR, SUELO_INVERTIDO = 0.30, 0.50
 VETO_STOP = 20          # sesiones sin recomprar tras un stop (Contrarian)
 CASI = 3                # "casi candidatos" que se enseñan para una posible excepción
 MIN_COBERTURA = 0.90    # parte mínima de valores con precio de hoy para jugar la sesión

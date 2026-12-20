@@ -23,12 +23,12 @@ def cerrado(md):
 
 
 def descargar(intentos: int = 4):
-    t = pd.read_csv(config.DIR / "lista.csv", keep_default_na=False)["ticker"].tolist() + ["SPY"]
+    t = pd.read_csv(config.DIR / "lista.csv", keep_default_na=False)["ticker"].tolist() + ["SPY", "QQQ"]
     uni = pd.DataFrame({"ticker": t, "market": "US", "ccy": "USD"})
     for k in range(intentos):
         try:
             md = data.download(uni)
-            if "SPY" in md.prices and len(md.prices) >= config.MIN_COBERTURA * len(t) and md.bench.notna().any().all() and md.fx.notna().any():
+            if {"SPY", "QQQ"} <= set(md.prices) and len(md.prices) >= config.MIN_COBERTURA * len(t) and md.bench.notna().any().all() and md.fx.notna().any():
                 return cerrado(md)
             logging.warning("Descarga incompleta: %d de %d valores", len(md.prices), len(t))
         except Exception as e:  # noqa: BLE001

@@ -32,11 +32,13 @@ def crear_carteras() -> dict:
         for m in "AB":
             out[f"{m}-{g}"] = c(f"{m}-{g}", g, m, False)
     out["S-065"] = c("S-065", "semaforo", "S", False)
+    out["N-065"] = c("N-065", "nasdaq", "N", False)
     for k in range(1, config.MONOS + 1):
         for g in ("clasico", *config.RIESGOS):
             for m in "AB":
                 out[f"mono-{m}-{g}-{k:02d}"] = c(f"mono-{m}-{g}-{k:02d}", g, m, True)
         out[f"mono-S-065-{k:02d}"] = c(f"mono-S-065-{k:02d}", "semaforo", "S", True)
+        out[f"mono-N-065-{k:02d}"] = c(f"mono-N-065-{k:02d}", "nasdaq", "N", True)
     return out
 
 
@@ -188,6 +190,10 @@ def ordenar(s: Sesion, c: dict, met: str, lista: list[dict], fichas, cands, casi
     huecos = (config.POS_CLASICO if clas else config.POS_NUEVO) - len(set(c["pos"]) - vend) - len(esperan - set(c["pos"]))
     cuenta = pd.Series([sectores[t] for t in (set(c["pos"]) - vend) | esperan], dtype=object).value_counts().to_dict()
     nuevas = 0
+    peso = {t: p["n"] * p["ult"] / s.fx / c["valor"] for t, p in c["pos"].items() if t not in vend}
+    for o in c["pend"]:
+        if o["acc"] == "BUY":
+            peso[o["t"]] = peso.get(o["t"], 0) + o["w"]
     for o in lista:
         t, tipo = o["ticker"], o["tipo"]
         f, p = fichas.get(t), c["pos"].get(t)
@@ -212,16 +218,24 @@ def ordenar(s: Sesion, c: dict, met: str, lista: list[dict], fichas, cands, casi
                 porque = "límite por sector"
             elif met == "B" and c["veto"].get(t, 0) >= s.n:
                 porque = "stop reciente"
-        res[t] = porque or "aceptada"
         if porque:
+            res[t] = porque
             continue
         if clas:
             w = config.PESO_MONO_CLASICO
         else:
-            w = config.RIESGOS["065" if c["grupo"] == "semaforo" else c["grupo"]] / (2 * f["atr_pct"] / 100 if met == "A" else 0.08)
+            w = config.RIESGOS["065" if c["grupo"] in ("semaforo", "nasdaq") else c["grupo"]] / (2 * f["atr_pct"] / 100 if met == "A" else 0.08)
             w = min(w, config.TOPE) / (1 if tipo == "normal" else 2)
             if p:
                 w = min(w, config.TOPE - p["n"] * p["ult"] / s.fx / c["valor"])
+            # tope por sector: se recorta la compra hasta que quepa
+            en, k = sum(x for q, x in peso.items() if sectores[q] == sectores[t]), config.TOPE_SECTOR
+            w = min(w, max(k * config.SUELO_INVERTIDO - en, (k * sum(peso.values()) - en) / (1 - k)))
+            if w * c["valor"] < base.MIN_TRADE_EUR * 1.05:
+                res[t] = "tope del 30 % por sector"
+                continue
+        res[t] = "aceptada"
+        peso[t] = peso.get(t, 0) + w
         c["pend"].append({"acc": "BUY", "t": t, "w": w, "tipo": tipo, "met": met, "dec": hoy, "motivo": o.get("motivo", ""),
                           "sencillo": o.get("en_sencillo", ""), "regla": o.get("regla_rota", "") if tipo == "excepcion" else ""})
         ops += 1
@@ -231,37 +245,37 @@ def ordenar(s: Sesion, c: dict, met: str, lista: list[dict], fichas, cands, casi
     return res
 
 
-def preguntar(s: Sesion, met: str, cs: dict, fichas, cands, casi, sectores, semaforo) -> dict:
-    """Una llamada a Claude por método."""
+def preguntar(s: Sesion, quien: str, met: str, cs: dict, fichas, cands, casi, sectores, semaforo, nota="") -> dict:
+    """Una llamada a Claude. `quien`: A, B o N (Semáforo Nasdaq, que decide aparte con el método del día)."""
     sem = pd.Timestamp(s.d).strftime("%G-W%V")
-    libre = s.meta["excepciones"].get(met) != sem
+    libre = s.meta["excepciones"].get(quien) != sem
     cas = casi[:config.CASI] if libre else []
-    usan = [cs[f"{met}-{g}"] for g in config.RIESGOS] + [cs["S-065"]]
+    usan = [cs["N-065"]] if quien == "N" else [cs[f"{met}-{g}"] for g in config.RIESGOS] + [cs["S-065"]]
     resumen = [{"cartera": c["id"], "valor_eur": round(c["valor"]), "posiciones": len(c["pos"]),
                 "invertido_pct": round(100 * sum(p["n"] * p["ult"] / s.fx for p in c["pos"].values()) / c["valor"])}
                for c in usan if c["met"] != "S" or semaforo == met]
     union = {}
     for c in usan:
         for t, p in c["pos"].items():
-            if p["met"] != met or t not in fichas:
+            if (p["met"] != met and quien != "N") or t not in fichas:
                 continue
-            f, sal = fichas[t], senales.salida(met, p, fichas[t])
+            f, sal = fichas[t], senales.salida(p["met"], p, fichas[t])
             u = union.setdefault(t, {
-                "ticker": t, "sector": sectores[t], "carteras": [], "comprado": p["fecha"],
+                "ticker": t, "sector": sectores[t], "carteras": [], "metodo": "Surfista" if p["met"] == "A" else "Contrarian", "comprado": p["fecha"],
                 "rent_pct": round(100 * (f["close"] / p["px"] - 1), 1), "motivo_de_compra": p["motivo"],
                 "cierre": round(f["close"], 2), "sma20": round(f["sma20"], 2), "sma50": round(f["sma50"], 2),
                 "rsi14": round(f["rsi14"], 1), "adx14": round(f["adx14"], 1),
                 "salida_obligatoria": f"{sal[0]}: {sal[1]}" if sal else None, "ampliable": ampliable(p, f, t, cands)})
             u["carteras"].append(c["id"])
-            if met == "A" and f["macd_hist"] < 0:
+            if p["met"] == "A" and f["macd_hist"] < 0:
                 u["aviso"] = "MACD negativo"
     nuevos = [t for t in cands if t not in union]
-    ctx = claude.contexto(met, _f(s.d), resumen, list(union.values()), cands, cas, fichas, sectores, libre)
+    ctx = claude.contexto(met, _f(s.d), resumen, list(union.values()), cands, cas, fichas, sectores, libre, nota)
     try:
         dec, uso = claude.decidir_reglas(met, nuevos, cas, libre) if s.dry else claude.decidir(met, ctx)
         dec = {k: (dec.get(k) or ([] if k != "lectura_mercado" else "")) for k in claude.TOOL["input_schema"]["properties"]}
     except Exception as e:  # noqa: BLE001 - sin Claude siguen los stops, las señales y los monos
-        log.error("Claude no ha podido decidir (%s): %s", met, e)
+        log.error("Claude no ha podido decidir (%s): %s", quien, e)
         dec = {k: [] for k in claude.TOOL["input_schema"]["properties"]}
         dec["lectura_mercado"] = f"(Hoy no ha decidido: fallo técnico, {type(e).__name__})"
         uso = {"error": str(e)[:300]}
@@ -317,6 +331,9 @@ def jugar(md, fecha, estado: Path, meta: dict, dry: bool):
     idx = float(md.bench.loc[:fecha, "^GSPC"].iloc[-1]) / s.fx
     meta.setdefault("sp500_unidades", base.INITIAL_CAPITAL / idx)
     _equity(s, "SP500", "indice", "-", False, meta["sp500_unidades"] * idx, 0, meta["sp500_unidades"] * idx, 0, 1, 0)
+    qqq = float(md.prices["QQQ"].Close.iloc[-1]) / s.fx
+    meta.setdefault("qqq_unidades", base.INITIAL_CAPITAL / qqq)
+    _equity(s, "QQQ", "indice", "-", False, meta["qqq_unidades"] * qqq, 0, meta["qqq_unidades"] * qqq, 0, 1, 0)
     seguimiento(s, segs)
 
     if _f(fecha) < s.fin:
@@ -346,29 +363,40 @@ def jugar(md, fecha, estado: Path, meta: dict, dry: bool):
 def _decidir_todo(s: Sesion, cs, clas, segs, sectores):
     md, d = s.md, s.d
     fichas = {t: senales.ficha(df.loc[:d].dropna(subset=["Close"])) for t, df in md.prices.items()
-              if t != "SPY" and md.bar(t, d) is not None}
+              if t not in ("SPY", "QQQ") and md.bar(t, d) is not None}
     minimo = base.MIN_AVG_TURNOVER_EUR * s.fx
     luz, por_que = senales.semaforo(md.prices["SPY"])
-    snaps = motor1._snapshots(md, d).drop(index="SPY", errors="ignore")
+    luz_n, por_que_n = senales.semaforo(md.prices["QQQ"], "QQQ")
+    ndx = set(json.loads((config.DIR / "nasdaq100.json").read_text()))
+    snaps = motor1._snapshots(md, d).drop(index=["SPY", "QQQ"], errors="ignore")
     # clásicos: exactamente el motor y las instrucciones del primer torneo
     for k, p in clas.items():
         motor1._decide(p, STRATEGIES[k], md, d, snaps, p.s["last_equity"], s.dry)
     listas = {m: senales.candidatos(m, fichas, minimo) for m in "AB"}
+    # la lista del Nasdaq se filtra antes de quedarse con los 15 primeros
+    listas_n = {m: senales.candidatos(m, {t: f for t, f in fichas.items() if t in ndx}, minimo) for m in "AB"}
     registro = []
-    preg = {m: preguntar(s, m, cs, fichas, *listas[m], sectores, luz) for m in "AB"}
+    preg = {m: preguntar(s, m, m, cs, fichas, *listas[m], sectores, luz) for m in "AB"}
+    preg["N"] = preguntar(s, "N", luz_n, cs, fichas, *listas_n[luz_n], sectores, None,
+                          f"Esta cartera solo compra valores del Nasdaq 100. {por_que_n}.")
     ventas = [(m, v) for m in "AB" for v in preg[m]["dec"]["ventas"]]
     aguantar = {(m, a["ticker"]) for m in "AB" for a in preg[m]["aguantar"]}
     for i, c in cs.items():
-        met = luz if c["met"] == "S" else c["met"]
-        cands, casi = listas[met]
+        met = {"S": luz, "N": luz_n}.get(c["met"], c["met"])
+        cands, casi = (listas_n if c["met"] == "N" else listas)[met]
         if c["mono"]:
             cl = [t for t in STRATEGIES[met].screen(snaps).index if t in fichas] if c["grupo"] == "clasico" else cands
             rng = np.random.default_rng([config.SEMILLA, zlib.crc32(i.encode()), pd.Timestamp(d).toordinal()])
             lista = [{"ticker": str(t), "tipo": "normal"} for t in rng.permutation([t for t in cl if t not in c["pos"]])]
             ordenar(s, c, met, lista, fichas, cl, [], sectores)
         else:
-            res = ordenar(s, c, met, preg[met]["compras"], fichas, cands, [t for t, _ in preg[met]["casi"]], sectores, ventas, aguantar)
-            for o in preg[met]["compras"]:
+            q, ven, agu = preg[met], ventas, aguantar
+            if c["met"] == "N":
+                q = preg["N"]
+                ven = [(m, v) for m in "AB" for v in q["dec"]["ventas"]]
+                agu = {(m, a["ticker"]) for m in "AB" for a in q["aguantar"]}
+            res = ordenar(s, c, met, q["compras"], fichas, cands, [t for t, _ in q["casi"]], sectores, ven, agu)
+            for o in q["compras"]:
                 o.setdefault("resultado", {})[i] = res.get(o["ticker"])
     for m, q in preg.items():
         hechas = [o for o in q["compras"] if "aceptada" in o.get("resultado", {}).values()]
@@ -394,7 +422,8 @@ def _decidir_todo(s: Sesion, cs, clas, segs, sectores):
                          "motivo": f"Lo frenó: {por}. Claude lo quería porque: {o['motivo']}"})
         for x in desc:
             segs.append({"fecha": _f(d), "metodo": m, "ticker": x["ticker"], "clase": "descartado", "motivo": x["motivo"]})
-        registro.append({"fecha": _f(d), "metodo": m, "semaforo": luz, "semaforo_motivo": por_que, "lectura": q["dec"]["lectura_mercado"],
+        registro.append({"fecha": _f(d), "metodo": m, "semaforo": luz_n if m == "N" else luz,
+                         "semaforo_motivo": por_que_n if m == "N" else por_que, "lectura": q["dec"]["lectura_mercado"],
                          "candidatos": q["cands"], "casi": q["casi"], "compras": q["dec"]["compras"], "ventas": q["dec"]["ventas"],
                          "excepciones": exc, "descartes": desc, "revision": q["dec"]["revision_cartera"], "usage": q["uso"]})
     with (s.dir / "decisiones.jsonl").open("a", encoding="utf-8") as h:

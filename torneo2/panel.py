@@ -9,8 +9,8 @@ import pandas as pd
 from torneo import config as base
 
 NOMBRE = {"A-clasico": "Surfista clásico", "B-clasico": "Contrarian clásico", "A-050": "Surfista 0,50", "B-050": "Contrarian 0,50",
-          "A-065": "Surfista 0,65", "B-065": "Contrarian 0,65", "S-065": "El Semáforo", "SP500": "S&P 500"}
-METODO = {"A": "Surfista", "B": "Contrarian"}
+          "A-065": "Surfista 0,65", "B-065": "Contrarian 0,65", "S-065": "El Semáforo", "N-065": "Semáforo Nasdaq", "SP500": "S&P 500", "QQQ": "Nasdaq 100 (QQQ)"}
+METODO = {"A": "Surfista", "B": "Contrarian", "N": "Semáforo Nasdaq"}
 SENAL = {"stop": "Stop", "senal": "Señal obligatoria", "criterio": "Criterio de Claude", "normal": "Compra",
          "ampliacion": "Ampliación", "excepcion": "EXCEPCIÓN", "agente": "Criterio de Claude"}
 
@@ -28,7 +28,7 @@ def tablas(estado: Path) -> dict[str, list[dict]]:
         fila = {"id": i, "jugador": nom, "valor_eur": round(s.iloc[-1], 2), "rentabilidad": round(s.iloc[-1] / cap - 1, 5),
                 "caida_maxima": round(float((s / s.cummax().clip(lower=cap) - 1).min()), 5),
                 "dia": round(float(s.iloc[-1] / s.iloc[-2] - 1), 5) if len(s) > 1 else 0.0}
-        if i != "SP500":
+        if i not in ("SP500", "QQQ"):
             e = eq[eq.cartera == i].set_index("fecha")
             expo = (e.acciones_eur + e.spy_eur) / e.valor_eur
             g = info[(info.mono == 1) & (info.grupo == info.grupo[i]) & (info.metodo == info.metodo[i])].index

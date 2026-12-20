@@ -15,7 +15,7 @@ sec = json.loads((config.DIR / "sectores.json").read_text())
 
 def mercado(dias=300):
     md = data.synthetic(n_us=160, n_eu=0, days=dias, seed=3)
-    nom = [t for t in pd.read_csv(config.DIR / "lista.csv", keep_default_na=False).ticker][:159] + ["SPY"]
+    nom = [t for t in pd.read_csv(config.DIR / "lista.csv", keep_default_na=False).ticker][:158] + ["SPY", "QQQ"]
     precios = {n: df.assign(Volume=df.Volume * 20) for n, df in zip(nom, md.prices.values())}
     return data.MarketData(precios, md.fx, md.bench, pd.DataFrame({"ticker": nom, "market": "US", "ccy": "USD"}))
 
@@ -33,7 +33,7 @@ def main():
     md = mercado()
     d, f = juega(md, 25)
     eq = pd.read_csv(d / "equity.csv", dtype={"grupo": str})
-    assert len(eq) == 25 * 78, len(eq)                       # 5 nuevas + 2 clásicas + 70 monos + índice
+    assert len(eq) == 25 * 90, len(eq)                       # 6 nuevas + 2 clásicas + 80 monos + 2 índices
     ops = pd.read_csv(d / "operaciones.csv", keep_default_na=False)
     cs = json.loads((d / "carteras.json").read_text())
     # contabilidad: la caja final sale de sumar flujos; el valor, de caja + acciones + SPY
@@ -51,6 +51,13 @@ def main():
     n = ops[(ops.accion == "BUY") & ~ops.cartera.str.contains("clasico")].groupby(["cartera", "decidida"]).size()
     assert n.max() <= 2
     assert ops.groupby(["cartera", "decidida"]).size().max() <= 5
+    ndx = set(json.loads((config.DIR / "nasdaq100.json").read_text()))
+    assert set(ops[ops.cartera.str.contains("N-065")].ticker) <= ndx
+    for i, c in cs.items():      # tope por sector al final, con margen por lo que se haya movido el precio
+        if c["grupo"] != "clasico":
+            w = pd.Series({t: p["n"] * p["ult"] for t, p in c["pos"].items()}, dtype=float) / md.fx.iloc[-1] / c["valor"]
+            if len(w):
+                assert w.groupby(lambda t: sec[t]).sum().max() <= max(0.15, 0.30 * w.sum()) + 0.08, (i, w)
     # sin ver el futuro: jugar hasta la sesión 15 da lo mismo que las 15 primeras de 25
     d2 = Path(tempfile.mkdtemp())
     motor.ejecutar_modo(md.truncate(f[14]), "t", True, d2)
@@ -90,7 +97,7 @@ def main():
     d3, _ = juega(md, 25, dry=False)
     dec = [json.loads(x) for x in (d3 / "decisiones.jsonl").read_text().splitlines()]
     sem = pd.Series([(r["metodo"], pd.Timestamp(r["fecha"]).strftime("%G-%V")) for r in dec for _ in r["excepciones"]])
-    assert usados["n"] == 48 and len(sem) and sem.value_counts().max() == 1
+    assert usados["n"] == 72 and len(sem) and sem.value_counts().max() == 1
     o3 = pd.read_csv(d3 / "operaciones.csv", keep_default_na=False)
     assert "NOEXISTE" not in set(o3.ticker)
     r3 = o3[~o3.cartera.str.startswith("mono") & (o3.accion == "BUY") & (o3.estado == "EJECUTADA")]
@@ -102,7 +109,7 @@ def main():
     claude.decidir = real
     assert all("credit" in json.loads(x)["usage"]["error"] for x in (d4 / "decisiones.jsonl").read_text().splitlines())
     t = panel.tablas(d)
-    assert len(t["resumen"]) == 8 and len(t["monos"]) == 77 and t["acierto"]
+    assert len(t["resumen"]) == 10 and len(t["monos"]) == 88 and t["acierto"]
     panel.tablas(d3), panel.tablas(d4)
     print("OK", {k: len(v) for k, v in t.items()}, "excepciones", len(sem))
     print(pd.DataFrame(t["resumen"]).to_string())
