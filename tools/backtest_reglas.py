@@ -296,12 +296,11 @@ def nasdaq(m, dias, spy, qqq, tickers, sectores, an, x):
     solo = {k: v & es for k, v in todo.items()}
     resto = {k: v & ~es for k, v in todo.items()}
     cnt, t30 = {"max_sector": {"A": 3, "B": 2}}, {"max_sector": {"A": 3, "B": 2}, "tope_sector": 0.30}
-    V = [("Surfista 275", todo, ["A"] * len(dias), cnt), ("Surfista 275 + 30%", todo, ["A"] * len(dias), t30),
-         ("Contrarian 275", todo, ["B"] * len(dias), cnt), ("Contrarian 275 + 30%", todo, ["B"] * len(dias), t30),
-         ("Semáforo 275", todo, fs, cnt), ("Semáforo 275 + 30%", todo, fs, t30),
-         ("Semáforo Nasdaq, fase QQQ", solo, fq, cnt), ("Semáforo Nasdaq, fase QQQ + 30%", solo, fq, t30),
-         ("Semáforo Nasdaq, fase SPY + 30%", solo, fs, t30), ("Semáforo Nasdaq, fase QQQ, sin límite de sector", solo, fq, {"max_sector": {"A": 99, "B": 99}}),
-         ("Semáforo sin Nasdaq + 30%", resto, fs, t30)]
+    sin = {"A": 99, "B": 99}
+    V = [("Semáforo 275 + 30%", todo, fs, t30), ("Nasdaq 30% + 3/2 por sector", solo, fq, t30),
+         ("Nasdaq 50% + 3/2 por sector", solo, fq, {**cnt, "tope_sector": 0.50}),
+         ("Nasdaq 50% sin máximo de valores", solo, fq, {"max_sector": sin, "tope_sector": 0.50}),
+         ("Nasdaq sin ningún límite de sector", solo, fq, {"max_sector": sin})]
     anos = sorted(set(dias.year))
     ix = [np.flatnonzero(dias.year == a) for a in anos]
     for n, d in (("SPY", spy), ("QQQ", qqq)):
