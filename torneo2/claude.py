@@ -57,7 +57,7 @@ CÓMO FUNCIONA (lo comprueba el código):
   obligatorias y los stops los ejecuta el código: te los enseño, no tienes que repetirlos.
 - Tú decides qué candidatos comprar y en qué orden, o ninguno. NO decides el tamaño: lo calcula el código.
 - Tu lista la ejecutan varias carteras con distinto riesgo. Máximo {config.MAX_NUEVAS_DIA} valores nuevos al día, {config.POS_NUEVO} posiciones y
-  {config.MAX_OPS} operaciones al día (las ventas cuentan). Un sector no puede pasar del {config.TOPE_SECTOR:.0%} de lo invertido. Pon más de {config.MAX_NUEVAS_DIA} compras solo si quieres suplentes.
+  {config.MAX_OPS} operaciones al día (las ventas cuentan). Respeta el límite por sector que te indico. Pon más de {config.MAX_NUEVAS_DIA} compras solo si quieres suplentes.
 - AMPLIACIÓN: solo valores marcados como ampliables; va con la mitad del tamaño.
 - EXCEPCIÓN: como mucho una por semana, si te digo que está disponible y ves una razón clara: comprar un "casi
   candidato" (mitad de tamaño) o aguantar una señal de salida que no sea stop. Explica siempre qué regla rompes

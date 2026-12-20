@@ -57,7 +57,9 @@ def main():
         if c["grupo"] != "clasico":
             w = pd.Series({t: p["n"] * p["ult"] for t, p in c["pos"].items()}, dtype=float) / md.fx.iloc[-1] / c["valor"]
             if len(w):
-                assert w.groupby(lambda t: sec[t]).sum().max() <= max(0.15, 0.30 * w.sum()) + 0.08, (i, w)
+                k, n = (0.50, 5) if c["grupo"] == "nasdaq" else (0.30, 3)
+                g = w.groupby(lambda t: sec[t])
+                assert g.sum().max() <= max(k / 2, k * w.sum()) + 0.08 and g.size().max() <= n, (i, w)
     # sin ver el futuro: jugar hasta la sesión 15 da lo mismo que las 15 primeras de 25
     d2 = Path(tempfile.mkdtemp())
     motor.ejecutar_modo(md.truncate(f[14]), "t", True, d2)

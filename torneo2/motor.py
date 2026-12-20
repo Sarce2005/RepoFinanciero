@@ -190,6 +190,8 @@ def ordenar(s: Sesion, c: dict, met: str, lista: list[dict], fichas, cands, casi
     huecos = (config.POS_CLASICO if clas else config.POS_NUEVO) - len(set(c["pos"]) - vend) - len(esperan - set(c["pos"]))
     cuenta = pd.Series([sectores[t] for t in (set(c["pos"]) - vend) | esperan], dtype=object).value_counts().to_dict()
     nuevas = 0
+    max_valores, tope = ((config.MAX_SECTOR_NASDAQ, config.TOPE_SECTOR_NASDAQ) if c["grupo"] == "nasdaq"
+                         else (config.MAX_SECTOR, config.TOPE_SECTOR))
     peso = {t: p["n"] * p["ult"] / s.fx / c["valor"] for t, p in c["pos"].items() if t not in vend}
     for o in c["pend"]:
         if o["acc"] == "BUY":
@@ -214,8 +216,8 @@ def ordenar(s: Sesion, c: dict, met: str, lista: list[dict], fichas, cands, casi
         elif not clas:
             if nuevas >= config.MAX_NUEVAS_DIA:
                 porque = "límite de 2 valores nuevos al día"
-            elif cuenta.get(sectores[t], 0) >= config.MAX_SECTOR[met]:
-                porque = "límite por sector"
+            elif cuenta.get(sectores[t], 0) >= max_valores:
+                porque = f"máximo de {max_valores} valores por sector"
             elif met == "B" and c["veto"].get(t, 0) >= s.n:
                 porque = "stop reciente"
         if porque:
@@ -229,10 +231,10 @@ def ordenar(s: Sesion, c: dict, met: str, lista: list[dict], fichas, cands, casi
             if p:
                 w = min(w, config.TOPE - p["n"] * p["ult"] / s.fx / c["valor"])
             # tope por sector: se recorta la compra hasta que quepa
-            en, k = sum(x for q, x in peso.items() if sectores[q] == sectores[t]), config.TOPE_SECTOR
+            en, k = sum(x for q, x in peso.items() if sectores[q] == sectores[t]), tope
             w = min(w, max(k * config.SUELO_INVERTIDO - en, (k * sum(peso.values()) - en) / (1 - k)))
             if w * c["valor"] < base.MIN_TRADE_EUR * 1.05:
-                res[t] = "tope del 30 % por sector"
+                res[t] = f"tope del {tope:.0%} por sector"
                 continue
         res[t] = "aceptada"
         peso[t] = peso.get(t, 0) + w
@@ -270,6 +272,8 @@ def preguntar(s: Sesion, quien: str, met: str, cs: dict, fichas, cands, casi, se
             if p["met"] == "A" and f["macd_hist"] < 0:
                 u["aviso"] = "MACD negativo"
     nuevos = [t for t in cands if t not in union]
+    valores, tope = ((config.MAX_SECTOR_NASDAQ, config.TOPE_SECTOR_NASDAQ) if quien == "N" else (config.MAX_SECTOR, config.TOPE_SECTOR))
+    nota += f" Límite por sector: {valores} valores y el {tope:.0%} de lo invertido."
     ctx = claude.contexto(met, _f(s.d), resumen, list(union.values()), cands, cas, fichas, sectores, libre, nota)
     try:
         dec, uso = claude.decidir_reglas(met, nuevos, cas, libre) if s.dry else claude.decidir(met, ctx)
