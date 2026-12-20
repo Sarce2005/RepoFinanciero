@@ -16,6 +16,7 @@ from torneo.indicators import adx, atr, macd, rsi, sma
 
 RIESGO, POS, OPS, TOPE = 0.0065, 12, 5, 0.20
 FINAL = "final" in sys.argv
+METODOS = "metodos" in sys.argv
 
 
 def preparar(precios, dias):
@@ -38,6 +39,11 @@ def preparar(precios, dias):
 
 
 def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sector=99, espera=0, parcial=None, ampliar=None):
+    """`met` es "A", "B" o una lista con el método de compra de cada día ("" = no comprar); en ese
+    caso entra, score, sal y max_sector son diccionarios por método y cada posición guarda el suyo."""
+    if isinstance(met, str):
+        entra, score, sal, max_sector = {met: entra}, {met: score}, {met: sal}, {met: max_sector}
+        met = [met] * len(m["close"])
     rng = np.random.default_rng(semilla)
     O, C, A = m["open"], m["close"], m["atr"]
     caja = valor = 1.0
@@ -58,7 +64,7 @@ def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sect
                 ops.append(100 * p["gan"] / p["coste"])
                 peor = min(peor, 100 * p["gan"] / valor)
                 del pos[j]
-        for j, w in comprar:
+        for j, w, me in comprar:
             imp = min(w * valor, caja / (1 + b.COM))
             if np.isnan(O[i, j]) or imp < 0.02 * valor:
                 continue
@@ -74,7 +80,7 @@ def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sect
                 continue
             caja -= imp * (1 + b.COM)
             pos[j] = {"n": imp / O[i, j], "px": O[i, j], "pico": 0.0, "ult": O[i, j], "gan": 0.0,
-                      "coste": imp, "parcial": False, "amp": False}
+                      "coste": imp, "parcial": False, "amp": False, "met": me}
         vender, comprar, inv = pend, [], 0.0
         for j, p in pos.items():
             c = C[i, j]
@@ -84,8 +90,8 @@ def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sect
             p["ult"], p["pico"] = c, max(p["pico"], c)
             inv += p["n"] * c
             r = c / p["px"] - 1
-            stop = c < p["pico"] - 2 * A[i, j] if met == "A" else r <= (0.0 if p["parcial"] else -0.08)
-            if stop or sal[i, j]:
+            stop = c < p["pico"] - 2 * A[i, j] if p["met"] == "A" else r <= (0.0 if p["parcial"] else -0.08)
+            if stop or sal[p["met"]][i, j]:
                 vender[j] = 1
                 if stop:
                     vetado[j] = i + espera
@@ -96,28 +102,29 @@ def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sect
         expo.append(inv / valor)
         salen = [j for j, f in vender.items() if f == 1]
         huecos = min(POS - len(pos) + len(salen), OPS - len(vender), max_nuevas)
-        cand = np.flatnonzero(entra[i])
-        cand = cand[np.argsort(-np.nan_to_num(score[i, cand]), kind="stable")][:15]
+        me = met[i]
+        cand = np.flatnonzero(entra[me][i]) if me else np.array([], int)
+        cand = cand[np.argsort(-np.nan_to_num(score[me][i, cand]) if me else cand, kind="stable")][:15]
         cand = [j for j in cand if j not in pos and vetado.get(j, -1) < i]
         if huecos > 0 and cand:
             cuenta = pd.Series([sectores[j] for j in pos if j not in salen]).value_counts().to_dict()
             for j in rng.permutation(cand):
                 if huecos == 0:
                     break
-                if cuenta.get(sectores[j], 0) >= max_sector:
+                if cuenta.get(sectores[j], 0) >= max_sector[me]:
                     continue
                 cuenta[sectores[j]] = cuenta.get(sectores[j], 0) + 1
-                dist = 2 * A[i, j] / C[i, j] if met == "A" else 0.08
-                comprar.append((int(j), min(RIESGO / dist, TOPE)))
+                dist = 2 * A[i, j] / C[i, j] if me == "A" else 0.08
+                comprar.append((int(j), min(RIESGO / dist, TOPE), me))
                 huecos -= 1
         if ampliar is not None:
             libres = OPS - len(vender) - len(comprar)
             for j, p in pos.items():
-                if libres > 0 and j not in vender and not p["amp"] and entra[i, j] and C[i, j] / p["px"] - 1 >= ampliar:
-                    dist = 2 * A[i, j] / C[i, j] if met == "A" else 0.08
+                if libres > 0 and j not in vender and not p["amp"] and entra[p["met"]][i, j] and C[i, j] / p["px"] - 1 >= ampliar:
+                    dist = 2 * A[i, j] / C[i, j] if p["met"] == "A" else 0.08
                     w = min(RIESGO / dist / 2, TOPE - p["n"] * C[i, j] / valor)
                     if w > 0:
-                        comprar.append((int(j), w))
+                        comprar.append((int(j), w, p["met"]))
                         libres -= 1
     return np.array(curva), np.mean(expo), np.array(ops), peor
 
@@ -198,6 +205,10 @@ def main(precios=None):
             ("B", "Lo anterior + 2 al día", baseB & r2 & d2, xB, {**sec2, "max_nuevas": 2}),
             ("B", "Lo anterior + caída 12 % y desplome 6 %", baseB & r2 & d2 & c12 & c6, xB, {**sec2, "max_nuevas": 2}),
         ]
+    if METODOS:
+        return comparar_metodos(m, dias, sc, spy, sectores, an, mitad, {
+            "entA": baseA & ev3 & salto & imp, "salA": x50 | (m["adx"] < 20), "scA": scA,
+            "entB": baseB & r2 & d2, "salB": xB, "scB": scB})
     print(f"R {dias[0].date()} {dias[-1].date()} valores {len(precios)} SPY {an(sc, sc[0]):.1f} caida {b.caida(sc):.1f} "
           f"mitad1 {an(sc[:mitad], sc[0]):.1f} mitad2 {an(sc[mitad:], sc[mitad - 1]):.1f}")
     print("R met | variante | anual | mitad1 | mitad2 | caida | invertido | ventas | ganadoras | media | peor op (pts cartera) | gana a base | candidatos/dia | dias sin cand")
@@ -213,6 +224,51 @@ def main(precios=None):
               f"{np.median([an(r[0][mitad:], r[0][mitad - 1]) for r in rs]):.1f}", f"{np.median([b.caida(r[0]) for r in rs]):.1f}",
               f"{100 * np.mean([r[1] for r in rs]):.0f}", f"{len(o) // b.SEMILLAS}", f"{100 * (o > 0).mean():.0f}", f"{o.mean():.2f}",
               f"{np.median([r[3] for r in rs]):.2f}", f"{sum(x > y for x, y in zip(g, base[met]))}", f"{np.median(nc):.0f}", f"{100 * (nc == 0).mean():.0f}%"]))
+
+
+def comparar_metodos(m, dias, sc, spy, sectores, an, mitad, x):
+    """El Paciente y El Semáforo frente a los dos métodos nuevos. Reglas fijadas antes de probar."""
+    C = m["close"]
+    c = spy.Close
+    s50, s200 = sma(c, 50).reindex(dias).to_numpy(), sma(c, 200).reindex(dias).to_numpy()
+    sube, encima = (sc > s50) & (s50 > s200), sc > s200
+    sem1 = ["A" if u else "B" if e else "" for u, e in zip(sube, encima)]
+    sem2 = ["A" if u else "B" for u in sube]
+    print(f"R dias: mercado al alza {100 * sube.mean():.0f}% | lateral {100 * (encima & ~sube).mean():.0f}% | bajo SMA200 {100 * (~encima).mean():.0f}%")
+    entP = (C > m["s50"]) & (m["s50"] > m["s200"]) & (m["adx"] > 25) & (m["rsi2"] < 10) & (m["liq"] == 1)
+    ent, sco, sal = ({"A": x[k + "A"], "B": x[k + "B"]} for k in ("ent", "sc", "sal"))
+    lim, limB = {"max_nuevas": 2, "max_sector": 3}, {"max_nuevas": 2, "max_sector": 2, "espera": 20}
+    mix = {"max_nuevas": 2, "max_sector": {"A": 3, "B": 2}, "espera": 20}
+    V = [("Surfista nuevo", (x["entA"], x["scA"], "A", x["salA"]), lim),
+         ("Contrarian nuevo", (x["entB"], x["scB"], "B", x["salB"]), limB),
+         ("Paciente, sale como Surfista", (entP, -m["rsi2"], "A", x["salA"]), lim),
+         ("Paciente, sale como Contrarian", (entP, -m["rsi2"], "B", x["salB"]), lim),
+         ("Semáforo: bajo SMA200 no compra", (ent, sco, sem1, sal), mix),
+         ("Semáforo: si no sube, Contrarian", (ent, sco, sem2, sal), mix)]
+    print(f"R SPY {an(sc, sc[0]):.1f} caida {b.caida(sc):.1f} mitad1 {an(sc[:mitad], sc[0]):.1f} mitad2 {an(sc[mitad:], sc[mitad - 1]):.1f}")
+    print("R variante | anual | min | max | mitad1 | mitad2 | caida | invertido | ventas | ganadoras | media op | candidatos/dia | sin candidatos | carteras > SPY")
+    anos, guard = sorted(set(dias.year)), {}
+
+    def fila(nom, cs, extra):
+        g = [an(q) for q in cs]
+        guard[nom] = g
+        print("R " + " | ".join([nom, f"{np.median(g):.1f}", f"{min(g):.1f}", f"{max(g):.1f}",
+              f"{np.median([an(q[:mitad]) for q in cs]):.1f}", f"{np.median([an(q[mitad:], q[mitad - 1]) for q in cs]):.1f}",
+              f"{np.median([b.caida(q) for q in cs]):.1f}", *extra, f"{sum(v > an(sc, sc[0]) for v in g)}"]))
+        ix = [np.flatnonzero(dias.year == a) for a in anos]
+        print("R    por año " + " ".join(f"{a}:{np.median([100 * (q[k[-1]] / q[max(k[0] - 1, 0)] - 1) for q in cs]):+.1f}" for a, k in zip(anos, ix)))
+    curvas = {}
+    for nom, (e, sc_, me, sa), kw in V:
+        limpia = {k: np.where(np.isnan(C), False, v) for k, v in e.items()} if isinstance(e, dict) else np.where(np.isnan(C), False, e)
+        rs = [jugar(m, limpia, sc_, me, sa, sectores, s, **kw) for s in range(200, 200 + b.SEMILLAS)]
+        curvas[nom] = [q[0] for q in rs]
+        o = np.concatenate([q[2] for q in rs])
+        nc = limpia.sum(1) if not isinstance(e, dict) else np.array([limpia[q][i].sum() if q else 0 for i, q in enumerate(me)])
+        fila(nom, curvas[nom], [f"{100 * np.mean([q[1] for q in rs]):.0f}", f"{len(o) // b.SEMILLAS}", f"{100 * (o > 0).mean():.0f}",
+             f"{o.mean():.2f}", f"{np.median(nc):.0f}", f"{100 * (nc == 0).mean():.0f}%"])
+    fila("Mitad Surfista, mitad Contrarian", [(p + q) / 2 for p, q in zip(curvas["Surfista nuevo"], curvas["Contrarian nuevo"])], ["-"] * 6)
+    for nom in guard:
+        print(f"R {nom}: gana a Surfista nuevo {sum(p > q for p, q in zip(guard[nom], guard['Surfista nuevo']))} de {b.SEMILLAS}")
 
 
 if __name__ == "__main__":
