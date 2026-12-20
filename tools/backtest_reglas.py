@@ -38,7 +38,7 @@ def preparar(precios, dias):
     return {k: pd.DataFrame(v).to_numpy(float) for k, v in col.items()}
 
 
-def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sector=99, espera=0, parcial=None, ampliar=None):
+def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sector=99, espera=0, parcial=None, ampliar=None, tope_sector=None):
     """`met` es "A", "B" o una lista con el método de compra de cada día ("" = no comprar); en ese
     caso entra, score, sal y max_sector son diccionarios por método y cada posición guarda el suyo."""
     if isinstance(met, str):
@@ -113,9 +113,16 @@ def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sect
                     break
                 if cuenta.get(sectores[j], 0) >= max_sector[me]:
                     continue
-                cuenta[sectores[j]] = cuenta.get(sectores[j], 0) + 1
                 dist = 2 * A[i, j] / C[i, j] if me == "A" else 0.08
-                comprar.append((int(j), min(RIESGO / dist, TOPE), me))
+                w = min(RIESGO / dist, TOPE)
+                if tope_sector:      # máx. 30 % de lo invertido por sector (suelo: como si hubiera un 50 % invertido)
+                    peso = {q: p["n"] * p["ult"] / valor for q, p in pos.items() if q not in salen} | {q: x for q, x, _ in comprar}
+                    en = sum(x for q, x in peso.items() if sectores[q] == sectores[j])
+                    w = min(w, max(tope_sector * 0.5 - en, (tope_sector * sum(peso.values()) - en) / (1 - tope_sector)))
+                    if w < 0.02:
+                        continue
+                cuenta[sectores[j]] = cuenta.get(sectores[j], 0) + 1
+                comprar.append((int(j), w, me))
                 huecos -= 1
         if ampliar is not None:
             libres = OPS - len(vender) - len(comprar)
@@ -131,7 +138,9 @@ def jugar(m, entra, score, met, sal, sectores, semilla, max_nuevas=OPS, max_sect
 
 def main(precios=None):
     if precios is None:
-        precios = b.descargar(pd.read_csv(b.ROOT / "torneo" / "lista_fija.csv")["ticker"].tolist() + ["SPY"])
+        precios = b.descargar(pd.read_csv(b.ROOT / "torneo" / "lista_fija.csv")["ticker"].tolist() + ["SPY"]) if "nasdaq" not in sys.argv else b.descargar(
+            pd.read_csv(b.ROOT / "tools" / "lista275.csv", keep_default_na=False)["ticker"].tolist() + ["SPY", "QQQ"])
+    qqq = precios.pop("QQQ", None)
     spy = precios.pop("SPY")
     dias = spy.index[spy.index >= spy.index[-1] - pd.DateOffset(years=b.ANOS)]
     m = preparar(precios, dias)
@@ -205,6 +214,10 @@ def main(precios=None):
             ("B", "Lo anterior + 2 al día", baseB & r2 & d2, xB, {**sec2, "max_nuevas": 2}),
             ("B", "Lo anterior + caída 12 % y desplome 6 %", baseB & r2 & d2 & c12 & c6, xB, {**sec2, "max_nuevas": 2}),
         ]
+    if "nasdaq" in sys.argv:
+        return nasdaq(m, dias, spy, qqq, list(precios), sectores, an, {
+            "entA": baseA & ev3 & salto & imp, "salA": x50 | (m["adx"] < 20), "scA": scA,
+            "entB": baseB & r2 & d2, "salB": xB, "scB": scB})
     if METODOS:
         return comparar_metodos(m, dias, sc, spy, sectores, an, mitad, {
             "entA": baseA & ev3 & salto & imp, "salA": x50 | (m["adx"] < 20), "scA": scA,
@@ -269,6 +282,39 @@ def comparar_metodos(m, dias, sc, spy, sectores, an, mitad, x):
     fila("Mitad Surfista, mitad Contrarian", [(p + q) / 2 for p, q in zip(curvas["Surfista nuevo"], curvas["Contrarian nuevo"])], ["-"] * 6)
     for nom in guard:
         print(f"R {nom}: gana a Surfista nuevo {sum(p > q for p, q in zip(guard[nom], guard['Surfista nuevo']))} de {b.SEMILLAS}")
+
+
+def nasdaq(m, dias, spy, qqq, tickers, sectores, an, x):
+    """Tope del 30 % por sector y un Semáforo solo con valores del Nasdaq 100."""
+    es = np.array([t in set(json.loads((b.ROOT / "tools" / "nasdaq100.json").read_text())) for t in tickers])
+    nan = np.isnan(m["close"])
+    fase = lambda d: ["A" if u else "B" for u in ((d.Close > sma(d.Close, 50)) & (sma(d.Close, 50) > sma(d.Close, 200))).reindex(dias)]  # noqa: E731
+    fs, fq = fase(spy), fase(qqq)
+    print(f"R al alza: SPY {100 * np.mean([q == 'A' for q in fs]):.0f}% QQQ {100 * np.mean([q == 'A' for q in fq]):.0f}% coinciden {100 * np.mean([p == q for p, q in zip(fs, fq)]):.0f}%")
+    ent, sco, sal = ({"A": x[k + "A"], "B": x[k + "B"]} for k in ("ent", "sc", "sal"))
+    todo = {k: v & ~nan for k, v in ent.items()}
+    solo = {k: v & es for k, v in todo.items()}
+    resto = {k: v & ~es for k, v in todo.items()}
+    cnt, t30 = {"max_sector": {"A": 3, "B": 2}}, {"max_sector": {"A": 3, "B": 2}, "tope_sector": 0.30}
+    V = [("Surfista 275", todo, ["A"] * len(dias), cnt), ("Surfista 275 + 30%", todo, ["A"] * len(dias), t30),
+         ("Contrarian 275", todo, ["B"] * len(dias), cnt), ("Contrarian 275 + 30%", todo, ["B"] * len(dias), t30),
+         ("Semáforo 275", todo, fs, cnt), ("Semáforo 275 + 30%", todo, fs, t30),
+         ("Semáforo Nasdaq, fase QQQ", solo, fq, cnt), ("Semáforo Nasdaq, fase QQQ + 30%", solo, fq, t30),
+         ("Semáforo Nasdaq, fase SPY + 30%", solo, fs, t30), ("Semáforo Nasdaq, fase QQQ, sin límite de sector", solo, fq, {"max_sector": {"A": 99, "B": 99}}),
+         ("Semáforo sin Nasdaq + 30%", resto, fs, t30)]
+    anos = sorted(set(dias.year))
+    ix = [np.flatnonzero(dias.year == a) for a in anos]
+    for n, d in (("SPY", spy), ("QQQ", qqq)):
+        c = d.Close.reindex(dias).to_numpy()
+        print(f"R {n} | {an(c, c[0]):.1f} | caida {b.caida(c):.1f} | " + " ".join(f"{a}:{100 * (c[k[-1]] / c[max(k[0] - 1, 0)] - 1):+.1f}" for a, k in zip(anos, ix)))
+    print("R variante | anual | min | max | caida | invertido | sector max medio | ventas | candidatos/dia | sin cand | por año")
+    for nom, e, f, kw in V:
+        rs = [jugar(m, e, sco, f, sal, sectores, s, max_nuevas=2, espera=20, **kw) for s in range(300, 300 + b.SEMILLAS)]
+        g = [an(q[0]) for q in rs]
+        nc = np.array([e[k][i].sum() for i, k in enumerate(f)])
+        print("R " + " | ".join([nom, f"{np.median(g):.1f}", f"{min(g):.1f}", f"{max(g):.1f}", f"{np.median([b.caida(q[0]) for q in rs]):.1f}",
+              f"{100 * np.mean([q[1] for q in rs]):.0f}", "-", f"{np.mean([len(q[2]) for q in rs]):.0f}", f"{np.median(nc):.0f}", f"{100 * (nc == 0).mean():.0f}%",
+              " ".join(f"{a}:{np.median([100 * (q[0][k[-1]] / q[0][max(k[0] - 1, 0)] - 1) for q in rs]):+.1f}" for a, k in zip(anos, ix))]))
 
 
 if __name__ == "__main__":
