@@ -1,0 +1,40 @@
+[
+{
+"fecha": "2026-12-21",
+"metodo": "A",
+"ticker": "CSCO",
+"clase": "comprado",
+"motivo": "ADX14 36.4 (tendencia fuerte), MACD/ATR 0.47 (el impulso más claro), señal de hace 1 sesión y ATR 3.71%, la volatilidad más baja. Cotiza 24.8% sobre su SMA200.",
+"por_que_este": "Mejor combinación de impulso y baja volatilidad. Su salto de 0.11 ATR indica que la entrada no es persiguiendo un gap."
+},
+{
+"fecha": "2026-12-21",
+"metodo": "A",
+"ticker": "FFIV",
+"clase": "comprado",
+"motivo": "ADX14 39.8 (el más alto), MACD/ATR 0.44, señal de hace 1 sesión. Sube +49% en 20 días, pero el salto de hoy es -0.02 ATR, sin gap.",
+"por_que_este": "Tiene la tendencia más fuerte (ADX) y menos subida acumulada que FTNT. Es algo más volátil que CSCO (ATR 4.96%), por eso va segundo."
+},
+{
+"fecha": "2026-12-21",
+"metodo": "A",
+"ticker": "FTNT",
+"clase": "descartado",
+"motivo": "Ha subido +56.7% en 20 días, la mayor subida de los candidatos, y tiene ATR 5.02%. Tiene riesgo de estar ya estirada, y el ADX 34.6 y el MACD 0.31 son inferiores a los elegidos."
+},
+{
+"fecha": "2026-12-21",
+"metodo": "A",
+"ticker": "PANW",
+"clase": "descartado",
+"motivo": "Es la más débil: ADX 27.2 (justo sobre el umbral), MACD/ATR 0.17 (impulso flojo) y ATR 5.08% (alta volatilidad)."
+},
+{
+"fecha": "2026-12-21",
+"metodo": "B",
+"ticker": "LLY",
+"clase": "comprado",
+"motivo": "RSI2 0.93 (sobreventa extrema) y cierre 1314 por debajo de la SMA20 (1378), con margen de rebote de ~4.8%. Sigue 14.2% por encima de la SMA200 (1151) y sobre la SMA50 (1353), así que la tendencia de fondo es alcista. La caída de 20 días es pequeña (-2.42%), nada estructural.",
+"por_que_este": "Es el único candidato. Además tiene la sobreventa más extrema posible (RSI2 < 1) y no repite sector, ya que la cartera está vacía."
+}
+]

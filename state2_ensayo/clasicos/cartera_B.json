@@ -1,0 +1,22 @@
+{
+  "agent": "B",
+  "cash": 100000.0,
+  "positions": {},
+  "pending": [
+    {
+      "id": "B-0001",
+      "created": "2026-12-21",
+      "action": "BUY",
+      "ticker": "LLY",
+      "weight": 0.1,
+      "fraction": 1.0,
+      "reason": "Cierre 1314.47 un 14% sobre la SMA200 (1150.7), así que la tendencia de fondo es sana. RSI2 0.93 (<10, sobreventa extrema) y %B 0.06 pegado a la banda inferior de Bollinger. La caída a 20 días es solo -2.4%, así que no parece estructural. El objetivo es la SMA20 (1377.76), un +4.8% de recorrido. Peso moderado (10%) porque el RSI14 es 37.97 (no está en sobreventa clásica) y el MACD sigue negativo (-13.35).",
+      "plain": "LLY ha caído varios días seguidos dentro de una tendencia alcista larga. Compro el susto puntual esperando que rebote hacia su media de 20 días. Pongo un peso medio porque la señal es fuerte solo en el indicador de corto plazo.",
+      "kind": "agente",
+      "age": 0
+    }
+  ],
+  "last_equity": 100000.0,
+  "last_run": "2026-12-21",
+  "next_id": 2
+}
