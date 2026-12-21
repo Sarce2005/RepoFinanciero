@@ -72,13 +72,14 @@ COLS = ["close", "chg_1d_pct", "chg_20d_pct", "sma20", "sma50", "sma200", "sobre
         "adx14", "macd_atr", "atr_pct", "salto_atr", "sesiones_desde_senal"]
 
 
-def _tabla(ts, fichas, sectores, extra=None):
+def _tabla(ts, fichas, sectores, extra=None, met="A"):
+    cols = COLS if met == "A" else [c for c in COLS if c != "sesiones_desde_senal"]   # es la señal del Surfista
     if not ts:
         return "(ninguno)"
-    filas = ["ticker,sector," + ",".join(COLS) + (",condicion_que_falla" if extra else "")]
+    filas = ["ticker,sector," + ",".join(cols) + (",condicion_que_falla" if extra else "")]
     for t in ts:
         f = fichas[t]
-        filas.append(f"{t},{sectores[t]}," + ",".join(f"{f[c]:.2f}" if isinstance(f[c], float) else str(f[c]) for c in COLS)
+        filas.append(f"{t},{sectores[t]}," + ",".join(f"{f[c]:.2f}" if isinstance(f[c], float) else str(f[c]) for c in cols)
                      + (f",{extra[t]}" if extra else ""))
     return "\n".join(filas)
 
@@ -94,10 +95,10 @@ POSICIONES (unión de las carteras)
 {json.dumps(posiciones, ensure_ascii=False, indent=1) if posiciones else "(ninguna)"}
 
 CANDIDATOS QUE CUMPLEN TODAS LAS SEÑALES
-{_tabla(cands, fichas, sectores)}
+{_tabla(cands, fichas, sectores, met=met)}
 
 EXCEPCIÓN DISPONIBLE ESTA SEMANA: {"sí" if excepcion else "no, ya está usada"}
-{"CASI CANDIDATOS (fallan por poco en una sola condición)" + chr(10) + _tabla([t for t, _ in casi], fichas, sectores, dict(casi)) if excepcion else ""}
+{"CASI CANDIDATOS (fallan por poco en una sola condición)" + chr(10) + _tabla([t for t, _ in casi], fichas, sectores, dict(casi), met) if excepcion else ""}
 
 Decide y llama a enviar_decision."""
 
