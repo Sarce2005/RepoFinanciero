@@ -1944,3 +1944,54 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** LLY tiene RSI2 de 0,97 y está sobre su SMA200, pero su RSI14 es 38 y su %B es 0,02, es decir, no está fuera de la banda. Tampoco tengo hueco, porque ya hay 10 posiciones. Vender una posición sana para comprarla solo generaría comisiones. FOXA tiene RSI14 de 52 y %B de 0,55, así que no está sobrevendida de verdad.
 
 **S&P 500 (el rival a batir)**: 100,634 € (+0.63%)
+
+---
+
+## 2026-12-21
+
+### El Surfista: 99,815 € (-0.19%)
+
+**Cómo ve el mercado:** Los cuatro candidatos que pasan el cribado ya los tengo en cartera. Vienen de subidas de +43% a +57% en 20 días con RSI de 70 a 76, así que están muy estirados. La tendencia es sólida (ADX 27-40, por encima de SMA50 y SMA200), pero ninguno tiene ruptura nueva ni cruce de MACD que justifique ampliar hoy.
+
+**Lo que ya tiene**
+- **EW** (-1.1% desde el 2026-11-16, pesa un 6%): **VENDER**. ADX 22.1 (<25), histograma MACD negativo, precio sobre la SMA20 sin avanzar. La tendencia se ha agotado.
+- **REGN** (+2.7% desde el 2026-11-30, pesa un 14%): **MANTENER**. ADX 40.6 indica tendencia fuerte y el cierre de 1029.86 está sobre SMA20 (1012) y SMA50 (928). El histograma MACD negativo es un aviso, pero la estructura sigue intacta. Vendería si cierra bajo la SMA20 o el ADX cae.
+- **FFIV** (+16.3% desde el 2026-12-04, pesa un 5%): **MANTENER**. +16.3% con ADX 39.8 y MACD positivo (hist 9.9). RSI 73 está estirado, pero el trailing stop de 2xATR protege la ganancia. No amplío tras una subida de +49% en 20 días.
+- **FTNT** (+7.8% desde el 2026-12-09, pesa un 4%): **MANTENER**. ADX 34.6, MACD positivo y precio muy por encima de la SMA50 (155). Va bien (+7.8%), pero con ATR del 5% y RSI 70 no añado.
+- **CSCO** (+8.8% desde el 2026-12-15, pesa un 8%): **MANTENER**. ADX 36.4, MACD positivo, +8.8%. RSI 76 está recalentado, pero la tendencia sigue y ya pesa un 7.5%, suficiente.
+- **PANW** (+6.9% desde el 2026-12-17, pesa un 5%): **MANTENER**. ADX 27.2 (tendencia moderada), MACD positivo y precio muy por encima de la SMA200. Entrada reciente, sigo con el stop de 2xATR.
+
+**Decide para mañana**
+- Venta de **EW** (100% de la posición)
+  - *En cristiano:* Esta acción ha dejado de subir con fuerza y el impulso se gira a la baja. Prefiero cerrarla con una pérdida pequeña y liberar dinero para algo que sí lleve una tendencia clara.
+  - *Técnico:* El ADX14 es 22.1, por debajo de 25, así que ya no hay tendencia definida. El histograma MACD es negativo y el precio (105.85) está pegado a la SMA20 (105.86), sin ruptura. La posición pierde un 1.07% y su impulso se apaga.
+
+**Lo que descarta:** FTNT, FFIV, CSCO y PANW ya están en cartera. No amplío porque tienen RSI de 70 a 76 y han subido entre un 44% y un 57% en 20 días, sin ruptura de 20 días ni cruce de MACD nuevos. Su ATR del 4-5% también pide mantener pesos moderados. Con un 59% en liquidez no hay prisa.
+
+### El Contrarian: 102,024 € (+2.02%)
+
+**Cómo ve el mercado:** Mercado sin pánico generalizado: solo LLY pasa mi cribado. Mi cartera está llena de rebotes en curso (RSI14 entre 39 y 54, la mayoría por debajo de su SMA20) y MPC ya ha cumplido el objetivo.
+
+**Lo que ya tiene**
+- **MDT** (-2.4% desde el 2026-11-25, pesa un 6%): **MANTENER**. RSI14 42.7, precio 92.7 por debajo de SMA20 (94.06); rebote no completado, pérdida -2.4% lejos del stop de -8%.
+- **CAH** (+1.9% desde el 2026-12-02, pesa un 6%): **MANTENER**. Precio 270.18 casi en la SMA20 (270.32), RSI14 54; está a punto de alcanzar el objetivo, esperamos un día más.
+- **BLK** (-1.1% desde el 2026-12-08, pesa un 6%): **MANTENER**. 1117.8 vs SMA20 1123.1, RSI14 48.7; falta poco para el objetivo, sin señal de salida.
+- **MPC** (+1.0% desde el 2026-12-09, pesa un 6%): **VENDER**. Por encima de la SMA20 (362.5 vs 360.03): objetivo cumplido.
+- **CSX** (-1.3% desde el 2026-12-10, pesa un 5%): **MANTENER**. RSI14 41.1, precio 48.1 bajo SMA20 49.84; sigue el recorrido de rebote, -1.3%.
+- **GPN** (+1.3% desde el 2026-12-11, pesa un 4%): **MANTENER**. 87.85 frente a SMA20 91.01, RSI14 45.8; recorrido al alza hacia la media, +1.3%.
+- **KDP** (-1.7% desde el 2026-12-11, pesa un 4%): **MANTENER**. RSI14 39.3, precio 32.62 bajo SMA20 34.1; aún sin rebote, pérdida -1.7% dentro de tolerancia.
+- **TRV** (+0.9% desde el 2026-12-15, pesa un 5%): **MANTENER**. 379.08 frente a SMA20 393.34, RSI14 40; queda recorrido hasta el objetivo.
+- **CB** (+0.6% desde el 2026-12-15, pesa un 5%): **MANTENER**. 355.37 vs SMA20 366.91, RSI14 41.1; rebote pendiente, +0.6%.
+- **CL** (+0.2% desde el 2026-12-18, pesa un 5%): **MANTENER**. Entrada reciente, 94.53 vs SMA20 97.47, RSI14 40.9; objetivo aún lejos.
+
+**Decide para mañana**
+- Venta de **MPC** (100% de la posición)
+  - *En cristiano:* MPC ya recuperó su precio medio de las últimas 4 semanas. Cobro el pequeño rebote y libero sitio en la cartera.
+  - *Técnico:* Cierre 362.50 por encima de la SMA20 (360.03): objetivo de reversión cumplido con +0.98%. Libera hueco de las 10 posiciones máximas para una señal mejor.
+- Compra de **LLY** (8% de la cartera)
+  - *En cristiano:* LLY es una empresa fuerte en tendencia alcista que ha caído varios días seguidos hasta zona de 'demasiado barata a corto plazo'. Apuesto a un rebote hacia su media de 20 días.
+  - *Técnico:* RSI2 de 0.93 (sobreventa extrema), RSI14 37.97 y %B 0.06 junto a la banda inferior de Bollinger, con precio (1314) muy por encima de la SMA200 (1150.7). La caída a 20 días es solo -2.4%, así que no es un hundimiento estructural; objetivo SMA20 en 1377.8 (~+4.8%).
+
+**Lo que descarta:** No hay otros candidatos que pasen el cribado hoy. No amplío posiciones existentes: ninguna muestra sobreventa extrema y ya tengo muchas posiciones abiertas.
+
+**S&P 500 (el rival a batir)**: 101,768 € (+1.77%)

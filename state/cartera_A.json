@@ -45,8 +45,21 @@
       "ccy": "USD"
     }
   },
-  "pending": [],
-  "last_equity": 99426.55527216806,
-  "last_run": "2026-12-18",
-  "next_id": 51
+  "pending": [
+    {
+      "id": "A-0051",
+      "created": "2026-12-21",
+      "action": "SELL",
+      "ticker": "EW",
+      "weight": 0,
+      "fraction": 1.0,
+      "reason": "El ADX14 es 22.1, por debajo de 25, así que ya no hay tendencia definida. El histograma MACD es negativo y el precio (105.85) está pegado a la SMA20 (105.86), sin ruptura. La posición pierde un 1.07% y su impulso se apaga.",
+      "plain": "Esta acción ha dejado de subir con fuerza y el impulso se gira a la baja. Prefiero cerrarla con una pérdida pequeña y liberar dinero para algo que sí lleve una tendencia clara.",
+      "kind": "agente",
+      "age": 0
+    }
+  ],
+  "last_equity": 99814.82064859591,
+  "last_run": "2026-12-21",
+  "next_id": 52
 }
