@@ -1,0 +1,316 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.t2{display:grid;gap:var(--cds-gap-lg);min-width:0}
+.t2 *{min-width:0}
+.t2-h{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.2}
+.t2-sub{margin:6px 0 0;max-width:70ch}
+.t2-m{color:var(--color-fg-muted)}
+.t2-aviso{border:1px solid var(--color-warn);border-radius:var(--cds-radius);padding:var(--cds-pad-md);margin:0}
+.t2-aviso.mal{border-color:var(--color-bad)}
+.t2-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--color-border-line)}
+.t2-tab{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;font:inherit;color:var(--color-fg-muted);cursor:pointer;min-height:44px}
+.t2-tab[aria-selected=true]{color:var(--color-fg);border-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.t2-sec{display:grid;gap:var(--cds-gap-lg)}
+.t2-sec[hidden]{display:none}
+.t2-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.t2-card h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.t2-card>p{margin:0 0 12px;max-width:75ch}
+.t2-x{overflow-x:auto}
+.t2 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.t2 th,.t2 td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.t2 th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-caption)}
+.t2 .n{text-align:right;white-space:nowrap}
+.t2 .k{white-space:nowrap;font-weight:var(--cds-font-weight-medium)}
+.t2 .w{min-width:260px}
+.t2 .up{color:var(--color-ok)}.t2 .dn{color:var(--color-bad)}
+.t2-g{position:relative;min-height:300px}
+.t2-g text{font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.t2-leg{display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:8px}
+.t2-leg button{background:none;border:0;font:inherit;color:var(--color-fg);padding:6px 4px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.t2-leg button[aria-pressed=true]{text-decoration:underline}
+.t2-leg i{width:14px;height:4px;border-radius:2px;display:inline-block}
+.t2-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:8px 10px;font-size:var(--cds-font-size-caption);white-space:pre;z-index:2}
+.t2-f{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px}
+.t2-dia{display:grid;gap:var(--cds-gap-lg);grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.t2-dia h3{margin:0 0 6px;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
+.t2-dia h4{margin:14px 0 4px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.t2-dia p{margin:0 0 8px}
+@media print{.t2-tabs{display:none}}
+</style>
+<div class="t2">
+  <header>
+    <h1 class="t2-h" id="titulo">Torneo 2: Claude contra los monos</h1>
+    <p class="t2-sub"><span data-draw="frase" data-source="resumen">—</span></p>
+    <p class="t2-sub t2-m">Última sesión: <span data-draw="ultima" data-source="estado" data-field="ultima" data-row="0">—</span>. Dinero simulado; no es una recomendación de inversión.</p>
+  </header>
+  <p class="t2-aviso" data-modo="prueba" hidden>Datos de prueba: precios reales, pero las decisiones las toman reglas fijas, no Claude. Sirve para ver cómo funciona el panel; estos resultados no cuentan.</p>
+  <p class="t2-aviso" data-modo="ensayo" hidden>Ensayo: Claude ya decide, pero estos resultados no cuentan. El torneo oficial empieza el 28 de diciembre de 2026.</p>
+  <p class="t2-aviso mal" data-modo="fallo" hidden>En la última sesión, Claude no pudo decidir por un fallo de la API (puede ser falta de saldo). Los stops, las señales obligatorias y los monos siguieron funcionando.</p>
+  <nav class="t2-tabs" role="tablist" aria-label="Secciones">
+    <button class="t2-tab" role="tab" data-tab="marcador" aria-selected="true">Marcador</button>
+    <button class="t2-tab" role="tab" data-tab="decisiones" aria-selected="false">Decisiones de Claude</button>
+    <button class="t2-tab" role="tab" data-tab="descartes" aria-selected="false">¿Descartó bien?</button>
+    <button class="t2-tab" role="tab" data-tab="carteras" aria-selected="false">Carteras</button>
+  </nav>
+
+  <section class="t2-sec" id="marcador" data-sec>
+    <div class="t2-card" id="clasificacion">
+      <h2>Clasificación</h2>
+      <p class="t2-m">El puesto compara a cada analista con los 10 monos de su mismo método y tamaño: 1 de 11 es ganar a todos. Los monos eligen al azar.</p>
+      <div class="t2-x"><table data-source="resumen" data-row-key="jugador">
+        <thead><tr><th data-field="jugador">Jugador</th><th class="n" data-field="valor_eur">Valor</th><th class="n" data-field="rentabilidad">Rentabilidad</th><th class="n" data-field="puesto_monos">Puesto</th><th class="n" data-field="mono_mediano">Mono mediano</th><th class="n" data-field="caida_maxima">Caída máxima</th><th class="n" data-field="invertido">En acciones</th><th class="n" data-field="sp500_misma_exposicion">S&amp;P con la misma exposición</th><th class="n" data-field="relleno_eur">Aportó el relleno</th></tr></thead>
+        <tbody data-draw="clasif"></tbody></table></div>
+    </div>
+    <div class="t2-card" id="carrera" data-embeddable data-source="evolucion">
+      <h2>La carrera</h2>
+      <p class="t2-m">Rentabilidad acumulada. Pulsa un nombre para resaltarlo.</p>
+      <div class="t2-g" data-draw="carrera"></div>
+    </div>
+    <div class="t2-card" id="monos" data-embeddable data-source="monos">
+      <h2>Cada analista entre sus monos</h2>
+      <p class="t2-m">Punto grande: el analista. Puntos grises: sus 10 monos. Más a la derecha, mejor.</p>
+      <div class="t2-g" data-draw="monos"></div>
+    </div>
+  </section>
+
+  <section class="t2-sec" id="decisiones" data-sec hidden>
+    <div class="t2-f"><label for="dia">Sesión</label> <select class="dash-select" id="dia" data-draw="dia" data-source="decisiones"></select></div>
+    <div data-draw="detalle" class="t2-dia" data-source="decisiones seguimiento excepciones"></div>
+    <div class="t2-card" id="excepciones">
+      <h2>Reglas rotas</h2>
+      <p class="t2-m">Todas las excepciones del torneo: como mucho una por semana y método.</p>
+      <div data-draw="excepciones" data-source="excepciones">—</div>
+    </div>
+  </section>
+
+  <section class="t2-sec" id="descartes" data-sec hidden>
+    <div class="t2-card" id="acierto" data-embeddable data-source="acierto">
+      <h2>Lo que compró frente a lo que dejó pasar</h2>
+      <p class="t2-m">Rentabilidad media desde la apertura siguiente a la decisión. Si lo descartado sube más que lo comprado, Claude descartó mal.</p>
+      <p data-draw="veredicto">—</p>
+      <div class="t2-g" data-draw="acierto"></div>
+    </div>
+    <div class="t2-card" id="uno-a-uno">
+      <h2>Uno a uno</h2>
+      <div class="t2-f"><label for="clase">Mostrar</label>
+        <select class="dash-select" id="clase" data-filtro="clase"><option value="">Todo</option><option>Descartado</option><option>Comprado</option><option>Bloqueado</option><option>Ampliado</option><option>Excepción</option></select>
+        <select class="dash-select" id="metodo" data-filtro="metodo" aria-label="Método"><option value="">Todos los métodos</option><option>Surfista</option><option>Contrarian</option><option>Semáforo Nasdaq</option></select></div>
+      <div class="t2-x"><table data-source="seguimiento" data-row-key="id">
+        <thead><tr><th data-field="fecha">Decidido</th><th data-field="metodo">Método</th><th data-field="ticker">Valor</th><th data-field="clase">Qué hizo</th><th class="n" data-field="r5">A 5 sesiones</th><th class="n" data-field="spy5">S&amp;P a 5</th><th class="n" data-field="r10">A 10 sesiones</th><th class="n" data-field="spy10">S&amp;P a 10</th><th data-field="motivo">Motivo</th></tr></thead>
+        <tbody data-draw="seg"></tbody></table></div>
+    </div>
+  </section>
+
+  <section class="t2-sec" id="carteras" data-sec hidden>
+    <div class="t2-f"><label for="jugador">Jugador</label>
+      <select class="dash-select" id="jugador" data-filtro="jugador"><option value="">Todos</option><option>Surfista clásico</option><option>Contrarian clásico</option><option>Surfista 0,50</option><option>Contrarian 0,50</option><option>Surfista 0,65</option><option>Contrarian 0,65</option><option>El Semáforo</option><option>Semáforo Nasdaq</option></select></div>
+    <div class="t2-card" id="pendientes"><h2>Órdenes para la próxima apertura</h2>
+      <div class="t2-x"><table data-source="pendientes" data-row-key="id"><thead><tr><th data-field="jugador">Jugador</th><th data-field="accion">Orden</th><th data-field="ticker">Valor</th><th data-field="tipo">Tipo</th><th data-field="motivo">Motivo</th></tr></thead><tbody data-draw="pend"></tbody></table></div></div>
+    <div class="t2-card" id="posiciones"><h2>Posiciones abiertas</h2>
+      <div class="t2-x"><table data-source="posiciones" data-row-key="id"><thead><tr><th data-field="jugador">Jugador</th><th data-field="ticker">Valor</th><th data-field="comprado">Comprado</th><th class="n" data-field="rentabilidad">Rentabilidad (USD)</th><th data-field="motivo">Motivo de compra</th></tr></thead><tbody data-draw="pos"></tbody></table></div></div>
+    <div class="t2-card" id="operaciones"><h2>Operaciones</h2><p class="t2-m">Las 100 más recientes.</p>
+      <div class="t2-x"><table data-source="operaciones" data-row-key="id"><thead><tr><th data-field="fecha">Fecha</th><th data-field="jugador">Jugador</th><th data-field="accion">Operación</th><th data-field="ticker">Valor</th><th class="n" data-field="importe_eur">Importe</th><th class="n" data-field="resultado_eur">Resultado</th><th data-field="tipo">Tipo</th><th data-field="motivo">Motivo</th></tr></thead><tbody data-draw="ops"></tbody></table></div></div>
+  </section>
+</div>
+<script>
+const nf = new Intl.NumberFormat('es-ES', {maximumFractionDigits: 0, useGrouping: 'always'});
+const pc = (x, d = 1) => x == null ? '-' : (x > 0 ? '+' : '') + (100 * x).toFixed(d).replace('.', ',') + ' %';
+const eur = (x) => x == null ? '-' : nf.format(x) + ' €';
+const fe = (s) => s ? s.slice(8, 10) + '/' + s.slice(5, 7) : '-';
+const sg = (x) => x > 0 ? 'n up' : x < 0 ? 'n dn' : 'n';
+const filas = (id) => { const g = dash.data(id); return g.status === 'ok' ? g.data : null; };
+const falta = (id) => ({loading: 'Cargando…', error: 'No se han podido cargar estos datos.'})[dash.data(id).status] || '—';
+const ORDEN = ['El Semáforo', 'Semáforo Nasdaq', 'Surfista 0,65', 'Contrarian 0,65', 'Surfista 0,50', 'Contrarian 0,50', 'Surfista clásico', 'Contrarian clásico', 'S&P 500', 'Nasdaq 100 (QQQ)'];
+const INDICE = (j) => j === 'S&P 500' || j === 'Nasdaq 100 (QQQ)';
+const color = (j) => j === 'S&P 500' ? 'var(--color-fg)' : INDICE(j) ? 'var(--color-fg-muted)' : dash.colors[ORDEN.indexOf(j) % dash.colors.length];
+const filtro = {clase: '', metodo: '', jugador: ''};
+
+// pestañas
+const TABS = ['marcador', 'decisiones', 'descartes', 'carteras'];
+function abre(id, enlaza) {
+  document.querySelectorAll('[data-sec]').forEach((s) => { s.hidden = s.id !== id; });
+  document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
+  if (enlaza) dash.setLink(id);
+}
+document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => abre(b.dataset.tab, true)));
+const h = location.hash.slice(1);
+if (TABS.includes(h)) abre(h);
+document.querySelectorAll('[data-filtro]').forEach((s) => s.addEventListener('change', () => {
+  filtro[s.dataset.filtro] = s.value;
+  (s.dataset.filtro === 'jugador' ? ['pend', 'pos', 'ops'] : ['seg']).forEach((n) => dash.draw(n));
+}));
+
+dash.onData(() => {
+  const e = (filas('estado') || [])[0];
+  document.querySelectorAll('[data-modo]').forEach((p) => { p.hidden = !e || (p.dataset.modo === 'fallo' ? !e.fallo_api : p.dataset.modo !== e.modo); });
+});
+dash.draw('ultima', (el) => { const e = (filas('estado') || [])[0]; el.textContent = e ? e.ultima : '—'; });
+dash.draw('frase', (el) => {
+  const r = filas('resumen');
+  if (!r) { el.textContent = '—'; return; }
+  const s = [...r].sort((a, b) => b.rentabilidad - a.rentabilidad), a = r.filter((x) => !INDICE(x.jugador));
+  const sp = r.find((x) => x.id === 'SP500'), gana = a.filter((x) => x.rentabilidad > sp.rentabilidad).length;
+  const top = a.filter((x) => x.puesto_monos <= 2).length;
+  el.textContent = `Va primero ${s[0].jugador} (${pc(s[0].rentabilidad)}). ${gana} de ${a.length} analistas superan al S&P 500 (${pc(sp.rentabilidad)}) y ${top} están entre los dos primeros frente a sus monos.`;
+});
+
+function tabla(el, rows, cols, vacio) {
+  const n = el.closest('table').tHead.rows[0].cells.length;
+  if (!rows || !rows.length) { d3.select(el).selectAll('tr').data([0]).join('tr').attr('data-key', null).selectAll('td').data([vacio]).join('td').attr('colspan', n).attr('class', 't2-m').text((d) => d); return; }
+  d3.select(el).selectAll('tr').data(rows).join('tr').attr('data-key', (r) => encodeURIComponent(r.id && !r.valor_eur ? r.id : r.jugador))
+    .selectAll('td').data((r) => cols.map((c) => [c[0](r), typeof c[1] === 'function' ? c[1](r) : c[1]])).join('td').attr('colspan', null).attr('class', (d) => d[1]).text((d) => d[0]);
+}
+dash.draw('clasif', (el) => {
+  const r = filas('resumen');
+  tabla(el, r && [...r].sort((a, b) => b.rentabilidad - a.rentabilidad), [
+    [(x) => x.jugador, 'k'], [(x) => eur(x.valor_eur), 'n'], [(x) => pc(x.rentabilidad, 2), (x) => sg(x.rentabilidad)],
+    [(x) => x.puesto_monos ? `${x.puesto_monos} de ${x.de}` : '-', 'n'], [(x) => pc(x.mono_mediano), 'n'], [(x) => pc(x.caida_maxima), 'n'],
+    [(x) => x.invertido == null ? '-' : pc(x.invertido, 0).replace('+', ''), 'n'], [(x) => pc(x.sp500_misma_exposicion), 'n'],
+    [(x) => x.relleno_eur ? eur(x.relleno_eur) : '-', 'n']], falta('resumen'));
+});
+
+function tip(caja) {
+  const t = d3.select(caja).append('div').attr('class', 't2-tip').style('display', 'none');
+  return {pon(x, y, s) { t.style('display', null).text(s); const w = t.node().offsetWidth; t.style('left', Math.max(0, Math.min(x + 12, caja.clientWidth - w)) + 'px').style('top', y + 'px'); }, quita() { t.style('display', 'none'); }};
+}
+let fijo = null;
+dash.draw('carrera', (el) => {
+  const r = filas('evolucion');
+  el.replaceChildren();
+  if (!r || !r.length) { el.textContent = falta('evolucion'); return; }
+  const js = ORDEN.filter((j) => r.some((x) => x.jugador === j)), g = d3.group(r, (x) => x.jugador);
+  const fs = [...new Set(r.map((x) => x.fecha))].sort(), W = el.clientWidth, H = 320, M = {t: 10, r: 14, b: 26, l: 58};
+  const leg = d3.select(el).append('div').attr('class', 't2-leg');
+  const b = leg.selectAll('button').data(js).join('button').attr('type', 'button').attr('aria-pressed', (j) => String(j === fijo));
+  b.append('i').style('background', color); b.append('span').text((j) => j);
+  const caja = d3.select(el).append('div').style('position', 'relative');
+  const svg = caja.append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Rentabilidad acumulada de cada jugador por sesión');
+  const x = d3.scalePoint(fs, [M.l, W - M.r]), y = d3.scaleLinear(d3.extent([0, ...r.map((d) => d.rentabilidad)]), [H - M.b, M.t]).nice();
+  y.ticks(5).forEach((v) => {
+    svg.append('line').attr('x1', M.l).attr('x2', W - M.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', v === 0 ? 'var(--cds-chart-reference)' : 'var(--cds-chart-grid)');
+    svg.append('text').attr('x', M.l - 8).attr('y', y(v) + 4).attr('text-anchor', 'end').text(pc(v));
+  });
+  const paso = Math.max(1, Math.ceil(fs.length / Math.max(2, Math.floor((W - M.l) / 70))));
+  fs.forEach((f, i) => { if (i % paso === 0) svg.append('text').attr('x', x(f)).attr('y', H - 6).attr('text-anchor', i ? 'middle' : 'start').text(fe(f)); });
+  const linea = d3.line().x((d) => x(d.fecha)).y((d) => y(d.rentabilidad));
+  const ls = svg.selectAll('path').data(js).join('path').attr('d', (j) => linea(g.get(j))).attr('fill', 'none').style('stroke', color).attr('stroke-dasharray', (j) => INDICE(j) ? '5 4' : null);
+  const pinta = (j) => ls.attr('stroke-width', (k) => k === j ? 3.5 : 2).attr('opacity', (k) => !j || k === j ? 1 : .18);
+  pinta(fijo);
+  b.on('click', (e, j) => { fijo = fijo === j ? null : j; b.attr('aria-pressed', (k) => String(k === fijo)); pinta(fijo); })
+    .on('pointerenter', (e, j) => { if (e.pointerType === 'mouse') pinta(j); }).on('pointerleave', () => pinta(fijo));
+  const regla = svg.append('line').attr('y1', M.t).attr('y2', H - M.b).style('stroke', 'var(--cds-chart-axis)').attr('opacity', 0), t = tip(caja.node());
+  svg.on('pointermove', (e) => {
+    const [px] = d3.pointer(e), i = d3.leastIndex(fs, (f) => Math.abs(x(f) - px)), f = fs[i];
+    regla.attr('x1', x(f)).attr('x2', x(f)).attr('opacity', 1);
+    const v = js.map((j) => [j, g.get(j)[i]]).filter((d) => d[1]).sort((p, q) => q[1].rentabilidad - p[1].rentabilidad);
+    t.pon(x(f), 10, fe(f) + '\n' + v.map((d) => pc(d[1].rentabilidad, 2).padStart(9) + '  ' + d[0]).join('\n'));
+  }).on('pointerleave', () => { regla.attr('opacity', 0); t.quita(); });
+});
+dash.draw('monos', (el) => {
+  const r = filas('monos');
+  el.replaceChildren();
+  if (!r || !r.length) { el.textContent = falta('monos'); return; }
+  const js = ORDEN.filter((j) => r.some((x) => x.grupo === j)), W = el.clientWidth, P = 42, H = js.length * P + 30, L = 140, R = 26;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Rentabilidad de cada analista y de sus 10 monos');
+  const x = d3.scaleLinear(d3.extent([0, ...r.map((d) => d.rentabilidad)]), [L + 8, W - R]).nice(4), y = (j) => js.indexOf(j) * P + P / 2, t = tip(el);
+  x.ticks(W < 520 ? 3 : 6).forEach((v) => {
+    svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', 0).attr('y2', H - 24).style('stroke', v === 0 ? 'var(--cds-chart-reference)' : 'var(--cds-chart-grid)');
+    svg.append('text').attr('x', x(v)).attr('y', H - 8).attr('text-anchor', 'middle').text(pc(v));
+  });
+  svg.selectAll('.j').data(js).join('text').attr('x', 0).attr('y', (j) => y(j) + 4).text((j) => j);
+  svg.selectAll('circle').data([...r].sort((a, b) => d3.descending(a.tipo, b.tipo))).join('circle').attr('cx', (d) => x(d.rentabilidad)).attr('cy', (d) => y(d.grupo))
+    .attr('r', (d) => d.tipo === 'Mono' ? 5 : 8).style('fill', (d) => d.tipo === 'Mono' ? 'var(--cds-chart-muted)' : color(d.grupo)).attr('opacity', (d) => d.tipo === 'Mono' ? .7 : 1)
+    .on('pointerenter', (e, d) => t.pon(x(d.rentabilidad), y(d.grupo) - 10, (d.tipo === 'Mono' ? 'Mono' : d.grupo) + '  ' + pc(d.rentabilidad, 2))).on('pointerleave', () => t.quita());
+});
+
+// decisiones
+let dia = null;
+dash.draw('dia', (el) => {
+  const f = [...new Set((filas('decisiones') || []).map((x) => x.fecha))];
+  if (!f.includes(dia)) dia = f[0] || null;
+  el.replaceChildren(...f.map((x) => new Option(fe(x) + '/' + x.slice(0, 4), x)));
+  if (dia) el.value = dia;
+  el.onchange = () => { dia = el.value; dash.draw('detalle'); };
+});
+dash.draw('detalle', (el) => {
+  const d = filas('decisiones'), s = filas('seguimiento') || [], q = filas('excepciones') || [];
+  el.replaceChildren();
+  if (!d || !d.length) { el.textContent = falta('decisiones'); return; }
+  const f = dia || d[0].fecha;
+  ['Surfista', 'Contrarian', 'Semáforo Nasdaq'].forEach((m) => {
+    const r = d.find((x) => x.fecha === f && x.metodo === m);
+    if (!r) return;
+    const c = d3.select(el).append('div').attr('class', 't2-card'), suyo = s.filter((x) => x.fecha === f && x.metodo === m);
+    const p = (txt, cl) => c.append('p').attr('class', cl || null).text(txt), h4 = (txt) => c.append('h4').text(txt);
+    c.append('h3').text(m === 'Semáforo Nasdaq' ? m : 'El ' + m);
+    p(r.lectura);
+    p(`${r.candidatos} valores cumplían todas las señales.` + (m === 'Semáforo Nasdaq' ? ` Hoy compra como ${r.semaforo}. ${r.semaforo_motivo}.` : r.semaforo === m ? ' Hoy El Semáforo usa este método.' : ''), 't2-m');
+    const item = (x, extra) => { const e = c.append('p'); e.append('b').text(x.ticker); e.append('span').text(extra + ' ' + x.motivo + (x.por_que_este ? ' Por qué este: ' + x.por_que_este : '')); };
+    const com = suyo.filter((x) => !['Descartado', 'Bloqueado'].includes(x.clase)), blo = suyo.filter((x) => x.clase === 'Bloqueado'), des = suyo.filter((x) => x.clase === 'Descartado');
+    h4('Compró'); com.length ? com.forEach((x) => item(x, x.clase === 'Comprado' ? '.' : ` (${x.clase.toLowerCase()}).`)) : p('Nada.', 't2-m');
+    if (blo.length) { h4('Quiso comprar y una regla lo frenó'); blo.forEach((x) => item(x, '.')); }
+    h4('Los dos mejores descartes'); des.length ? des.forEach((x) => item(x, '.')) : p('No quedó ninguno que cumpliera todo.', 't2-m');
+    if (r.ventas_por_criterio !== '-') { h4('Vendió por criterio propio'); p(r.ventas_por_criterio); }
+    if (r.motivos_que_ya_no_valen !== '-') { h4('Motivos de compra que ya no se cumplen'); p(r.motivos_que_ya_no_valen); }
+    q.filter((x) => x.fecha === f && x.metodo === m).forEach((x) => { h4('Regla rota'); p(`${x.accion} ${x.ticker}: ${x.regla_rota}. ${x.motivo}`); });
+  });
+});
+dash.draw('excepciones', (el) => {
+  const q = filas('excepciones');
+  el.replaceChildren();
+  if (!q) { el.textContent = falta('excepciones'); return; }
+  if (!q.length) { el.textContent = 'Ninguna por ahora.'; return; }
+  q.forEach((x) => { const p = d3.select(el).append('p'); p.append('b').text(`${fe(x.fecha)} ${x.metodo}, ${x.accion} ${x.ticker}. `); p.append('span').text(`Regla: ${x.regla_rota}. Motivo: ${x.motivo}`); });
+});
+
+// descartes
+dash.draw('veredicto', (el) => {
+  const a = filas('acierto');
+  if (!a) { el.textContent = falta('acierto'); return; }
+  el.textContent = ['Surfista', 'Contrarian', 'Semáforo Nasdaq'].map((m) => {
+    const c = a.find((x) => x.metodo === m && x.clase === 'Comprado'), d = a.find((x) => x.metodo === m && x.clase === 'Descartado');
+    const k = c?.con_10 && d?.con_10 ? 10 : c?.con_5 && d?.con_5 ? 5 : 0;
+    if (!k) return `${m}: aún no hay datos suficientes.`;
+    const v = c['r' + k] - d['r' + k], n = Math.min(c['con_' + k], d['con_' + k]);
+    return `${m}: a ${k} sesiones, lo comprado hizo un ${pc(c['r' + k])} y lo descartado un ${pc(d['r' + k])}; ${v > 0 ? 'de momento eligió bien' : 'de momento habría sido mejor lo descartado'}${n < 20 ? ' (pocos casos: es solo una pista)' : ''}.`;
+  }).join(' ');
+});
+dash.draw('acierto', (el) => {
+  const a = filas('acierto');
+  el.replaceChildren();
+  if (!a) { el.textContent = falta('acierto'); return; }
+  const r = [];
+  ['Surfista', 'Contrarian', 'Semáforo Nasdaq'].forEach((m) => [5, 10].forEach((k) => ['Comprado', 'Descartado'].forEach((c) => {
+    const x = a.find((z) => z.metodo === m && z.clase === c);
+    r.push({m, k, c, v: x ? x['r' + k] : null, n: x ? x['con_' + k] : 0});
+  })));
+  if (!r.some((d) => d.v != null)) { el.textContent = 'Los primeros resultados llegarán 5 sesiones después de la primera decisión.'; return; }
+  const W = el.clientWidth, L = 206, R = 62, F = 26, y = (i) => i * F + Math.floor(i / 2) * 12 + 4, H = y(r.length) + 4;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Rentabilidad media de lo comprado y lo descartado a 5 y 10 sesiones');
+  const x = d3.scaleLinear(d3.extent([0, ...r.map((d) => d.v ?? 0)]), [L + 62, W - R]), t = tip(el);
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-reference)');
+  r.forEach((d, i) => {
+    if (i % 2 === 0) svg.append('text').attr('x', 0).attr('y', y(i) + F / 2 + 2).text(`${d.m}, a ${d.k}`);
+    svg.append('text').attr('x', L).attr('y', y(i) + F / 2 + 2).attr('text-anchor', 'end').text(d.c === 'Comprado' ? 'compró' : 'descartó');
+    if (d.v == null) { svg.append('text').attr('x', x(0) + 8).attr('y', y(i) + F / 2 + 2).text('sin datos aún'); return; }
+    svg.append('rect').attr('x', Math.min(x(0), x(d.v))).attr('width', Math.max(1, Math.abs(x(d.v) - x(0)))).attr('y', y(i)).attr('height', F - 6)
+      .style('fill', d.c === 'Comprado' ? dash.colors[0] : 'var(--cds-chart-muted)')
+      .on('pointerenter', () => t.pon(x(Math.max(0, d.v)), y(i), `${d.n} casos, media ${pc(d.v, 2)}`)).on('pointerleave', () => t.quita());
+    svg.append('text').attr('x', x(d.v) + (d.v < 0 ? -6 : 6)).attr('y', y(i) + F / 2 + 2).attr('text-anchor', d.v < 0 ? 'end' : 'start').text(pc(d.v));
+  });
+});
+dash.draw('seg', (el) => {
+  const r = filas('seguimiento');
+  tabla(el, r && r.filter((x) => (!filtro.clase || x.clase === filtro.clase) && (!filtro.metodo || x.metodo === filtro.metodo)), [
+    [(x) => fe(x.fecha), 'k'], [(x) => x.metodo, ''], [(x) => x.ticker, 'k'], [(x) => x.clase, ''],
+    [(x) => x.r5 == null ? 'pendiente' : pc(x.r5), (x) => sg(x.r5)], [(x) => pc(x.spy5), 'n'], [(x) => x.r10 == null ? 'pendiente' : pc(x.r10), (x) => sg(x.r10)], [(x) => pc(x.spy10), 'n'],
+    [(x) => x.motivo, 'w']], r ? 'Nada que mostrar todavía.' : falta('seguimiento'));
+});
+
+// carteras
+const suyos = (id) => { const r = filas(id); return r && r.filter((x) => !filtro.jugador || x.jugador === filtro.jugador); };
+dash.draw('pend', (el) => tabla(el, suyos('pendientes'), [[(x) => x.jugador, 'k'], [(x) => x.accion, ''], [(x) => x.ticker, 'k'], [(x) => x.tipo, ''], [(x) => x.motivo, 'w']], filas('pendientes') ? 'Ninguna.' : falta('pendientes')));
+dash.draw('pos', (el) => tabla(el, suyos('posiciones'), [[(x) => x.jugador, 'k'], [(x) => x.ticker, 'k'], [(x) => fe(x.comprado), ''], [(x) => pc(x.rentabilidad), (x) => sg(x.rentabilidad)], [(x) => x.motivo, 'w']], filas('posiciones') ? 'Ninguna.' : falta('posiciones')));
+dash.draw('ops', (el) => tabla(el, suyos('operaciones')?.slice(0, 100), [[(x) => fe(x.fecha), 'k'], [(x) => x.jugador, 'k'], [(x) => x.accion, ''], [(x) => x.ticker, 'k'], [(x) => eur(x.importe_eur), 'n'], [(x) => eur(x.resultado_eur), (x) => sg(x.resultado_eur)], [(x) => x.tipo, ''], [(x) => x.motivo + (x.regla_rota ? ' Regla rota: ' + x.regla_rota : ''), 'w']], filas('operaciones') ? 'Ninguna.' : falta('operaciones')));
+</script>

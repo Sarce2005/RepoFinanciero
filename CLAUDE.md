@@ -93,6 +93,16 @@ python -m torneo.main run                  # la de verdad (necesita ANTHROPIC_AP
 - No inventes decisiones de los analistas ni retoques sus textos.
 - Las acciones del workflow deben ir fijadas por SHA completo (política del repositorio).
 
+## Segundo torneo (carpeta `torneo2/`)
+
+Del 28/12/2026 al 26/02/2027, con motor propio (`torneo2/`), estado en `state2/` y workflow
+`.github/workflows/torneo2.yml`. Señales obligatorias, riesgo fijo, El Semáforo, Semáforo Nasdaq y
+monos. Reglamento y motivos: documentos `claude/borrador-nuevo-torneo.md` y
+`claude/resumen-hilo-torneo.md` del proyecto "Torneo de Bolsa" de claude.ai. Pruebas:
+`python -m tests.test_torneo2`. Los análisis de 5 años están en la rama `analisis-ventas`.
+Mismas normas que arriba: una vez empezado, no se cambian sus reglas ni se edita `state2/` a mano.
+No mezcles sus ficheros con los del primer torneo.
+
 ## Relación con el otro torneo
 
 Existe un torneo paralelo (S&P 500, USD, contra el SPY, del 27/10 al 30/11/2026) que juega una

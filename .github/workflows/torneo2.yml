@@ -1,0 +1,65 @@
+name: Torneo 2
+
+# Cron: sesión oficial. Solo funciona cuando este fichero está en main. Se repite de madrugada porque
+# GitHub puede retrasarse o Yahoo fallar; si la sesión ya está jugada, no hace nada.
+# Rama torneo2: al cambiar torneo2/lanzar.txt se juega el modo que diga (prueba | ensayo).
+# Antes del 28/12/2026 no descarga nada: sale sin hacer nada.
+on:
+  schedule:
+    - cron: "40 21 * * 1-5"
+    - cron: "20 1 * * 2-6"
+    - cron: "10 5 * * 2-6"
+  workflow_dispatch: {}
+  push:
+    branches: [torneo2]
+    paths: [torneo2/lanzar.txt]
+
+permissions:
+  contents: write
+  actions: read     # para esperar a que termine la sesión del primer torneo antes de subir
+
+concurrency:
+  group: torneo2
+  cancel-in-progress: false
+
+jobs:
+  sesion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Jugar las sesiones pendientes
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          MODO=oficial
+          if [ "$EVENTO" = "push" ]; then MODO=$(head -1 torneo2/lanzar.txt); fi
+          case "$MODO" in oficial|ensayo|prueba) ;; *) echo "modo no válido"; exit 1;; esac
+          python -m torneo2.main run --modo "$MODO"
+
+      - name: Guardar el estado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "torneo-bot"
+          git config user.email "torneo-bot@users.noreply.github.com"
+          for d in state2 state2_ensayo state2_prueba; do [ -d $d ] && git add $d; done
+          git diff --cached --quiet && exit 0
+          # El workflow del primer torneo sube sin reintentar: no se le pisa mientras esté en marcha.
+          for i in $(seq 40); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/sesion_diaria.yml/runs?status=in_progress" -q .total_count)
+            [ "$n" = "0" ] && break
+            echo "Esperando a que termine la sesión del primer torneo..."; sleep 30
+          done
+          git commit -m "Torneo 2: sesión jugada $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
