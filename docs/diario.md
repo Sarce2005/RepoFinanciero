@@ -1995,3 +1995,69 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** No hay otros candidatos que pasen el cribado hoy. No amplío posiciones existentes: ninguna muestra sobreventa extrema y ya tengo muchas posiciones abiertas.
 
 **S&P 500 (el rival a batir)**: 101,768 € (+1.77%)
+
+---
+
+## 2026-12-24
+
+### El Surfista: 100,393 € (+0.39%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **EW**: 62 acciones a 106.03 → resultado **+115 €**
+  - *Por qué (decidido el 2026-12-21):* Esta acción ha dejado de subir con fuerza y el impulso se gira a la baja. Prefiero cerrarla con una pérdida pequeña y liberar dinero para algo que sí lleve una tendencia clara.
+
+**Cómo ve el mercado:** Tendencia alcista muy extendida en tecnología (redes/ciberseguridad: CSCO, FTNT, PANW, ANET) con ADX por encima de 25 y varios RSI por encima de 70. Mi cartera ya tiene un 65% en liquidez, así que hay margen para sumar valores con tendencia sin perseguir los más sobreextendidos. Hoy es Nochebuena, con poco volumen, así que prefiero pocas altas.
+
+**Lo que ya tiene**
+- **REGN** (+4.7% desde el 2026-11-30, pesa un 14%): **MANTENER**. Histograma MACD negativo es solo una señal de salida. Cierre 1049.51 sigue por encima de SMA20 (1022.94) y SMA50 (944.22), con ADX 39.2. Si pierde la SMA50 vendo.
+- **FFIV** (+15.4% desde el 2026-12-04, pesa un 5%): **MANTENER**. +15.4%, ADX 42.4, cierre muy por encima de SMA50 (377.82). Sin señales de salida. El RSI 70 indica extensión, pero no hay ruptura.
+- **FTNT** (+11.7% desde el 2026-12-09, pesa un 4%): **MANTENER**. +11.7%, ADX 38.5, ruptura de 20 días y MACD hist +3.09. No amplío con RSI 73 tras +50% en 20 días.
+- **CSCO** (+10.3% desde el 2026-12-15, pesa un 8%): **MANTENER**. +10.3%, ADX 41, MACD hist +1.69. El RSI 76.5 es muy alto, así que no amplío. El trailing stop protege la ganancia.
+- **PANW** (+8.6% desde el 2026-12-17, pesa un 5%): **MANTENER**. +8.6%, ADX 30.3, cierre sobre SMA50 (389.76) y MACD hist +3.6. Tendencia intacta; no amplío con RSI 72.
+
+**Decide para mañana**
+- Compra de **DIS** (10% de la cartera)
+  - *En cristiano:* Disney sube con fuerza y acaba de superar su máximo de las últimas 4 semanas. Su volatilidad es baja, así que puedo poner algo más de dinero con riesgo controlado.
+  - *Técnico:* Cierre 136.27 sobre SMA20 130.3, SMA50 121.02 y SMA200 105.87 (estructura alcista completa). Cruce alcista del MACD con histograma +0.01, ruptura del máximo de 20 días y ADX 41.5. ATR% 2.0 es bajo, así que admite un peso mayor.
+- Compra de **ANET** (5% de la cartera)
+  - *En cristiano:* Arista está rompiendo máximos con impulso, pero se mueve mucho de un día para otro. Pongo una cantidad pequeña por prudencia.
+  - *Técnico:* Cierre 234.54 sobre SMA50 189.35 y SMA200 175.82, con ruptura de 20 días y MACD hist +4.25. ADX 25.2 está justo en el umbral de tendencia y el ATR% de 4.6 es alto, por eso el peso es moderado.
+
+**Lo que descarta:** QMCO: ATR% 8.3 y +72% en 20 días, demasiado volátil y tendencia aún joven (ADX 26). IBM, CMCSA y MRNA: sin ruptura ni cruce del MACD, impulso débil (hist 0.05 a 0.74). No amplío FTNT, CSCO ni PANW porque su RSI está por encima de 72 tras subidas del 40-50% en 20 días.
+
+### El Contrarian: 103,247 € (+3.25%)
+
+**Ejecutado hoy a la apertura**
+- Venta de **MPC**: 18 acciones a 364.65 → resultado **+190 €**
+  - *Por qué (decidido el 2026-12-21):* MPC ya recuperó su precio medio de las últimas 4 semanas. Cobro el pequeño rebote y libero sitio en la cartera.
+- Compra de **LLY**: 6 acciones a 1334.0
+  - *Por qué (decidido el 2026-12-21):* LLY es una empresa fuerte en tendencia alcista que ha caído varios días seguidos hasta zona de 'demasiado barata a corto plazo'. Apuesto a un rebote hacia su media de 20 días.
+
+**Cómo ve el mercado:** Hoy no hay ningún candidato que cumpla el cribado de sobreventa. La cartera ya está llena, con 10 posiciones. Tres de ellas han completado el rebote hacia su media de 20 sesiones. Toca recoger beneficios y dejar liquidez para la próxima señal.
+
+**Lo que ya tiene**
+- **MDT** (-0.8% desde el 2026-11-25, pesa un 6%): **VENDER**. Por encima de la SMA20 (94.26 frente a 92.8). Objetivo de reversión cumplido, RSI14 51.4.
+- **CAH** (+5.2% desde el 2026-12-02, pesa un 6%): **VENDER**. +5.2%, por encima de la SMA20 y con RSI14 de 64.5. Recogemos el rebote.
+- **BLK** (+1.1% desde el 2026-12-08, pesa un 6%): **VENDER**. Por encima de la SMA20 (1142 frente a 1122). Objetivo cumplido, +1.1%.
+- **CSX** (+1.6% desde el 2026-12-10, pesa un 5%): **MANTENER**. Sigue ligeramente por debajo de la SMA20 (49.51 frente a 49.65). RSI14 50.8, +1.6%. El rebote aún no se ha completado.
+- **GPN** (+4.2% desde el 2026-12-11, pesa un 4%): **MANTENER**. Está en 90.33, justo bajo la SMA20 (90.4), con +4.2%. Sin señal de salida todavía.
+- **KDP** (+0.7% desde el 2026-12-11, pesa un 4%): **MANTENER**. Está en 33.41, bajo la SMA20 (33.73). RSI14 46.5, así que queda recorrido hasta el objetivo.
+- **TRV** (+2.8% desde el 2026-12-15, pesa un 5%): **MANTENER**. Está en 385.98, bajo la SMA20 (391.04). RSI14 47.3, queda recorrido de rebote.
+- **CB** (+2.7% desde el 2026-12-15, pesa un 5%): **MANTENER**. Está en 362.98, apenas bajo la SMA20 (364.97). Sin señal de salida, +2.7%.
+- **CL** (+2.1% desde el 2026-12-18, pesa un 5%): **MANTENER**. Está en 96.31, bajo la SMA20 (96.99). RSI14 49.4, +2.1%. Esperamos el retorno a la media.
+- **LLY** (+1.2% desde el 2026-12-24, pesa un 7%): **MANTENER**. Entrada de hoy, en 1334. Está en 1349.81, bajo la SMA20 (1369.58). RSI14 48.2 y el objetivo sigue lejos.
+
+**Decide para mañana**
+- Venta de **CAH** (100% de la posición)
+  - *En cristiano:* Compramos tras una caída y el precio ya ha vuelto por encima de su media de 20 días. Vendemos para asegurar la ganancia de ~5%.
+  - *Técnico:* El cierre de 278.85 está por encima de la SMA20 (270.21) y el RSI14 es 64.5, cerca del umbral de 70. El rebote de reversión está cumplido, con +5.2% desde la entrada.
+- Venta de **BLK** (100% de la posición)
+  - *En cristiano:* El precio ya volvió a su media de 20 días, que era nuestro objetivo. Cerramos con una pequeña ganancia.
+  - *Técnico:* El cierre de 1142.03 supera la SMA20 (1121.86). El RSI14 es 55.1 y la rentabilidad es +1.1%. Se cumple el objetivo de salida del método y no hay motivo para esperar más.
+- Venta de **MDT** (100% de la posición)
+  - *En cristiano:* La acción ya ha rebotado hasta su media, aunque no hemos ganado nada. Cerramos para liberar capital y no quedarnos esperando.
+  - *Técnico:* El cierre de 94.26 está por encima de la SMA20 (92.8) y el RSI14 se ha normalizado en 51.4. El rebote ya ocurrió, aunque la rentabilidad es -0.78% porque entramos en 95.0. La SMA50 (95.84) actúa de resistencia.
+
+**Lo que descarta:** No hay candidatos que pasen el cribado hoy, así que no compro nada. No fuerzo entradas sin sobreventa clara.
+
+**S&P 500 (el rival a batir)**: 102,958 € (+2.96%)

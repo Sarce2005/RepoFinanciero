@@ -1,14 +1,7 @@
 {
   "agent": "A",
-  "cash": 58707.41988328604,
+  "cash": 64859.653183848044,
   "positions": {
-    "EW": {
-      "shares": 62,
-      "entry_price": 107.0,
-      "entry_date": "2026-11-16",
-      "cost_eur": 6037.000059439644,
-      "ccy": "USD"
-    },
     "REGN": {
       "shares": 14,
       "entry_price": 1002.4885602678571,
@@ -47,19 +40,31 @@
   },
   "pending": [
     {
-      "id": "A-0051",
-      "created": "2026-12-21",
-      "action": "SELL",
-      "ticker": "EW",
-      "weight": 0,
+      "id": "A-0052",
+      "created": "2026-12-24",
+      "action": "BUY",
+      "ticker": "DIS",
+      "weight": 0.1,
       "fraction": 1.0,
-      "reason": "El ADX14 es 22.1, por debajo de 25, así que ya no hay tendencia definida. El histograma MACD es negativo y el precio (105.85) está pegado a la SMA20 (105.86), sin ruptura. La posición pierde un 1.07% y su impulso se apaga.",
-      "plain": "Esta acción ha dejado de subir con fuerza y el impulso se gira a la baja. Prefiero cerrarla con una pérdida pequeña y liberar dinero para algo que sí lleve una tendencia clara.",
+      "reason": "Cierre 136.27 sobre SMA20 130.3, SMA50 121.02 y SMA200 105.87 (estructura alcista completa). Cruce alcista del MACD con histograma +0.01, ruptura del máximo de 20 días y ADX 41.5. ATR% 2.0 es bajo, así que admite un peso mayor.",
+      "plain": "Disney sube con fuerza y acaba de superar su máximo de las últimas 4 semanas. Su volatilidad es baja, así que puedo poner algo más de dinero con riesgo controlado.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0053",
+      "created": "2026-12-24",
+      "action": "BUY",
+      "ticker": "ANET",
+      "weight": 0.05,
+      "fraction": 1.0,
+      "reason": "Cierre 234.54 sobre SMA50 189.35 y SMA200 175.82, con ruptura de 20 días y MACD hist +4.25. ADX 25.2 está justo en el umbral de tendencia y el ATR% de 4.6 es alto, por eso el peso es moderado.",
+      "plain": "Arista está rompiendo máximos con impulso, pero se mueve mucho de un día para otro. Pongo una cantidad pequeña por prudencia.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 99814.82064859591,
-  "last_run": "2026-12-21",
-  "next_id": 52
+  "last_equity": 100393.35619176526,
+  "last_run": "2026-12-24",
+  "next_id": 54
 }
