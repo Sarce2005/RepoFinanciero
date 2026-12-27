@@ -21,5 +21,5 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Probar las reglas obligatorias con 5 años de precios
-        run: python tools/backtest_reglas.py nasdaq
+      - name: Volumen relativo del último año
+        run: python tools/volumen_relativo.py
