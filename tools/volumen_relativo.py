@@ -43,10 +43,12 @@ def resumen(t: pd.DataFrame, titulo: str) -> None:
              ("5 sesiones subiendo, volumen bajo", sube & (t.vr5 <= BAJO)),
              ("5 sesiones bajando, volumen alto", baja & (t.vr5 >= ALTO)),
              ("5 sesiones bajando, volumen bajo", baja & (t.vr5 <= BAJO)),
-             ("Ruptura de 20 días, volumen del día >= 1,5", t.ruptura & (t.vr1 >= 1.5)),
-             ("Ruptura de 20 días, volumen del día < 1,5", t.ruptura & (t.vr1 < 1.5)),
-             ("RSI2 < 10 sobre media 200, volumen >= 1,5", t.sobreventa & (t.vr1 >= 1.5)),
-             ("RSI2 < 10 sobre media 200, volumen < 1,5", t.sobreventa & (t.vr1 < 1.5))]
+             ("Ruptura de 20 días, volumen del día alto (>= 1,5)", t.ruptura & (t.vr1 >= 1.5)),
+             ("Ruptura de 20 días, volumen del día normal", t.ruptura & (t.vr1 > BAJO) & (t.vr1 < 1.5)),
+             ("Ruptura de 20 días, volumen del día bajo (<= 0,8)", t.ruptura & (t.vr1 <= BAJO)),
+             ("RSI2 < 10 sobre media 200, volumen alto (>= 1,5)", t.sobreventa & (t.vr1 >= 1.5)),
+             ("RSI2 < 10 sobre media 200, volumen normal", t.sobreventa & (t.vr1 > BAJO) & (t.vr1 < 1.5)),
+             ("RSI2 < 10 sobre media 200, volumen bajo (<= 0,8)", t.sobreventa & (t.vr1 <= BAJO))]
     print(f"\n== {titulo} ==\ncaso;n;fechas;exceso5_%;gana5_%;exceso10_%;gana10_%")
     for nombre, m in casos:
         x = t[m & t.f10.notna()]
