@@ -21,5 +21,5 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Volumen relativo del último año
-        run: python tools/volumen_relativo.py
+      - name: Saltos bruscos según volumen
+        run: python tools/saltos_volumen.py
