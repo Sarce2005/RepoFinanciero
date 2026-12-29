@@ -1,0 +1,70 @@
+{
+  "agent": "A",
+  "cash": 100000.0,
+  "positions": {},
+  "pending": [
+    {
+      "id": "A-0001",
+      "created": "2026-12-28",
+      "action": "BUY",
+      "ticker": "CSCO",
+      "weight": 0.1,
+      "fraction": 1.0,
+      "reason": "Estructura alcista completa (cierre 132.2 > SMA20 118.7 > SMA50 108.11 > SMA200 106.46), ADX 42.4 (tendencia fuerte), MACD hist +1.38 y ATR% 3.2, moderado.",
+      "plain": "Cisco sube con mucha fuerza y de forma ordenada, con volatilidad moderada. Compramos con un peso medio para subirnos a la ola.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0002",
+      "created": "2026-12-28",
+      "action": "BUY",
+      "ticker": "DIS",
+      "weight": 0.12,
+      "fraction": 1.0,
+      "reason": "Cierre 135.3 sobre SMA50 121.53 y SMA200 106.06, ADX 41.3 y ATR% solo 1.94, el más bajo con ADX alto; permite mayor peso. MACD hist +0.08, impulso positivo pero débil.",
+      "plain": "Disney sube con fuerza y se mueve poco día a día, así que arriesgamos algo más. El impulso es algo flojo, por eso no es una apuesta enorme.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0003",
+      "created": "2026-12-28",
+      "action": "BUY",
+      "ticker": "FTNT",
+      "weight": 0.07,
+      "fraction": 1.0,
+      "reason": "ADX 39.7, cierre 202.79 > SMA20 176.67 > SMA50 156.38 > SMA200 142.39, MACD hist +2.83. ATR% 4.2 alto y +45% en 20 días, así que peso reducido.",
+      "plain": "Fortinet está en una subida muy fuerte pero muy estirada y movida; entramos con poco dinero para limitar el riesgo.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0004",
+      "created": "2026-12-28",
+      "action": "BUY",
+      "ticker": "RBLX",
+      "weight": 0.06,
+      "fraction": 1.0,
+      "reason": "ADX 46.8, el más alto de la lista, cierre 78.48 sobre SMA50 57.69 y SMA200 50.59. ATR% 4.49 alto, por lo que el peso es pequeño; MACD hist +0.48 positivo.",
+      "plain": "Roblox tiene la tendencia más fuerte de la lista, pero es muy volátil. Una posición pequeña para participar sin arriesgar demasiado.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0005",
+      "created": "2026-12-28",
+      "action": "BUY",
+      "ticker": "AMT",
+      "weight": 0.1,
+      "fraction": 1.0,
+      "reason": "Única con ruptura del máximo de 20 días, cierre 204.34 > SMA50 188.66 > SMA200 176.78, ADX 25.6 y ATR% bajo 1.8; MACD hist +1.37.",
+      "plain": "American Tower acaba de superar su máximo del último mes con poca volatilidad. La tendencia es menos fuerte, por eso peso medio.",
+      "kind": "agente",
+      "age": 0
+    }
+  ],
+  "last_equity": 100000.0,
+  "last_run": "2026-12-28",
+  "next_id": 6
+}

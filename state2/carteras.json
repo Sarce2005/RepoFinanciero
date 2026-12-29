@@ -1,0 +1,3065 @@
+{
+"A-050": {
+"id": "A-050",
+"grupo": "050",
+"met": "A",
+"mono": false,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.13889135870729036,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"sencillo": "Tendencia al alza recién iniciada, poco movida y sin haber subido demasiado. Además reparte el riesgo fuera de tecnología.",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.07799700115566756,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"sencillo": "Tiene una tendencia muy fuerte y relativamente tranquila para ser tecnología. Ha subido mucho, así que vigilaré de cerca la salida.",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"B-050": {
+"id": "B-050",
+"grupo": "050",
+"met": "B",
+"mono": false,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
+"sencillo": "Cayó con fuerza en un día, pero su tendencia de fondo sigue alcista. Esperamos un rebote hacia su media de 20. Ojo: es muy volátil (ATR 7,97%).",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"A-065": {
+"id": "A-065",
+"grupo": "065",
+"met": "A",
+"mono": false,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.15,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"sencillo": "Tendencia al alza recién iniciada, poco movida y sin haber subido demasiado. Además reparte el riesgo fuera de tecnología.",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"sencillo": "Tiene una tendencia muy fuerte y relativamente tranquila para ser tecnología. Ha subido mucho, así que vigilaré de cerca la salida.",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"B-065": {
+"id": "B-065",
+"grupo": "065",
+"met": "B",
+"mono": false,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
+"sencillo": "Cayó con fuerza en un día, pero su tendencia de fondo sigue alcista. Esperamos un rebote hacia su media de 20. Ojo: es muy volátil (ATR 7,97%).",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"S-065": {
+"id": "S-065",
+"grupo": "semaforo",
+"met": "S",
+"mono": false,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.15,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"sencillo": "Tendencia al alza recién iniciada, poco movida y sin haber subido demasiado. Además reparte el riesgo fuera de tecnología.",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"sencillo": "Tiene una tendencia muy fuerte y relativamente tranquila para ser tecnología. Ha subido mucho, así que vigilaré de cerca la salida.",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"N-065": {
+"id": "N-065",
+"grupo": "nasdaq",
+"met": "N",
+"mono": false,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "Caída de 1 día de -6,39% con RSI2 en 9,76 (sobreventa extrema de corto plazo). Cierra en 234,82, por debajo de su media de 20 (242,79) y un 90,56% sobre la de 200. La caída de 20 días es solo +2,70%, así que no parece un desplome estructural.",
+"sencillo": "Ha bajado con fuerza en un solo día dentro de una tendencia larga alcista. Esperamos un rebote hacia su precio medio reciente (~243). Es volátil (ATR 8%), así que conviene vigilar el stop.",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-01": {
+"id": "mono-A-clasico-01",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "COR",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "RBLX",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-01": {
+"id": "mono-B-clasico-01",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-01": {
+"id": "mono-A-050-01",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.05958182589259987,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.05744318772056689,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-01": {
+"id": "mono-B-050-01",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-01": {
+"id": "mono-A-065-01",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.04860389849763218,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-01": {
+"id": "mono-B-065-01",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-01": {
+"id": "mono-S-065-01",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.07467614403673695,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-01": {
+"id": "mono-N-065-01",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-02": {
+"id": "mono-A-clasico-02",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "RBLX",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-02": {
+"id": "mono-B-clasico-02",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-02": {
+"id": "mono-A-050-02",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.05744318772056689,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.07799700115566756,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-02": {
+"id": "mono-B-050-02",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-02": {
+"id": "mono-A-065-02",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.07745637366037982,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.07254362633962018,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-02": {
+"id": "mono-B-065-02",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-02": {
+"id": "mono-S-065-02",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-02": {
+"id": "mono-N-065-02",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-03": {
+"id": "mono-A-clasico-03",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "IBM",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-03": {
+"id": "mono-B-clasico-03",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-03": {
+"id": "mono-A-050-03",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.09332238167434025,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.05958182589259987,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-03": {
+"id": "mono-B-050-03",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-03": {
+"id": "mono-A-065-03",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-03": {
+"id": "mono-B-065-03",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-03": {
+"id": "mono-S-065-03",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-03": {
+"id": "mono-N-065-03",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-04": {
+"id": "mono-A-clasico-04",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "RBLX",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "COR",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "META",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-04": {
+"id": "mono-B-clasico-04",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-04": {
+"id": "mono-A-050-04",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.09332238167434025,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.07799700115566756,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-04": {
+"id": "mono-B-050-04",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-04": {
+"id": "mono-A-065-04",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.07745637366037982,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-04": {
+"id": "mono-B-065-04",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-04": {
+"id": "mono-S-065-04",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.07745637366037982,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-04": {
+"id": "mono-N-065-04",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-05": {
+"id": "mono-A-clasico-05",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "COR",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "META",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "IBM",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-05": {
+"id": "mono-B-clasico-05",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-05": {
+"id": "mono-A-050-05",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.13889135870729036,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.09332238167434025,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-05": {
+"id": "mono-B-050-05",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-05": {
+"id": "mono-A-065-05",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.07745637366037982,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-05": {
+"id": "mono-B-065-05",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-05": {
+"id": "mono-S-065-05",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.15,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.07467614403673695,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-05": {
+"id": "mono-N-065-05",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-06": {
+"id": "mono-A-clasico-06",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-06": {
+"id": "mono-B-clasico-06",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-06": {
+"id": "mono-A-050-06",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.09332238167434025,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.07799700115566756,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-06": {
+"id": "mono-B-050-06",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-06": {
+"id": "mono-A-065-06",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-06": {
+"id": "mono-B-065-06",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-06": {
+"id": "mono-S-065-06",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-06": {
+"id": "mono-N-065-06",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-07": {
+"id": "mono-A-clasico-07",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "META",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-07": {
+"id": "mono-B-clasico-07",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-07": {
+"id": "mono-A-050-07",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.05958182589259987,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.029902635178017174,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-07": {
+"id": "mono-B-050-07",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-07": {
+"id": "mono-A-065-07",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.07467614403673695,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.03887342573142232,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-07": {
+"id": "mono-B-065-07",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-07": {
+"id": "mono-S-065-07",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.07745637366037982,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-07": {
+"id": "mono-N-065-07",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-08": {
+"id": "mono-A-clasico-08",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "META",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "PANW",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "IBM",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-08": {
+"id": "mono-B-clasico-08",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-08": {
+"id": "mono-A-050-08",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.05958182589259987,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.05744318772056689,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-08": {
+"id": "mono-B-050-08",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-08": {
+"id": "mono-A-065-08",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.07745637366037982,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-08": {
+"id": "mono-B-065-08",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-08": {
+"id": "mono-S-065-08",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.07467614403673695,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.07532385596326305,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-08": {
+"id": "mono-N-065-08",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-09": {
+"id": "mono-A-clasico-09",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "PANW",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "COR",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-09": {
+"id": "mono-B-clasico-09",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-09": {
+"id": "mono-A-050-09",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.09332238167434025,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.029902635178017174,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-09": {
+"id": "mono-B-050-09",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-09": {
+"id": "mono-A-065-09",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-09": {
+"id": "mono-B-065-09",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-09": {
+"id": "mono-S-065-09",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.12131909617664231,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-09": {
+"id": "mono-N-065-09",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-clasico-10": {
+"id": "mono-A-clasico-10",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CMCSA",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "META",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "IBM",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-B-clasico-10": {
+"id": "mono-B-clasico-10",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 100000.0,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "NCLH",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.065,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100000.0
+},
+"mono-A-050-10": {
+"id": "mono-A-050-10",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.05958182589259987,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.05744318772056689,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-050-10": {
+"id": "mono-B-050-10",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.0625,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-A-065-10": {
+"id": "mono-A-065-10",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.15,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.07467614403673695,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-B-065-10": {
+"id": "mono-B-065-10",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-S-065-10": {
+"id": "mono-S-065-10",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.10139610150236782,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.04860389849763218,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+},
+"mono-N-065-10": {
+"id": "mono-N-065-10",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 144.70610155048684,
+"relleno": -100000.0,
+"pos": {},
+"pend": [
+{
+"acc": "BUY",
+"t": "MRNA",
+"w": 0.08124999999999999,
+"tipo": "normal",
+"met": "B",
+"dec": "2026-12-28",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99900.09990009991
+}
+}

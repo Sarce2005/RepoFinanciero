@@ -1,0 +1,48 @@
+[
+{
+"fecha": "2026-12-28",
+"metodo": "A",
+"ticker": "AMT",
+"clase": "comprado",
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"por_que_este": "Es el que menos ha subido, el menos volátil y el único que diversifica fuera de tecnología con un MACD claro."
+},
+{
+"fecha": "2026-12-28",
+"metodo": "A",
+"ticker": "CSCO",
+"clase": "comprado",
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"por_que_este": "Tiene mejor ADX y menos volatilidad que ANET, QMCO y FTNT. Está menos estirado sobre la SMA200 (24%) que ellos. Aun así lleva un 36% en 20 días, así que es la parte más arriesgada."
+},
+{
+"fecha": "2026-12-28",
+"metodo": "A",
+"ticker": "ANET",
+"clase": "descartado",
+"motivo": "ADX 26,5 justo por encima del mínimo y +34% en 20 días. CSCO tiene una tendencia más firme con menos subida."
+},
+{
+"fecha": "2026-12-28",
+"metodo": "A",
+"ticker": "CMCSA",
+"clase": "descartado",
+"motivo": "Es poco volátil y no está estirado, pero el MACD (0,11 ATR) está casi en el mínimo y el impulso es flojo. Va detrás de AMT."
+},
+{
+"fecha": "2026-12-28",
+"metodo": "B",
+"ticker": "MRNA",
+"clase": "comprado",
+"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
+"por_que_este": "Es el único candidato que cumple todas las señales. Además tiene sobreventa clara y está muy por encima de la media de 200."
+},
+{
+"fecha": "2026-12-28",
+"metodo": "N",
+"ticker": "MRNA",
+"clase": "comprado",
+"motivo": "Caída de 1 día de -6,39% con RSI2 en 9,76 (sobreventa extrema de corto plazo). Cierra en 234,82, por debajo de su media de 20 (242,79) y un 90,56% sobre la de 200. La caída de 20 días es solo +2,70%, así que no parece un desplome estructural.",
+"por_que_este": "Es el único candidato que cumple todas las señales. No repite sector porque la cartera está vacía."
+}
+]
