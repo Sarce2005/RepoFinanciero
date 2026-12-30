@@ -93,7 +93,7 @@ def analizar(precios: dict, spy: pd.Series) -> None:
     print(f"Datos hasta {spy.index[-1]:%d/%m/%Y}; {len(precios)} valores; sesiones excluidas por volumen "
           f"general bajo: {', '.join(f'{d:%d/%m/%y}' for d in sorted(medias) if d > spy.index[-1] - pd.DateOffset(years=5))}")
     corte = spy.index[-1] - pd.DateOffset(years=2)
-    r = pd.concat([rupturas(t, d, spy, medias) for t, d in precios.items()])
+    r = pd.concat([rupturas(t, d, spy, medias) for t, d in precios.items()], ignore_index=True)
     for nombre, m, rm in (("3 AÑOS NO MIRADOS", e.fecha <= corte, r.fecha <= corte),
                           ("2 años ya mirados", e.fecha > corte, r.fecha > corte),
                           ("5 años", e.fecha.notna(), r.fecha.notna())):
