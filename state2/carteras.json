@@ -5,35 +5,62 @@
 "met": "A",
 "mono": false,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 113.36740047391915,
+"relleno": -78367.38155679102,
+"pos": {
+"AMT": {
+"n": 73,
+"px": 202.25,
+"coste": 13843.501955354988,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 63,
+"px": 131.86000061035156,
+"coste": 7789.116487853987,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "AMT",
-"w": 0.13889135870729036,
+"t": "FOXA",
+"w": 0.10069281629025363,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
-"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
-"sencillo": "Tendencia al alza recién iniciada, poco movida y sin haber subido demasiado. Además reparte el riesgo fuera de tecnología.",
+"dec": "2026-12-29",
+"motivo": "Cumple todas las señales: ADX 25,97, MACD 0,21 ATR, señal de hace 2 sesiones y ATR 2,48%. Sube un 11,1% en 20 días, sin exceso, y está un 17,7% sobre la SMA200.",
+"sencillo": "Tendencia firme y tranquila, sin haber subido demasiado. Añade variedad a la cartera.",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.07799700115566756,
+"t": "VZ",
+"w": 0.04930718370974636,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
-"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
-"sencillo": "Tiene una tendencia muy fuerte y relativamente tranquila para ser tecnología. Ha subido mucho, así que vigilaré de cerca la salida.",
+"dec": "2026-12-29",
+"motivo": "Cumple todas las señales: ADX 25,5, MACD 0,27 ATR, señal de hace 2 sesiones y la volatilidad más baja de la lista (ATR 1,70%). Sube un 8,9% en 20 días, sin exceso.",
+"sencillo": "Sube de forma ordenada y con poco vaivén. Puede dar un pequeño respiro a corto plazo.",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99885.784386214
 },
 "B-050": {
 "id": "B-050",
@@ -41,24 +68,34 @@
 "met": "B",
 "mono": false,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
-"sencillo": "Cayó con fuerza en un día, pero su tendencia de fondo sigue alcista. Esperamos un rebote hacia su media de 20. Ojo: es muy volátil (ATR 7,97%).",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "A-065": {
 "id": "A-065",
@@ -66,35 +103,51 @@
 "met": "A",
 "mono": false,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 108.31597473737965,
+"relleno": -74880.46085494765,
+"pos": {
+"AMT": {
+"n": 79,
+"px": 202.25,
+"coste": 14981.324033877316,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "AMT",
-"w": 0.15,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
-"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
-"sencillo": "Tendencia al alza recién iniciada, poco movida y sin haber subido demasiado. Además reparte el riesgo fuera de tecnología.",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
-"sencillo": "Tiene una tendencia muy fuerte y relativamente tranquila para ser tecnología. Ha subido mucho, así que vigilaré de cerca la salida.",
+"dec": "2026-12-29",
+"motivo": "Cumple todas las señales: ADX 25,97, MACD 0,21 ATR, señal de hace 2 sesiones y ATR 2,48%. Sube un 11,1% en 20 días, sin exceso, y está un 17,7% sobre la SMA200.",
+"sencillo": "Tendencia firme y tranquila, sin haber subido demasiado. Añade variedad a la cartera.",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99932.7848169335
 },
 "B-065": {
 "id": "B-065",
@@ -102,24 +155,34 @@
 "met": "B",
 "mono": false,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "RSI2 en 9,76 (sobreventa corta) y cierre de 234,82 bajo la media de 20 (242,79), con un -6,39% en el día. Sigue un 90,56% sobre la media de 200 y su caída a 20 días es +2,70%, es decir, no hay caída estructural.",
-"sencillo": "Cayó con fuerza en un día, pero su tendencia de fondo sigue alcista. Esperamos un rebote hacia su media de 20. Ojo: es muy volátil (ATR 7,97%).",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "S-065": {
 "id": "S-065",
@@ -127,35 +190,51 @@
 "met": "S",
 "mono": false,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 108.31597473737965,
+"relleno": -74880.46085494765,
+"pos": {
+"AMT": {
+"n": 79,
+"px": 202.25,
+"coste": 14981.324033877316,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "AMT",
-"w": 0.15,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
-"motivo": "Señal de hoy (0 sesiones), ADX 25,6, MACD 0,37 ATR y volatilidad baja (ATR 1,80%). Sube un 10,5% en 20 días, sin exceso, y está un 15,6% sobre la SMA200.",
-"sencillo": "Tendencia al alza recién iniciada, poco movida y sin haber subido demasiado. Además reparte el riesgo fuera de tecnología.",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "ADX 42,4 (la tendencia más firme de la lista), MACD 0,32 ATR, señal de hace 1 sesión y ATR 3,21%, bajo entre los tecnológicos. El cierre está sobre SMA20, SMA50 y SMA200.",
-"sencillo": "Tiene una tendencia muy fuerte y relativamente tranquila para ser tecnología. Ha subido mucho, así que vigilaré de cerca la salida.",
+"dec": "2026-12-29",
+"motivo": "Cumple todas las señales: ADX 25,97, MACD 0,21 ATR, señal de hace 2 sesiones y ATR 2,48%. Sube un 11,1% en 20 días, sin exceso, y está un 17,7% sobre la SMA200.",
+"sencillo": "Tendencia firme y tranquila, sin haber subido demasiado. Añade variedad a la cartera.",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99932.7848169335
 },
 "N-065": {
 "id": "N-065",
@@ -163,129 +242,224 @@
 "met": "N",
 "mono": false,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "Caída de 1 día de -6,39% con RSI2 en 9,76 (sobreventa extrema de corto plazo). Cierra en 234,82, por debajo de su media de 20 (242,79) y un 90,56% sobre la de 200. La caída de 20 días es solo +2,70%, así que no parece un desplome estructural.",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "Caída de 1 día de -6,39% con RSI2 en 9,76 (sobreventa extrema de corto plazo). Cierra en 234,82, por debajo de su media de 20 (242,79) y un 90,56% sobre la de 200. La caída de 20 días es solo +2,70%, así que no parece un desplome estructural.",
-"sencillo": "Ha bajado con fuerza en un solo día dentro de una tendencia larga alcista. Esperamos un rebote hacia su precio medio reciente (~243). Es volátil (ATR 8%), así que conviene vigilar el stop.",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-01": {
 "id": "mono-A-clasico-01",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 67616.76757058392,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"COR": {
+"n": 19,
+"px": 364.9800109863281,
+"coste": 6502.154082959828,
+"pico": 366.760009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 366.760009765625,
+"ult_f": "2026-12-29"
+},
+"RBLX": {
+"n": 88,
+"px": 78.55000305175781,
+"coste": 6481.319852612435,
+"pico": 78.9800033569336,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 78.9800033569336,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 342,
+"px": 20.25,
+"coste": 6493.602640961171,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"AMT": {
+"n": 34,
+"px": 202.25,
+"coste": 6447.658444959858,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"DIS": {
+"n": 51,
+"px": 135.05999755859375,
+"coste": 6458.497407922803,
+"pico": 135.5,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 135.5,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "COR",
+"t": "MCD",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "RBLX",
+"t": "ANET",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
+"t": "IBM",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "AMT",
+"t": "VZ",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "DIS",
+"t": "CSCO",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100605.12986138405
 },
 "mono-B-clasico-01": {
 "id": "mono-B-clasico-01",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+},
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-01": {
 "id": "mono-A-050-01",
@@ -293,35 +467,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 127.84554017813383,
+"relleno": -88361.41644750109,
+"pos": {
+"FTNT": {
+"n": 31,
+"px": 204.0,
+"coste": 5929.614194128719,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 26,
+"px": 234.17999267578125,
+"coste": 5708.969358370187,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.05958182589259987,
+"t": "CSCO",
+"w": 0.03277895760768676,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.05744318772056689,
+"t": "VZ",
+"w": 0.1468849714722452,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99878.31916959501
 },
 "mono-B-050-01": {
 "id": "mono-B-050-01",
@@ -329,24 +530,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-01": {
 "id": "mono-A-065-01",
@@ -354,35 +565,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 123.02101041188914,
+"relleno": -85031.11850866559,
+"pos": {
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 22,
+"px": 234.17999267578125,
+"coste": 4830.6663801593895,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
+"t": "AMT",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.04860389849763218,
+"t": "VZ",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100004.35522997506
 },
 "mono-B-065-01": {
 "id": "mono-B-065-01",
@@ -390,24 +628,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-01": {
 "id": "mono-S-065-01",
@@ -415,35 +663,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 116.35266474692367,
+"relleno": -80428.06310234292,
+"pos": {
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 34,
+"px": 234.17999267578125,
+"coste": 7465.575314791784,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
+"t": "CSCO",
+"w": 0.07569160861382322,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.07467614403673695,
+"t": "AMT",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99741.35552927971
 },
 "mono-N-065-01": {
 "id": "mono-N-065-01",
@@ -451,129 +726,224 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-02": {
 "id": "mono-A-clasico-02",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 67758.46342447468,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"RBLX": {
+"n": 88,
+"px": 78.55000305175781,
+"coste": 6481.319852612435,
+"pico": 78.9800033569336,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 78.9800033569336,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 252,
+"px": 27.530000686645508,
+"coste": 6504.9107012410595,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 52,
+"px": 131.86000061035156,
+"coste": 6429.112021720751,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"DIS": {
+"n": 51,
+"px": 135.05999755859375,
+"coste": 6458.497407922803,
+"pico": 135.5,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 135.5,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "ANET",
+"t": "PANW",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "RBLX",
+"t": "VZ",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CMCSA",
+"t": "IBM",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
+"t": "META",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "DIS",
+"t": "QMCO",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100130.3831380895
 },
 "mono-B-clasico-02": {
 "id": "mono-B-clasico-02",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+},
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-02": {
 "id": "mono-A-050-02",
@@ -581,35 +951,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 125.15171988600262,
+"relleno": -86501.91415377583,
+"pos": {
+"ANET": {
+"n": 26,
+"px": 234.17999267578125,
+"coste": 5708.969358370187,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 63,
+"px": 131.86000061035156,
+"coste": 7789.116487853987,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.05744318772056689,
+"t": "VZ",
+"w": 0.1468849714722452,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.07799700115566756,
+"t": "AMT",
+"w": 0.14199796324295935,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99944.0388428631
 },
 "mono-B-050-02": {
 "id": "mono-B-050-02",
@@ -617,24 +1014,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-02": {
 "id": "mono-A-065-02",
@@ -642,35 +1049,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 123.1249774511977,
+"relleno": -85102.88534056257,
+"pos": {
+"FTNT": {
+"n": 40,
+"px": 204.0,
+"coste": 7651.115089198347,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 33,
+"px": 234.17999267578125,
+"coste": 7245.999570239084,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.07745637366037982,
+"t": "VZ",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.07254362633962018,
+"t": "AMT",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99902.22482768062
 },
 "mono-B-065-02": {
 "id": "mono-B-065-02",
@@ -678,24 +1112,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-02": {
 "id": "mono-S-065-02",
@@ -703,35 +1147,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 121.55660383801106,
+"relleno": -84020.26140322804,
+"pos": {
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "FTNT",
+"w": 0.0805379055196128,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
+"t": "ANET",
+"w": 0.027291678630323363,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100141.72391901625
 },
 "mono-N-065-02": {
 "id": "mono-N-065-02",
@@ -739,129 +1210,224 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-03": {
 "id": "mono-A-clasico-03",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 67743.89285047844,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"FTNT": {
+"n": 34,
+"px": 204.0,
+"coste": 6503.4478258185945,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"AMT": {
+"n": 34,
+"px": 202.25,
+"coste": 6447.658444959858,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 342,
+"px": 20.25,
+"coste": 6493.602640961171,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"DIS": {
+"n": 51,
+"px": 135.05999755859375,
+"coste": 6458.497407922803,
+"pico": 135.5,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 135.5,
+"ult_f": "2026-12-29"
+},
+"IBM": {
+"n": 24,
+"px": 282.30999755859375,
+"coste": 6352.9008298591325,
+"pico": 284.510009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 284.510009765625,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "FTNT",
+"t": "MCD",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "AMT",
+"t": "FOXA",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
+"t": "ANET",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "DIS",
+"t": "VZ",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "IBM",
+"t": "COR",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100715.30046620828
 },
 "mono-B-clasico-03": {
 "id": "mono-B-clasico-03",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+},
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-03": {
 "id": "mono-A-050-03",
@@ -869,35 +1435,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 122.61643022984003,
+"relleno": -84751.84309496643,
+"pos": {
+"CMCSA": {
+"n": 361,
+"px": 27.530000686645508,
+"coste": 9318.54271090485,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"FTNT": {
+"n": 31,
+"px": 204.0,
+"coste": 5929.614194128719,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.09332238167434025,
+"t": "CSCO",
+"w": 0.08064908996290093,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.05958182589259987,
+"t": "VZ",
+"w": 0.05688847092172393,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99906.75097982012
 },
 "mono-B-050-03": {
 "id": "mono-B-050-03",
@@ -905,24 +1498,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-03": {
 "id": "mono-A-065-03",
@@ -930,35 +1533,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 124.40781457392478,
+"relleno": -85988.40787491831,
+"pos": {
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "AMT",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100388.04849265565
 },
 "mono-B-065-03": {
 "id": "mono-B-065-03",
@@ -966,24 +1596,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-03": {
 "id": "mono-S-065-03",
@@ -991,35 +1631,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 121.55660383801104,
+"relleno": -84020.26140322804,
+"pos": {
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
+"t": "PANW",
+"w": 0.07856732891035659,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "VZ",
+"w": 0.029316229080881648,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100141.72391901624
 },
 "mono-N-065-03": {
 "id": "mono-N-065-03",
@@ -1027,129 +1694,224 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-04": {
 "id": "mono-A-clasico-04",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 68060.10111145086,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"RBLX": {
+"n": 88,
+"px": 78.55000305175781,
+"coste": 6481.319852612435,
+"pico": 78.9800033569336,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 78.9800033569336,
+"ult_f": "2026-12-29"
+},
+"COR": {
+"n": 19,
+"px": 364.9800109863281,
+"coste": 6502.154082959828,
+"pico": 366.760009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 366.760009765625,
+"ult_f": "2026-12-29"
+},
+"META": {
+"n": 9,
+"px": 726.4400024414062,
+"coste": 6130.230953025802,
+"pico": 722.0700073242188,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 722.0700073242188,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"DIS": {
+"n": 51,
+"px": 135.05999755859375,
+"coste": 6458.497407922803,
+"pico": 135.5,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 135.5,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "RBLX",
+"t": "CMCSA",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "COR",
+"t": "QMCO",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "META",
+"t": "AMT",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
+"t": "PANW",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "DIS",
+"t": "IBM",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 99979.73558286064
 },
 "mono-B-clasico-04": {
 "id": "mono-B-clasico-04",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+},
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-04": {
 "id": "mono-A-050-04",
@@ -1157,35 +1919,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 119.92260993770883,
+"relleno": -82892.34080124117,
+"pos": {
+"CMCSA": {
+"n": 361,
+"px": 27.530000686645508,
+"coste": 9318.54271090485,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 63,
+"px": 131.86000061035156,
+"coste": 7789.116487853987,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.09332238167434025,
+"t": "FTNT",
+"w": 0.06195223501508677,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.07799700115566756,
+"t": "AMT",
+"w": 0.14199796324295935,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99972.47065308821
 },
 "mono-B-050-04": {
 "id": "mono-B-050-04",
@@ -1193,24 +1982,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-04": {
 "id": "mono-A-065-04",
@@ -1218,35 +2017,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 116.08387733484011,
+"relleno": -80242.52332793636,
+"pos": {
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"FTNT": {
+"n": 40,
+"px": 204.0,
+"coste": 7651.115089198347,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
+"t": "PANW",
+"w": 0.07201453125931999,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.07745637366037982,
+"t": "VZ",
+"w": 0.029070312740472323,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99938.08090276006
 },
 "mono-B-065-04": {
 "id": "mono-B-065-04",
@@ -1254,24 +2080,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-04": {
 "id": "mono-S-065-04",
@@ -1279,35 +2115,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 128.0108219648641,
+"relleno": -88475.507896895,
+"pos": {
+"FTNT": {
+"n": 40,
+"px": 204.0,
+"coste": 7651.115089198347,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.07745637366037982,
+"t": "CSCO",
+"w": 0.030193499262874346,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100301.20362349584
 },
 "mono-N-065-04": {
 "id": "mono-N-065-04",
@@ -1315,129 +2178,224 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-05": {
 "id": "mono-A-clasico-05",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 68153.41490116579,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"QMCO": {
+"n": 342,
+"px": 20.25,
+"coste": 6493.602640961171,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"COR": {
+"n": 19,
+"px": 364.9800109863281,
+"coste": 6502.154082959828,
+"pico": 366.760009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 366.760009765625,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"META": {
+"n": 9,
+"px": 726.4400024414062,
+"coste": 6130.230953025802,
+"pico": 722.0700073242188,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 722.0700073242188,
+"ult_f": "2026-12-29"
+},
+"IBM": {
+"n": 24,
+"px": 282.30999755859375,
+"coste": 6352.9008298591325,
+"pico": 284.510009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 284.510009765625,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "QMCO",
+"t": "RBLX",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "COR",
+"t": "CSCO",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
+"t": "FOXA",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "META",
+"t": "PANW",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "IBM",
+"t": "VZ",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100565.4726029713
 },
 "mono-B-clasico-05": {
 "id": "mono-B-clasico-05",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+},
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-05": {
 "id": "mono-A-050-05",
@@ -1445,35 +2403,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 111.15175416421866,
+"relleno": -76837.95533374016,
+"pos": {
+"AMT": {
+"n": 73,
+"px": 202.25,
+"coste": 13843.501955354988,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 361,
+"px": 27.530000686645508,
+"coste": 9318.54271090485,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "AMT",
-"w": 0.13889135870729036,
+"t": "VZ",
+"w": 0.05669212644423756,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.09332238167434025,
+"t": "PANW",
+"w": 0.06043640685412046,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99696.52071659619
 },
 "mono-B-050-05": {
 "id": "mono-B-050-05",
@@ -1481,24 +2466,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-05": {
 "id": "mono-A-065-05",
@@ -1506,35 +2501,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 128.0108219648641,
+"relleno": -88475.507896895,
+"pos": {
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"FTNT": {
+"n": 40,
+"px": 204.0,
+"coste": 7651.115089198347,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "PANW",
+"w": 0.030193499262874346,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.07745637366037982,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100301.20362349584
 },
 "mono-B-065-05": {
 "id": "mono-B-065-05",
@@ -1542,24 +2564,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-05": {
 "id": "mono-S-065-05",
@@ -1567,35 +2599,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 112.18776954040253,
+"relleno": -77553.1006513309,
+"pos": {
+"AMT": {
+"n": 79,
+"px": 202.25,
+"coste": 14981.324033877316,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 34,
+"px": 234.17999267578125,
+"coste": 7465.575314791784,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "AMT",
-"w": 0.15,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.07467614403673695,
+"t": "CSCO",
+"w": 0.0756228991295079,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99649.2145742933
 },
 "mono-N-065-05": {
 "id": "mono-N-065-05",
@@ -1603,129 +2662,224 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-06": {
 "id": "mono-A-clasico-06",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 67758.48247451134,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"CSCO": {
+"n": 52,
+"px": 131.86000061035156,
+"coste": 6429.112021720751,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 342,
+"px": 20.25,
+"coste": 6493.602640961171,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"AMT": {
+"n": 34,
+"px": 202.25,
+"coste": 6447.658444959858,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"FTNT": {
+"n": 34,
+"px": 204.0,
+"coste": 6503.4478258185945,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CSCO",
+"t": "DIS",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
+"t": "PANW",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
+"t": "IBM",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "AMT",
+"t": "RBLX",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "FTNT",
+"t": "META",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100755.68647192477
 },
 "mono-B-clasico-06": {
 "id": "mono-B-clasico-06",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+},
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-06": {
 "id": "mono-A-050-06",
@@ -1733,35 +2887,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 119.92260993770883,
+"relleno": -82892.34080124117,
+"pos": {
+"CMCSA": {
+"n": 361,
+"px": 27.530000686645508,
+"coste": 9318.54271090485,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 63,
+"px": 131.86000061035156,
+"coste": 7789.116487853987,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.09332238167434025,
+"t": "FOXA",
+"w": 0.05694968036496906,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.07799700115566756,
+"t": "ANET",
+"w": 0.05906896413810849,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99972.47065308821
 },
 "mono-B-050-06": {
 "id": "mono-B-050-06",
@@ -1769,24 +2950,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-06": {
 "id": "mono-A-065-06",
@@ -1794,35 +2985,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 124.40781457392477,
+"relleno": -85988.40787491831,
+"pos": {
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "AMT",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100388.04849265565
 },
 "mono-B-065-06": {
 "id": "mono-B-065-06",
@@ -1830,24 +3048,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-06": {
 "id": "mono-S-065-06",
@@ -1855,35 +3083,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 121.55660383801106,
+"relleno": -84020.26140322804,
+"pos": {
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "FOXA",
+"w": 0.029316229080881676,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
+"t": "ANET",
+"w": 0.07678965337954104,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100141.72391901625
 },
 "mono-N-065-06": {
 "id": "mono-N-065-06",
@@ -1891,129 +3146,224 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-A-clasico-07": {
 "id": "mono-A-clasico-07",
 "grupo": "clasico",
 "met": "A",
 "mono": true,
-"cash": 100000.0,
+"cash": 68074.44709102294,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"CMCSA": {
+"n": 252,
+"px": 27.530000686645508,
+"coste": 6504.9107012410595,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"META": {
+"n": 9,
+"px": 726.4400024414062,
+"coste": 6130.230953025802,
+"pico": 722.0700073242188,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 722.0700073242188,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 52,
+"px": 131.86000061035156,
+"coste": 6429.112021720751,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 342,
+"px": 20.25,
+"coste": 6493.602640961171,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CMCSA",
+"t": "FTNT",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "META",
+"t": "PANW",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
+"t": "MCD",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "CSCO",
+"t": "FOXA",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
+"t": "RBLX",
 "w": 0.065,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100630.04420568701
 },
 "mono-B-clasico-07": {
 "id": "mono-B-clasico-07",
 "grupo": "clasico",
 "met": "B",
 "mono": true,
-"cash": 100000.0,
+"cash": 87109.46525230432,
 "spy": 0.0,
 "relleno": 0.0,
-"pos": {},
+"pos": {
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+},
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
 },
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 100000.0
+"valor": 100344.37075553133
 },
 "mono-A-050-07": {
 "id": "mono-A-050-07",
@@ -2021,35 +3371,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 131.79751675493975,
+"relleno": -91089.40447654115,
+"pos": {
+"FTNT": {
+"n": 31,
+"px": 204.0,
+"coste": 5929.614194128719,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 157,
+"px": 20.25,
+"coste": 2980.9813293301286,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "FTNT",
-"w": 0.05958182589259987,
+"t": "AMT",
+"w": 0.14199796324295935,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.029902635178017174,
+"t": "ANET",
+"w": 0.05727068119314442,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100186.2142234936
 },
 "mono-B-050-07": {
 "id": "mono-B-050-07",
@@ -2057,24 +3434,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100209.7559576466
 },
 "mono-A-065-07": {
 "id": "mono-A-065-07",
@@ -2082,35 +3469,62 @@
 "met": "A",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 128.27960937694766,
+"relleno": -88661.04767130155,
+"pos": {
+"ANET": {
+"n": 34,
+"px": 234.17999267578125,
+"coste": 7465.575314791784,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 204,
+"px": 20.25,
+"coste": 3873.3770139066633,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.07467614403673695,
+"t": "FTNT",
+"w": 0.03377505153558977,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "QMCO",
-"w": 0.03887342573142232,
+"t": "VZ",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100104.47825001547
 },
 "mono-B-065-07": {
 "id": "mono-B-065-07",
@@ -2118,24 +3532,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-07": {
 "id": "mono-S-065-07",
@@ -2143,812 +3567,36 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "FTNT",
-"w": 0.07745637366037982,
-"tipo": "normal",
+"spy": 116.08387733484011,
+"relleno": -80242.52332793636,
+"pos": {
+"FTNT": {
+"n": 40,
+"px": 204.0,
+"coste": 7651.115089198347,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
 "met": "A",
-"dec": "2026-12-28",
+"amp": false,
 "motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
 },
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
-"tipo": "normal",
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
 "met": "A",
-"dec": "2026-12-28",
+"amp": false,
 "motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
 }
-],
-"veto": {},
-"valor": 99900.09990009991
 },
-"mono-N-065-07": {
-"id": "mono-N-065-07",
-"grupo": "nasdaq",
-"met": "N",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-A-clasico-08": {
-"id": "mono-A-clasico-08",
-"grupo": "clasico",
-"met": "A",
-"mono": true,
-"cash": 100000.0,
-"spy": 0.0,
-"relleno": 0.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "META",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "PANW",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "IBM",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "DIS",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 100000.0
-},
-"mono-B-clasico-08": {
-"id": "mono-B-clasico-08",
-"grupo": "clasico",
-"met": "B",
-"mono": true,
-"cash": 100000.0,
-"spy": 0.0,
-"relleno": 0.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 100000.0
-},
-"mono-A-050-08": {
-"id": "mono-A-050-08",
-"grupo": "050",
-"met": "A",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "FTNT",
-"w": 0.05958182589259987,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "ANET",
-"w": 0.05744318772056689,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-B-050-08": {
-"id": "mono-B-050-08",
-"grupo": "050",
-"met": "B",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-A-065-08": {
-"id": "mono-A-065-08",
-"grupo": "065",
-"met": "A",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "FTNT",
-"w": 0.07745637366037982,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-B-065-08": {
-"id": "mono-B-065-08",
-"grupo": "065",
-"met": "B",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-S-065-08": {
-"id": "mono-S-065-08",
-"grupo": "semaforo",
-"met": "S",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "ANET",
-"w": 0.07467614403673695,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CSCO",
-"w": 0.07532385596326305,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-N-065-08": {
-"id": "mono-N-065-08",
-"grupo": "nasdaq",
-"met": "N",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-A-clasico-09": {
-"id": "mono-A-clasico-09",
-"grupo": "clasico",
-"met": "A",
-"mono": true,
-"cash": 100000.0,
-"spy": 0.0,
-"relleno": 0.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "DIS",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "ANET",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "PANW",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "COR",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 100000.0
-},
-"mono-B-clasico-09": {
-"id": "mono-B-clasico-09",
-"grupo": "clasico",
-"met": "B",
-"mono": true,
-"cash": 100000.0,
-"spy": 0.0,
-"relleno": 0.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 100000.0
-},
-"mono-A-050-09": {
-"id": "mono-A-050-09",
-"grupo": "050",
-"met": "A",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.09332238167434025,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "QMCO",
-"w": 0.029902635178017174,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-B-050-09": {
-"id": "mono-B-050-09",
-"grupo": "050",
-"met": "B",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-A-065-09": {
-"id": "mono-A-065-09",
-"grupo": "065",
-"met": "A",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-B-065-09": {
-"id": "mono-B-065-09",
-"grupo": "065",
-"met": "B",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-S-065-09": {
-"id": "mono-S-065-09",
-"grupo": "semaforo",
-"met": "S",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.12131909617664231,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-N-065-09": {
-"id": "mono-N-065-09",
-"grupo": "nasdaq",
-"met": "N",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-A-clasico-10": {
-"id": "mono-A-clasico-10",
-"grupo": "clasico",
-"met": "A",
-"mono": true,
-"cash": 100000.0,
-"spy": 0.0,
-"relleno": 0.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "ANET",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "CMCSA",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "META",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "IBM",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "QMCO",
-"w": 0.065,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 100000.0
-},
-"mono-B-clasico-10": {
-"id": "mono-B-clasico-10",
-"grupo": "clasico",
-"met": "B",
-"mono": true,
-"cash": 100000.0,
-"spy": 0.0,
-"relleno": 0.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "NCLH",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.065,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 100000.0
-},
-"mono-A-050-10": {
-"id": "mono-A-050-10",
-"grupo": "050",
-"met": "A",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "FTNT",
-"w": 0.05958182589259987,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-},
-{
-"acc": "BUY",
-"t": "ANET",
-"w": 0.05744318772056689,
-"tipo": "normal",
-"met": "A",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-B-050-10": {
-"id": "mono-B-050-10",
-"grupo": "050",
-"met": "B",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
-"pend": [
-{
-"acc": "BUY",
-"t": "MRNA",
-"w": 0.0625,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
-}
-],
-"veto": {},
-"valor": 99900.09990009991
-},
-"mono-A-065-10": {
-"id": "mono-A-065-10",
-"grupo": "065",
-"met": "A",
-"mono": true,
-"cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
 "pend": [
 {
 "acc": "BUY",
@@ -2956,7 +3604,393 @@
 "w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.07201453125931999,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99938.08090276006
+},
+"mono-N-065-07": {
+"id": "mono-N-065-07",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100327.22844642296
+},
+"mono-A-clasico-08": {
+"id": "mono-A-clasico-08",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 68422.86334843819,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {
+"META": {
+"n": 9,
+"px": 726.4400024414062,
+"coste": 6130.230953025802,
+"pico": 722.0700073242188,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 722.0700073242188,
+"ult_f": "2026-12-29"
+},
+"PANW": {
+"n": 13,
+"px": 502.95001220703125,
+"coste": 6130.596759513018,
+"pico": 507.7099914550781,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 507.7099914550781,
+"ult_f": "2026-12-29"
+},
+"IBM": {
+"n": 24,
+"px": 282.30999755859375,
+"coste": 6352.9008298591325,
+"pico": 284.510009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 284.510009765625,
+"ult_f": "2026-12-29"
+},
+"DIS": {
+"n": 51,
+"px": 135.05999755859375,
+"coste": 6458.497407922803,
+"pico": 135.5,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 135.5,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 252,
+"px": 27.530000686645508,
+"coste": 6504.9107012410595,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MCD",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "RBLX",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100055.3334010573
+},
+"mono-B-clasico-08": {
+"id": "mono-B-clasico-08",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 87109.46525230432,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+},
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "NCLH",
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
+},
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100344.37075553133
+},
+"mono-A-050-08": {
+"id": "mono-A-050-08",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 127.84554017813383,
+"relleno": -88361.41644750109,
+"pos": {
+"FTNT": {
+"n": 31,
+"px": 204.0,
+"coste": 5929.614194128719,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 26,
+"px": 234.17999267578125,
+"coste": 5708.969358370187,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "FOXA",
+"w": 0.10069281629025363,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "VZ",
+"w": 0.04930718370974636,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99878.31916959501
+},
+"mono-B-050-08": {
+"id": "mono-B-050-08",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100209.7559576466
+},
+"mono-A-065-08": {
+"id": "mono-A-065-08",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 116.08387733484011,
+"relleno": -80242.52332793636,
+"pos": {
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"FTNT": {
+"n": 40,
+"px": 204.0,
+"coste": 7651.115089198347,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "VZ",
+"w": 0.029070312740472323,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
@@ -2964,17 +3998,985 @@
 {
 "acc": "BUY",
 "t": "ANET",
-"w": 0.07467614403673695,
+"w": 0.07201453125931999,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 99938.08090276006
+},
+"mono-B-065-08": {
+"id": "mono-B-065-08",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100327.22844642296
+},
+"mono-S-065-08": {
+"id": "mono-S-065-08",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 123.14429291670807,
+"relleno": -85116.21850629966,
+"pos": {
+"ANET": {
+"n": 34,
+"px": 234.17999267578125,
+"coste": 7465.575314791784,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 60,
+"px": 131.86000061035156,
+"coste": 7418.20617890856,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "FOXA",
+"w": 0.1309006611773297,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.15,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99924.27608968825
+},
+"mono-N-065-08": {
+"id": "mono-N-065-08",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100327.22844642296
+},
+"mono-A-clasico-09": {
+"id": "mono-A-clasico-09",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 68036.14445633502,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {
+"DIS": {
+"n": 51,
+"px": 135.05999755859375,
+"coste": 6458.497407922803,
+"pico": 135.5,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 135.5,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 252,
+"px": 27.530000686645508,
+"coste": 6504.9107012410595,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"PANW": {
+"n": 13,
+"px": 502.95001220703125,
+"coste": 6130.596759513018,
+"pico": 507.7099914550781,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 507.7099914550781,
+"ult_f": "2026-12-29"
+},
+"COR": {
+"n": 19,
+"px": 364.9800109863281,
+"coste": 6502.154082959828,
+"pico": 366.760009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 366.760009765625,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "QMCO",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "MCD",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "VZ",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "META",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "RBLX",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100034.34893133254
+},
+"mono-B-clasico-09": {
+"id": "mono-B-clasico-09",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 87109.46525230432,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+},
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+},
+{
+"acc": "SELL",
+"t": "NCLH",
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100344.37075553133
+},
+"mono-A-050-09": {
+"id": "mono-A-050-09",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 126.88805015310804,
+"relleno": -87700.47595976503,
+"pos": {
+"CMCSA": {
+"n": 361,
+"px": 27.530000686645508,
+"coste": 9318.54271090485,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 157,
+"px": 20.25,
+"coste": 2980.9813293301286,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "ANET",
+"w": 0.05906896413810849,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "CSCO",
+"w": 0.05845071251938916,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100062.67022714388
+},
+"mono-B-050-09": {
+"id": "mono-B-050-09",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100209.7559576466
+},
+"mono-A-065-09": {
+"id": "mono-A-065-09",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 112.48086994390079,
+"relleno": -77755.42330595967,
+"pos": {
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "PANW",
+"w": 0.04637155242056985,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.15,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100024.9257719199
+},
+"mono-B-065-09": {
+"id": "mono-B-065-09",
+"grupo": "065",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100327.22844642296
+},
+"mono-S-065-09": {
+"id": "mono-S-065-09",
+"grupo": "semaforo",
+"met": "S",
+"mono": true,
+"cash": 0.0,
+"spy": 112.48086994390079,
+"relleno": -77755.42330595967,
+"pos": {
+"CMCSA": {
+"n": 469,
+"px": 27.530000686645508,
+"coste": 12106.361582865304,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "VZ",
+"w": 0.029175307798319602,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.04637155242056985,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100024.9257719199
+},
+"mono-N-065-09": {
+"id": "mono-N-065-09",
+"grupo": "nasdaq",
+"met": "N",
+"mono": true,
+"cash": 0.0,
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100327.22844642296
+},
+"mono-A-clasico-10": {
+"id": "mono-A-clasico-10",
+"grupo": "clasico",
+"met": "A",
+"mono": true,
+"cash": 68150.65828288456,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {
+"ANET": {
+"n": 29,
+"px": 234.17999267578125,
+"coste": 6367.696592028286,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+},
+"CMCSA": {
+"n": 252,
+"px": 27.530000686645508,
+"coste": 6504.9107012410595,
+"pico": 27.510000228881836,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 27.510000228881836,
+"ult_f": "2026-12-29"
+},
+"META": {
+"n": 9,
+"px": 726.4400024414062,
+"coste": 6130.230953025802,
+"pico": 722.0700073242188,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 722.0700073242188,
+"ult_f": "2026-12-29"
+},
+"IBM": {
+"n": 24,
+"px": 282.30999755859375,
+"coste": 6352.9008298591325,
+"pico": 284.510009765625,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 284.510009765625,
+"ult_f": "2026-12-29"
+},
+"QMCO": {
+"n": 342,
+"px": 20.25,
+"coste": 6493.602640961171,
+"pico": 22.100000381469727,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 22.100000381469727,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "PANW",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "DIS",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FOXA",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "VZ",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.065,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 100529.0696025989
+},
+"mono-B-clasico-10": {
+"id": "mono-B-clasico-10",
+"grupo": "clasico",
+"met": "B",
+"mono": true,
+"cash": 87109.46525230432,
+"spy": 0.0,
+"relleno": 0.0,
+"pos": {
+"NCLH": {
+"n": 389,
+"px": 17.799999237060547,
+"coste": 6492.383435037117,
+"pico": 17.610000610351562,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 17.610000610351562,
+"ult_f": "2026-12-29"
+},
+"MRNA": {
+"n": 29,
+"px": 235.3000030517578,
+"coste": 6398.151312658568,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "NCLH",
+"tipo": "senal",
+"motivo": "pierde la media de 200 (17.89)",
+"dec": "2026-12-29"
+},
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100344.37075553133
+},
+"mono-A-050-10": {
+"id": "mono-A-050-10",
+"grupo": "050",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 127.84554017813383,
+"relleno": -88361.41644750109,
+"pos": {
+"FTNT": {
+"n": 31,
+"px": 204.0,
+"coste": 5929.614194128719,
+"pico": 208.00999450683594,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 208.00999450683594,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 26,
+"px": 234.17999267578125,
+"coste": 5708.969358370187,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "PANW",
+"w": 0.03277895760768676,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "AMT",
+"w": 0.14199796324295935,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99878.31916959501
+},
+"mono-B-050-10": {
+"id": "mono-B-050-10",
+"grupo": "050",
+"met": "B",
+"mono": true,
+"cash": 0.0,
+"spy": 135.75685564303296,
+"relleno": -93822.47459467448,
+"pos": {
+"MRNA": {
+"n": 28,
+"px": 235.3000030517578,
+"coste": 6177.525405325514,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "SELL",
+"t": "MRNA",
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
+}
+],
+"veto": {},
+"valor": 100209.7559576466
+},
+"mono-A-065-10": {
+"id": "mono-A-065-10",
+"grupo": "065",
+"met": "A",
+"mono": true,
+"cash": 0.0,
+"spy": 112.18776954040253,
+"relleno": -77553.1006513309,
+"pos": {
+"AMT": {
+"n": 79,
+"px": 202.25,
+"coste": 14981.324033877316,
+"pico": 200.88999938964844,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 200.88999938964844,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 34,
+"px": 234.17999267578125,
+"coste": 7465.575314791784,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
+"pend": [
+{
+"acc": "BUY",
+"t": "FTNT",
+"w": 0.0756228991295079,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+},
+{
+"acc": "BUY",
+"t": "FOXA",
+"w": 0.1309006611773297,
+"tipo": "normal",
+"met": "A",
+"dec": "2026-12-29",
+"motivo": "",
+"sencillo": "",
+"regla": ""
+}
+],
+"veto": {},
+"valor": 99649.2145742933
 },
 "mono-B-065-10": {
 "id": "mono-B-065-10",
@@ -2982,24 +4984,34 @@
 "met": "B",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 },
 "mono-S-065-10": {
 "id": "mono-S-065-10",
@@ -3007,35 +5019,62 @@
 "met": "S",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 123.02101041188914,
+"relleno": -85031.11850866559,
+"pos": {
+"CSCO": {
+"n": 82,
+"px": 131.86000061035156,
+"coste": 10138.215111175032,
+"pico": 134.9499969482422,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 134.9499969482422,
+"ult_f": "2026-12-29"
+},
+"ANET": {
+"n": 22,
+"px": 234.17999267578125,
+"coste": 4830.6663801593895,
+"pico": 232.72000122070312,
+"fecha": "2026-12-29",
+"met": "A",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 232.72000122070312,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
 "acc": "BUY",
-"t": "CSCO",
-"w": 0.10139610150236782,
+"t": "AMT",
+"w": 0.15,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 },
 {
 "acc": "BUY",
-"t": "ANET",
-"w": 0.04860389849763218,
+"t": "FOXA",
+"w": 0.1309006611773297,
 "tipo": "normal",
 "met": "A",
-"dec": "2026-12-28",
+"dec": "2026-12-29",
 "motivo": "",
 "sencillo": "",
 "regla": ""
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100004.35522997506
 },
 "mono-N-065-10": {
 "id": "mono-N-065-10",
@@ -3043,23 +5082,33 @@
 "met": "N",
 "mono": true,
 "cash": 0.0,
-"spy": 144.70610155048684,
-"relleno": -100000.0,
-"pos": {},
+"spy": 133.1999282409033,
+"relleno": -92057.46733601006,
+"pos": {
+"MRNA": {
+"n": 36,
+"px": 235.3000030517578,
+"coste": 7942.532663989946,
+"pico": 251.0,
+"fecha": "2026-12-29",
+"met": "B",
+"amp": false,
+"motivo": "",
+"tipo": "normal",
+"ult": 251.0,
+"ult_f": "2026-12-29"
+}
+},
 "pend": [
 {
-"acc": "BUY",
+"acc": "SELL",
 "t": "MRNA",
-"w": 0.08124999999999999,
-"tipo": "normal",
-"met": "B",
-"dec": "2026-12-28",
-"motivo": "",
-"sencillo": "",
-"regla": ""
+"tipo": "senal",
+"motivo": "objetivo cumplido: cierre 251.00 sobre la media de 20 (243.15)",
+"dec": "2026-12-29"
 }
 ],
 "veto": {},
-"valor": 99900.09990009991
+"valor": 100327.22844642296
 }
 }

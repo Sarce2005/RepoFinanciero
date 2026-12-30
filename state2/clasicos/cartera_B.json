@@ -1,22 +1,30 @@
 {
   "agent": "B",
-  "cash": 100000.0,
-  "positions": {},
+  "cash": 94008.31451625109,
+  "positions": {
+    "NCLH": {
+      "shares": 359,
+      "entry_price": 17.799999237060547,
+      "entry_date": "2026-12-29",
+      "cost_eur": 5991.685483748909,
+      "ccy": "USD"
+    }
+  },
   "pending": [
     {
-      "id": "B-0001",
-      "created": "2026-12-28",
-      "action": "BUY",
+      "id": "B-0002",
+      "created": "2026-12-29",
+      "action": "SELL",
       "ticker": "NCLH",
-      "weight": 0.06,
+      "weight": 0,
       "fraction": 1.0,
-      "reason": "RSI2 8.84 (<10, sobreventa extrema a corto plazo), cierre 17.90 justo sobre la SMA200 (17.89) y sobre la SMA50 (17.64). Caída de 1 día -2.98% con 20d +5.48%, así que no es un hundimiento estructural. Objetivo: SMA20 en 18.54, +3.6%. Peso reducido porque RSI14 47.6 y %B 0.22 no confirman sobreventa y el filtro SMA200 se cumple por muy poco.",
-      "plain": "La acción ha caído con fuerza estos últimos días, pero dentro de una tendencia que no está rota. Apuesto poco dinero a que rebote hasta su precio medio de las últimas 4 semanas (~18.54). Es una señal flojita, por eso solo un 6%.",
+      "reason": "NCLH ha perdido la SMA 200, que es mi filtro de salud. El RSI14 es 45.4, así que ya no hay sobreventa, y el ADX14 de 16.4 indica que no hay tendencia clara. El precio (17.61) sigue por debajo de la SMA20 (18.55), pero sin filtro de salud el rebote deja de ser una señal de mi método.",
+      "plain": "Compré pensando que era una empresa sana con una caída puntual. Ahora el precio ha caído por debajo de su media de largo plazo (200 días), así que la premisa ya no se cumple. Cierro con una pérdida pequeña, antes de que crezca.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 100000.0,
-  "last_run": "2026-12-28",
-  "next_id": 2
+  "last_equity": 99930.12245821653,
+  "last_run": "2026-12-29",
+  "next_id": 3
 }
