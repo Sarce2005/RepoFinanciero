@@ -74,5 +74,79 @@
 "ticker": "ANET",
 "clase": "descartado",
 "motivo": "Tendencia correcta (ADX 27,9, MACD 0,34), pero con ATR 4,23% y un 27,8% de subida en 20 días. Añadiría más tecnología junto a CSCO."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "A",
+"ticker": "FTNT",
+"clase": "descartado",
+"motivo": "Tiene la señal de hoy y un ADX fuerte (42,9). Pero sube un 47,6% en 20 días y está un 49,5% sobre la SMA200, que es justo el exceso que evito. Además, el sector tecnológico ya tiene CSCO."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "A",
+"ticker": "PANW",
+"clase": "descartado",
+"motivo": "Sube un 31,5% en 20 días y está un 64% sobre la SMA200. Su MACD es el más débil de la lista (0,13 ATR) y su volatilidad es alta (ATR 4,1%). Es otra ola demasiado estirada, y también es tecnológica."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "B",
+"ticker": "EW",
+"clase": "comprado",
+"motivo": "RSI2 de 3.62 (sobreventa extrema) y un 15.80% sobre la media de 200, la mayor distancia de la lista. Cierra en 104.26, por debajo de la media de 20 (105.86), así que hay recorrido de rebote. La caída de 20 días es plana (0.14%), sin signo estructural.",
+"por_que_este": "Reúne la sobreventa más extrema con la tendencia de fondo más sólida, y además cotiza por debajo de su media de 20."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "B",
+"ticker": "GPN",
+"clase": "comprado",
+"motivo": "RSI2 de 7.45, un 8.88% sobre la media de 200 y cierra en 87.23, por debajo de la media de 20 (89.48). Caída de 20 días moderada (-6.48%) y MACD plano (0.01).",
+"por_que_este": "Es de otro sector (Financials), distinto de EW, y cotiza bajo su media de 20. Tiene más margen de rebote que META, CVNA o AMT, que ya están por encima de ella."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "B",
+"ticker": "CL",
+"clase": "bloqueado",
+"motivo": "Lo frenó: límite de 2 valores nuevos al día. Claude lo quería porque: Suplente. RSI2 de 8.89, cierra por debajo de la media de 20 (94.20 frente a 96.50) y está un 4.50% sobre la media de 200. Caída de 20 días pequeña (-3.01%)."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "B",
+"ticker": "EL",
+"clase": "descartado",
+"motivo": "Cumple las señales, pero cae un 13.16% en 20 días. Es una caída demasiado grande y parece estructural, así que no me fío."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "B",
+"ticker": "CVNA",
+"clase": "descartado",
+"motivo": "Tiene la sobreventa más extrema (RSI2 3.36), pero ya cierra por encima de la media de 20 (78.02 frente a 77.36). Casi no queda rebote hacia la media, y su volatilidad es alta (ATR 3.47%)."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "N",
+"ticker": "META",
+"clase": "comprado",
+"motivo": "Es la más sobrevendida: RSI2 6,28. Está un 11,91% sobre su media de 200, así que la tendencia de fondo es sana. Ha caído un 2,34% en un día y cotiza bajo su media de 20 (705 frente a 684, rebote posible).",
+"por_que_este": "Tiene el RSI2 más bajo y el mayor margen sobre la media de 200 de los tres. Su MACD es positivo (0,13)."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "N",
+"ticker": "VRTX",
+"clase": "comprado",
+"motivo": "RSI2 de 7,22, caída de 1,61% en un día y cierre (513,85) bajo su media de 20 (528,03). Sigue un 4,44% sobre la media de 200. La caída de 20 días es de solo -1,13%.",
+"por_que_este": "Es más sobrevendida que TXN (RSI2 7,22 frente a 8,87) y es de otro sector que META (Health Care frente a Communication Services). El MACD es algo negativo (-0,07), así que hay que vigilarlo."
+},
+{
+"fecha": "2026-12-30",
+"metodo": "N",
+"ticker": "TXN",
+"clase": "descartado",
+"motivo": "Cumple todas las señales, pero es menos sobrevendida (RSI2 8,87) y tiene más volatilidad (ATR 4,11%). Con el máximo de 2 compras nuevas al día queda fuera."
 }
 ]
