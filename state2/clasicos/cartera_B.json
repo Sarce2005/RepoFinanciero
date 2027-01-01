@@ -1,70 +1,82 @@
 {
   "agent": "B",
-  "cash": 99953.46974783062,
-  "positions": {},
+  "cash": 61373.74250126504,
+  "positions": {
+    "EW": {
+      "shares": 81,
+      "entry_price": 104.08000183105469,
+      "entry_date": "2026-12-31",
+      "cost_eur": 7963.378189744726,
+      "ccy": "USD"
+    },
+    "VRTX": {
+      "shares": 16,
+      "entry_price": 513.8900146484375,
+      "entry_date": "2026-12-31",
+      "cost_eur": 7766.676085032588,
+      "ccy": "USD"
+    },
+    "CL": {
+      "shares": 90,
+      "entry_price": 94.0199966430664,
+      "entry_date": "2026-12-31",
+      "cost_eur": 7992.9624380313335,
+      "ccy": "USD"
+    },
+    "SHW": {
+      "shares": 25,
+      "entry_price": 333.8699951171875,
+      "entry_date": "2026-12-31",
+      "cost_eur": 7884.28710628556,
+      "ccy": "USD"
+    },
+    "GPN": {
+      "shares": 85,
+      "entry_price": 86.83999633789062,
+      "entry_date": "2026-12-31",
+      "cost_eur": 6972.423427471386,
+      "ccy": "USD"
+    }
+  },
   "pending": [
     {
-      "id": "B-0003",
-      "created": "2026-12-30",
+      "id": "B-0008",
+      "created": "2026-12-31",
       "action": "BUY",
-      "ticker": "EW",
+      "ticker": "LYV",
       "weight": 0.08,
       "fraction": 1.0,
-      "reason": "RSI2 3.62 (sobreventa extrema), precio 104.26 un 16% sobre la SMA200 (90.03) y caída de 20 días de solo +0.14%: sin deterioro estructural. Objetivo de salida: SMA20 en 105.86.",
-      "plain": "Tras unos días de bajada, la acción está en un suelo de muy corto plazo dentro de una tendencia sana. Apuesto a un rebote pequeño hacia su media de 20 días.",
+      "reason": "RSI2 2.76 (sobreventa extrema) y %B -0.06, es decir, cierra por debajo de la banda inferior de Bollinger. Sigue sobre la SMA200 (173.74) y la caída a 20 días es solo -1.98%, así que no es estructural. Objetivo: SMA20 en 192.7.",
+      "plain": "La acción ha caído con fuerza en pocos días, pero su tendencia de fondo sigue sana. Apuesto a un rebote hasta su precio medio reciente (~192.7).",
       "kind": "agente",
       "age": 0
     },
     {
-      "id": "B-0004",
-      "created": "2026-12-30",
+      "id": "B-0009",
+      "created": "2026-12-31",
       "action": "BUY",
-      "ticker": "VRTX",
+      "ticker": "ABNB",
       "weight": 0.08,
       "fraction": 1.0,
-      "reason": "RSI2 7.22, %B 0.14 (cerca de la banda inferior de Bollinger), cotiza 4% sobre la SMA200 (492). Objetivo SMA20 en 528.",
-      "plain": "Ha caído varios días seguidos y está en la parte baja de su rango normal, aunque su tendencia de fondo sigue al alza. Espero un rebote hacia su precio medio reciente.",
+      "reason": "RSI2 1.89, el más bajo de la lista, y %B 0.01 pegado a la banda inferior. Precio 178.1 sobre SMA200 (157.7) con caída a 20 días de -3.37%. Objetivo: SMA20 en 183.66.",
+      "plain": "Se ha vendido de forma muy brusca en muy pocos días sin dañar su tendencia de largo plazo. Espero un rebote hacia su media de 20 días (~183.7).",
       "kind": "agente",
       "age": 0
     },
     {
-      "id": "B-0005",
-      "created": "2026-12-30",
+      "id": "B-0010",
+      "created": "2026-12-31",
       "action": "BUY",
-      "ticker": "CL",
+      "ticker": "HLT",
       "weight": 0.08,
       "fraction": 1.0,
-      "reason": "RSI2 8.89, %B 0.19, precio 94.2 sobre la SMA200 (90.15); caída de 20 días moderada (-3%). Objetivo SMA20 en 96.5.",
-      "plain": "Valor defensivo que ha bajado unos días de más. Es una caída suave, no un hundimiento, y suele corregirse.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "B-0006",
-      "created": "2026-12-30",
-      "action": "BUY",
-      "ticker": "SHW",
-      "weight": 0.08,
-      "fraction": 1.0,
-      "reason": "RSI2 7.46, %B 0.23, precio 337.21 sobre la SMA200 (330.93) y caída de 20d de -5.2%, aceptable. Objetivo SMA20 en 347.",
-      "plain": "Se ha abaratado unos días dentro de una tendencia alcista. Compro esperando que vuelva a su media; el margen sobre su media larga es estrecho, por eso el tamaño es prudente.",
-      "kind": "agente",
-      "age": 0
-    },
-    {
-      "id": "B-0007",
-      "created": "2026-12-30",
-      "action": "BUY",
-      "ticker": "GPN",
-      "weight": 0.07,
-      "fraction": 1.0,
-      "reason": "RSI2 7.45, precio 87.23 un 9% sobre la SMA200 (80.12), caída 20d -6.5%; RSI14 43.8. Objetivo SMA20 en 89.48.",
-      "plain": "Caída corta en una empresa que sigue en tendencia sana. Rebote pequeño esperado hacia su media.",
+      "reason": "RSI2 6.24 y RSI14 38.84, la sobreventa de 14 días más marcada de los candidatos sanos. Precio 350.32 sobre SMA200 (333.03) y caída a 20 días de -6.23%, aceptable. Objetivo: SMA20 en 359.36.",
+      "plain": "Lleva varios días bajando y está bastante \"cansada\" a la baja, pero sigue por encima de su media de largo plazo. Compro esperando un rebote de un 2-3%.",
       "kind": "agente",
       "age": 0
     }
   ],
-  "last_equity": 99953.46974783062,
-  "last_run": "2026-12-30",
-  "next_id": 8
+  "last_equity": 99816.00576436333,
+  "last_run": "2026-12-31",
+  "next_id": 11
 }

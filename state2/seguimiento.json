@@ -148,5 +148,101 @@
 "ticker": "TXN",
 "clase": "descartado",
 "motivo": "Cumple todas las señales, pero es menos sobrevendida (RSI2 8,87) y tiene más volatilidad (ATR 4,11%). Con el máximo de 2 compras nuevas al día queda fuera."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "A",
+"ticker": "PLTR",
+"clase": "comprado",
+"motivo": "Cumple todas las señales: ADX 25,3, MACD 0,25 ATR, señal de hace 1 sesión y ATR 3,56%. Sube un 14,5% en 20 días, un ritmo razonable, y está un 31,6% sobre la SMA200. El cierre está sobre SMA20 y SMA50.",
+"por_que_este": "Es el único candidato sin exceso de subida ni volatilidad extrema. QMCO y FTNT han subido demasiado, y CSCO ya está en cartera."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "A",
+"ticker": "FTNT",
+"clase": "descartado",
+"motivo": "Cumple las señales, con ADX 44,2, pero ha subido un 44,5% en 20 días y su ATR es 4,0%. Desconfío de entrar tras una subida tan grande."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "A",
+"ticker": "QMCO",
+"clase": "descartado",
+"motivo": "Sube un 65% en 20 días y tiene un ATR de 7,5%, la volatilidad más alta de la lista. Demasiado riesgo y demasiado exceso para un surfista."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "B",
+"ticker": "ABNB",
+"clase": "comprado",
+"motivo": "RSI2 de 1.89 (sobreventa extrema) y un 12.93% sobre la media de 200. Cierra en 178.10, por debajo de la media de 20 (183.66), así que hay recorrido de rebote. La caída de 20 días es moderada (-3.37%).",
+"por_que_este": "Es la sobreventa más extrema entre los candidatos nuevos, con buena distancia a la media de 200. Además es un sector que no tengo en cartera."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "B",
+"ticker": "LYV",
+"clase": "comprado",
+"motivo": "RSI2 de 2.76 y un 7.48% sobre la media de 200. Cierra en 186.73, por debajo de la media de 20 (192.70). La caída de 20 días es pequeña (-1.98%), sin signo estructural.",
+"por_que_este": "Tiene la segunda sobreventa más extrema entre los nuevos y aporta un sector distinto (Communication Services). PG y CVNA tienen peores señales."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "B",
+"ticker": "PG",
+"clase": "bloqueado",
+"motivo": "Lo frenó: límite de 2 valores nuevos al día. Claude lo quería porque: RSI2 de 6.47 y un 14.32% sobre la media de 200. Cierra en 172.63, por debajo de la media de 20 (174.37). Su volatilidad es baja (ATR 1.35%)."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "B",
+"ticker": "CVNA",
+"clase": "descartado",
+"motivo": "Cumple las señales, pero sube un 6.52% en 20 días, así que no es una caída reciente. Tiene también la volatilidad más alta (ATR 3.48%). Prefiero sobreventas con más recorrido."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "B",
+"ticker": "EL",
+"clase": "descartado",
+"motivo": "Cumple las señales, pero cae un 14.38% en 20 días, lo que me parece estructural. Desconfío de ese tipo de caídas."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "N",
+"ticker": "ABNB",
+"clase": "comprado",
+"motivo": "Es la más sobrevendida: RSI2 1,89. Cierra en 178,10, bajo su media de 20 (183,66), y está un 12,93% sobre la de 200. La caída de 20 días es pequeña (-3,37%).",
+"por_que_este": "Tiene el RSI2 más bajo y la mayor distancia sobre la media de 200 sin una caída de 20 días preocupante. Además, aporta un sector nuevo (Consumer Discretionary)."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "N",
+"ticker": "AAPL",
+"clase": "comprado",
+"motivo": "RSI2 6,06 y cierre de 337,33 bajo su media de 20 (340,91). Está un 7,53% sobre la de 200 y cae solo un 3,88% en 20 días.",
+"por_que_este": "Es mejor que TXN y NXPI, que están más cerca de su media de 200, y que PYPL, que ha caído más en 20 días. Añade Information Technology, un sector nuevo."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "N",
+"ticker": "TXN",
+"clase": "bloqueado",
+"motivo": "Lo frenó: límite de 2 valores nuevos al día. Claude lo quería porque: RSI2 4,59, bajo su media de 20, y la caída de 20 días es mínima (-0,43%). Está un 3,36% sobre la media de 200."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "N",
+"ticker": "PYPL",
+"clase": "descartado",
+"motivo": "RSI2 4,32, pero cae un 7,42% en 20 días, que empieza a parecer estructural. Además está solo un 5,05% sobre su media de 200."
+},
+{
+"fecha": "2026-12-31",
+"metodo": "N",
+"ticker": "HLT",
+"clase": "descartado",
+"motivo": "Cae un 6,23% en 20 días y está solo un 5,19% sobre la media de 200. Además repetiría sector con ABNB (Consumer Discretionary)."
 }
 ]

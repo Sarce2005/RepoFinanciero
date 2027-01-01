@@ -45,8 +45,33 @@
       "ccy": "USD"
     }
   },
-  "pending": [],
-  "last_equity": 100755.07850089304,
-  "last_run": "2026-12-30",
-  "next_id": 7
+  "pending": [
+    {
+      "id": "A-0007",
+      "created": "2026-12-31",
+      "action": "BUY",
+      "ticker": "ANET",
+      "weight": 0.07,
+      "fraction": 1.0,
+      "reason": "Estructura alcista completa: cierre 228.02 > SMA20 211.82 > SMA50 193.39 > SMA200 177.79. ADX 29.6 (>25) y MACD hist +1.74. El RSI2 en 11 indica un retroceso de corto plazo (-2.2% hoy) dentro de la tendencia, un punto de entrada mejor que perseguir precio. ATR% 4.1, así que peso moderado.",
+      "plain": "La acción sube con fuerza desde hace meses y hoy ha bajado un poco. Aprovecho ese pequeño bache para subirme a la tendencia a mejor precio, con una posición moderada porque se mueve bastante.",
+      "kind": "agente",
+      "age": 0
+    },
+    {
+      "id": "A-0008",
+      "created": "2026-12-31",
+      "action": "BUY",
+      "ticker": "NTAP",
+      "weight": 0.06,
+      "fraction": 1.0,
+      "reason": "Cierre 202.35 sobre SMA20 186.68, SMA50 186.28 y SMA200 166.48; MACD hist +2.66 y ADX 25.6, que está justo sobre el umbral de tendencia. RSI14 de 60 no está sobrecomprado, a diferencia de otros valores del grupo. ATR% 3.9, peso reducido por la convicción media (ADX justo en el umbral).",
+      "plain": "Lleva una subida ordenada y todavía no está \"recalentada\". La tendencia es algo menos fuerte que en otras, así que pongo una cantidad pequeña.",
+      "kind": "agente",
+      "age": 0
+    }
+  ],
+  "last_equity": 100300.17492893488,
+  "last_run": "2026-12-31",
+  "next_id": 9
 }
