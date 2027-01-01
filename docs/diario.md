@@ -2124,3 +2124,13 @@ Simulación sin dinero real. Nada de esto es una recomendación de inversión.
 **Lo que descarta:** NCLH: RSI2 8.8 es bajo, pero el RSI14 (47.6) y %B (0.22) no muestran sobreventa real, y está apenas 0.06% sobre la SMA200 (17.89), así que el filtro de salud es frágil. MRNA: RSI2 9.8, pero RSI14 49, %B 0.32 y ATR de casi 8%: demasiado volátil y sin exceso claro, y el precio está casi el doble de su SMA200. No compro nada hoy.
 
 **S&P 500 (el rival a batir)**: 102,564 € (+2.56%)
+
+---
+
+## 2026-12-31
+
+### El Surfista: 101,468 € (+1.47%)
+
+### El Contrarian: 103,152 € (+3.15%)
+
+**S&P 500 (el rival a batir)**: 101,403 € (+1.40%)

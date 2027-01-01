@@ -63,10 +63,10 @@
       "reason": "El cierre de 49.82 está por encima de la SMA20 (49.58), con RSI14 en 52.8. El objetivo de reversión a la media se ha cumplido con un +2.26%.",
       "plain": "CSX ha rebotado hasta su precio medio de las últimas 20 sesiones, que era el objetivo. Vendo y recojo la ganancia en lugar de esperar más.",
       "kind": "agente",
-      "age": 0
+      "age": 1
     }
   ],
-  "last_equity": 103116.43653883837,
-  "last_run": "2026-12-28",
+  "last_equity": 103151.57886155367,
+  "last_run": "2026-12-31",
   "next_id": 67
 }
