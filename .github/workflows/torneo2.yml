@@ -46,13 +46,19 @@ jobs:
           case "$MODO" in oficial|ensayo|prueba) ;; *) echo "modo no válido"; exit 1;; esac
           python -m torneo2.main run --modo "$MODO"
 
+      # Solo lee state2/ y escribe docs2/. Si falla, la sesión se guarda igual.
+      - name: Escribir el diario
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python -m torneo2.main diario --modo oficial docs2/diario.md
+
       - name: Guardar el estado
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "torneo-bot"
           git config user.email "torneo-bot@users.noreply.github.com"
-          for d in state2 state2_ensayo state2_prueba; do [ -d $d ] && git add $d; done
+          for d in state2 state2_ensayo state2_prueba docs2; do [ -d $d ] && git add $d; done
           git diff --cached --quiet && exit 0
           # El workflow del primer torneo sube sin reintentar: no se le pisa mientras esté en marcha.
           for i in $(seq 40); do

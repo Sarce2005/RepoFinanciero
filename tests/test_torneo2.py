@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from torneo import data
-from torneo2 import claude, config, motor, panel, senales
+from torneo2 import claude, config, diario, motor, panel, senales
 
 sec = json.loads((config.DIR / "sectores.json").read_text())
 
@@ -113,6 +113,18 @@ def main():
     t = panel.tablas(d)
     assert len(t["resumen"]) == 10 and len(t["monos"]) == 88 and t["acierto"]
     panel.tablas(d3), panel.tablas(d4)
+    # diario: igual al repetirlo, y avisa de sesiones que faltan, órdenes perdidas y fallos de la API
+    sal = Path(tempfile.mkdtemp()) / "docs2" / "diario.md"
+    txt = diario.escribir(d, sal, f[0], f[-1])
+    assert "## Marcador" in txt and "Ninguna orden aceptada se ha perdido" in txt, txt[:2000]
+    assert sorted(p.name for p in (sal.parent / "sesiones").iterdir()) == sorted({x[:7] + ".md" for x in f})
+    assert diario.escribir(d, sal, f[0], f[-1]) == txt
+    assert diario.sesiones_que_faltan(["2026-12-28", "2026-12-31", "2027-01-04"], "2026-12-28") == ["2026-12-29", "2026-12-30"]
+    o = pd.read_csv(d / "operaciones.csv", keep_default_na=False)
+    vieja = next(x for x in o.itertuples() if x.accion == "BUY" and not x.cartera.startswith("mono") and x.decidida < f[-2])
+    o.drop(index=vieja.Index).to_csv(d / "operaciones.csv", index=False)
+    assert any(p["ticker"] == vieja.ticker for p in diario.ordenes_perdidas(d, f[-1]))
+    assert "no pudo decidir" in diario.escribir(d4, sal, f[0], f[-1])
     print("OK", {k: len(v) for k, v in t.items()}, "excepciones", len(sem))
     print(pd.DataFrame(t["resumen"]).to_string())
     print(pd.DataFrame(t["acierto"]).to_string())

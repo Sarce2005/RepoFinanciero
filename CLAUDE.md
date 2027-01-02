@@ -100,6 +100,8 @@ Del 28/12/2026 al 26/02/2027, con motor propio (`torneo2/`), estado en `state2/`
 monos. Reglamento y motivos: documentos `claude/borrador-nuevo-torneo.md` y
 `claude/resumen-hilo-torneo.md` del proyecto "Torneo de Bolsa" de claude.ai. Pruebas:
 `python -m tests.test_torneo2`. Los análisis de 5 años están en la rama `analisis-ventas`.
+Diario de solo lectura en `docs2/` (`diario.md` y `sesiones/AAAA-MM.md`): lo escribe el workflow después
+de cada sesión con `python -m torneo2.main diario --modo oficial docs2/diario.md`. No se edita a mano.
 Mismas normas que arriba: una vez empezado, no se cambian sus reglas ni se edita `state2/` a mano.
 No mezcles sus ficheros con los del primer torneo.
 

@@ -1,4 +1,4 @@
-"""python -m torneo2.main run --modo oficial|ensayo|prueba [--dry-run]  |  python -m torneo2.main panel --modo ... <salida>"""
+"""python -m torneo2.main run --modo oficial|ensayo|prueba [--dry-run]  |  ... panel --modo ... <carpeta>  |  ... diario --modo ... <fichero.md>"""
 from __future__ import annotations
 
 import argparse
@@ -39,7 +39,7 @@ def descargar(intentos: int = 4):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("orden", choices=["run", "panel"])
+    ap.add_argument("orden", choices=["run", "panel", "diario"])
     ap.add_argument("salida", nargs="?", default="panel")
     ap.add_argument("--modo", choices=list(config.MODOS), required=True)
     ap.add_argument("--dry-run", action="store_true")
@@ -53,8 +53,13 @@ def main():
             return
         n = motor.ejecutar_modo(descargar(), a.modo, a.dry_run or a.modo == "prueba")
         print(f"{n} sesiones jugadas")
-    else:
+    elif a.orden == "panel":
         panel.exportar(config.MODOS[a.modo][0], Path(a.salida))
+    else:
+        from . import diario   # aquí, para que un fallo del diario nunca impida jugar la sesión
+        estado, ini, fin, _ = config.MODOS[a.modo]
+        diario.escribir(estado, Path(a.salida), ini, fin)
+        print(f"Diario escrito en {a.salida}")
 
 
 if __name__ == "__main__":
